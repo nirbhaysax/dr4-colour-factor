@@ -1,0 +1,25 @@
+{
+  "name": "v5_cep_candidates",
+  "fetched_utc": "2026-12-22T11:33:32+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": {
+    "q1": "SELECT c.source_id, c.type_best_classification, c.mode_best_classification, c.multi_mode_best_classification, c.pf, c.p1_o,\n  c.int_average_g, c.int_average_bp, c.int_average_rp, c.peak_to_peak_g, c.peak_to_peak_bp, c.peak_to_peak_rp, c.metallicity,\n  c.num_clean_epochs_g, c.num_clean_epochs_bp, c.num_clean_epochs_rp,\n  g.random_index, g.ra, g.dec, g.l, g.b, g.parallax, g.parallax_error, g.phot_g_mean_mag, g.bp_rp, g.ruwe,\n  g.ipd_frac_multi_peak, g.ipd_frac_odd_win, g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_cepheid AS c JOIN gaiadr4.gaia_source AS g ON g.source_id = c.source_id\nWHERE c.peak_to_peak_g > 0.3 AND c.int_average_g >= 6 AND c.int_average_g < 17",
+    "nss": {
+      "nss_two_body_orbit": "SELECT n.source_id, n.solution_type AS st FROM gaiadr4.nss_two_body_orbit AS n JOIN gaiadr4.vari_cepheid AS c ON n.source_id = c.source_id WHERE c.peak_to_peak_g > 0.3 AND c.int_average_g >= 6 AND c.int_average_g < 17",
+      "nss_acceleration_astro": "SELECT n.source_id, n.solution_type AS st FROM gaiadr4.nss_acceleration_astro AS n JOIN gaiadr4.vari_cepheid AS c ON n.source_id = c.source_id WHERE c.peak_to_peak_g > 0.3 AND c.int_average_g >= 6 AND c.int_average_g < 17",
+      "nss_vim_fl": "SELECT n.source_id, 'VIM' AS st FROM gaiadr4.nss_vim_fl AS n JOIN gaiadr4.vari_cepheid AS c ON n.source_id = c.source_id WHERE c.peak_to_peak_g > 0.3 AND c.int_average_g >= 6 AND c.int_average_g < 17"
+    },
+    "neighbours": "src/neighbours_box.py query(), 300 stars per job"
+  },
+  "n_rows": 9068,
+  "files": [
+    {
+      "path": "data/raw/v5_cep_candidates.csv",
+      "bytes": 2900094,
+      "sha256": "c78f2560601bf911fb79fe9c21db4cf43d3844bd61bf93d4e2c9c0a82b0e99f1"
+    }
+  ],
+  "code_commit": "759a4e89528ac2b8624f5d1ae7b65c14e571acb9+uncommitted",
+  "python": "3.10.12",
+  "notes": "Version 5 sizing, metadata only: no epoch data fetched"
+}

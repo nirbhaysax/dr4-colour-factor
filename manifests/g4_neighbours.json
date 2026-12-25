@@ -1,0 +1,20 @@
+{
+  "name": "g4_neighbours",
+  "fetched_utc": "2026-12-16T03:10:37+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": {
+    "positions": "SELECT source_id, ra, dec, phot_g_mean_mag FROM gaiadr4.gaia_source WHERE source_id IN (<matched ids, 500 per query>)",
+    "neighbours": "SELECT source_id, ra, dec, phot_g_mean_mag FROM gaiadr4.gaia_source WHERE <level-12 HEALPix source_id ranges, 150 sources per query>"
+  },
+  "n_rows": 4,
+  "files": [
+    {
+      "path": "data/raw/g4_neighbours.csv",
+      "bytes": 349,
+      "sha256": "9a4309773915ffb6ffd89e6660e4543b725a1b5ffe6937d437df8b985dedf505"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "other DR4 sources within 2.0 arcsec"
+}

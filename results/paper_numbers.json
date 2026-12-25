@@ -1,0 +1,677 @@
+{
+ "nStars": {
+  "value": "1445",
+  "meaning": "RR Lyrae stars in the fit",
+  "source": "c1_pf17"
+ },
+ "nBlocks": {
+  "value": "20",
+  "meaning": "time blocks per field",
+  "source": "c1_pf17b"
+ },
+ "blockLen": {
+  "value": "3.3",
+  "meaning": "length of a block, months",
+  "source": "c1_pf17"
+ },
+ "chiEqualPre": {
+  "value": "579",
+  "meaning": "chi2 for 'measured = column', preceding field, 19 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "chiScaledPre": {
+  "value": "456",
+  "meaning": "chi2 for 'measured = one number x column', preceding field, 18 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "chiFlatPre": {
+  "value": "1537",
+  "meaning": "chi2 for 'the factor does not change', preceding field, 19 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "bestPre": {
+  "value": "\\ensuremath{0.75 \\pm 0.02}",
+  "meaning": "best single multiple of the column, preceding field (it does NOT fit well)",
+  "source": "c1_pf17b"
+ },
+ "nOffPre": {
+  "value": "12",
+  "meaning": "blocks more than 3 sigma from the scaled column, preceding field",
+  "source": "c1_pf17b"
+ },
+ "rmsPre": {
+  "value": "0.38",
+  "meaning": "rms difference measured - column, preceding field, mas um",
+  "source": "c1_pf17b"
+ },
+ "uasPre": {
+  "value": "9",
+  "meaning": "the same as a shift for the median star's rms colour change, preceding field, micro-arcsec",
+  "source": "c1_pf17b, c1_pf17"
+ },
+ "spikeMPre": {
+  "value": "1.4",
+  "meaning": "measured change in the early-2015 block (2015.10-2015.38), preceding field, mas um",
+  "source": "c1_pf17b"
+ },
+ "spikeCPre": {
+  "value": "0.6",
+  "meaning": "the column's change in the same block, preceding field, mas um",
+  "source": "c1_pf17b"
+ },
+ "meanPre": {
+  "value": "\\ensuremath{0.69 \\pm 0.10}",
+  "meaning": "average scale over DR4, preceding field, error from leaving out time blocks",
+  "source": "c1_pf16"
+ },
+ "faintPre": {
+  "value": "\\ensuremath{1.33 \\pm 0.17}",
+  "meaning": "mismatch of stars with 14.5 <= G < 17 relative to the other stars, preceding field (1 = same)",
+  "source": "c1_v5c_standin"
+ },
+ "agisPre": {
+  "value": "0.98",
+  "meaning": "average scale expected if only the AGIS colour term were missing from the column, preceding field",
+  "source": "c1_pf15_prediction"
+ },
+ "chiEqualFol": {
+  "value": "711",
+  "meaning": "chi2 for 'measured = column', following field, 19 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "chiScaledFol": {
+  "value": "477",
+  "meaning": "chi2 for 'measured = one number x column', following field, 18 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "chiFlatFol": {
+  "value": "1324",
+  "meaning": "chi2 for 'the factor does not change', following field, 19 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "bestFol": {
+  "value": "\\ensuremath{0.66 \\pm 0.02}",
+  "meaning": "best single multiple of the column, following field (it does NOT fit well)",
+  "source": "c1_pf17b"
+ },
+ "nOffFol": {
+  "value": "8",
+  "meaning": "blocks more than 3 sigma from the scaled column, following field",
+  "source": "c1_pf17b"
+ },
+ "rmsFol": {
+  "value": "0.45",
+  "meaning": "rms difference measured - column, following field, mas um",
+  "source": "c1_pf17b"
+ },
+ "uasFol": {
+  "value": "11",
+  "meaning": "the same as a shift for the median star's rms colour change, following field, micro-arcsec",
+  "source": "c1_pf17b, c1_pf17"
+ },
+ "spikeMFol": {
+  "value": "-2.7",
+  "meaning": "measured change in the early-2015 block (2015.10-2015.38), following field, mas um",
+  "source": "c1_pf17b"
+ },
+ "spikeCFol": {
+  "value": "-2.0",
+  "meaning": "the column's change in the same block, following field, mas um",
+  "source": "c1_pf17b"
+ },
+ "meanFol": {
+  "value": "\\ensuremath{0.64 \\pm 0.10}",
+  "meaning": "average scale over DR4, following field, error from leaving out time blocks",
+  "source": "c1_pf16"
+ },
+ "faintFol": {
+  "value": "\\ensuremath{0.92 \\pm 0.11}",
+  "meaning": "mismatch of stars with 14.5 <= G < 17 relative to the other stars, following field (1 = same)",
+  "source": "c1_v5c_standin"
+ },
+ "agisFol": {
+  "value": "0.96",
+  "meaning": "average scale expected if only the AGIS colour term were missing from the column, following field",
+  "source": "c1_pf15_prediction"
+ },
+ "colScale": {
+  "value": "1.4",
+  "meaning": "largest change of the BP-RP scale with time, per cent, first short block left out",
+  "source": "c1_pf17b"
+ },
+ "plxMed": {
+  "value": "7.5",
+  "meaning": "median shift of an RR Lyrae parallax by the uncorrected colour signal, micro-arcsec",
+  "source": "c1_impact_pf17b"
+ },
+ "plxHi": {
+  "value": "28",
+  "meaning": "95th percentile of the same, micro-arcsec",
+  "source": "c1_impact_pf17b"
+ },
+ "plxSigTwelve": {
+  "value": "0.9",
+  "meaning": "typical (median) shift of an RR Lyrae parallax by the uncorrected colour signal, in parallax errors, G = 12-13",
+  "source": "c1_impact_pf17b"
+ },
+ "plxLowTwelve": {
+  "value": "0.7",
+  "meaning": "the same if the true mean level of the column were 30 per cent lower, G = 12-13",
+  "source": "c1_impact_pf17b"
+ },
+ "plxSigThirteen": {
+  "value": "0.5",
+  "meaning": "typical (median) shift of an RR Lyrae parallax by the uncorrected colour signal, in parallax errors, G = 13-14.5",
+  "source": "c1_impact_pf17b"
+ },
+ "plxLowThirteen": {
+  "value": "0.4",
+  "meaning": "the same if the true mean level of the column were 30 per cent lower, G = 13-14.5",
+  "source": "c1_impact_pf17b"
+ },
+ "plxSigFaint": {
+  "value": "0.2",
+  "meaning": "the same for G >= 16 (largest of the three bins)",
+  "source": "c1_impact_pf17b"
+ },
+ "rawNoneBright": {
+  "value": "64",
+  "meaning": "error left in the positions of an RR Lyrae with G = 13-14.5 without any colour correction, micro-arcsec (median star)",
+  "source": "c1_impact_pf17b"
+ },
+ "rawFixBright": {
+  "value": "36",
+  "meaning": "the same after a correction with the column and the colours measured on the single visits, G = 13-14.5, micro-arcsec",
+  "source": "c1_impact_pf17b"
+ },
+ "rawNoneFaint": {
+  "value": "67",
+  "meaning": "error left in the positions of an RR Lyrae with G = 18-19 without any colour correction, micro-arcsec (median star)",
+  "source": "c1_impact_pf17b"
+ },
+ "rawFixFaint": {
+  "value": "105",
+  "meaning": "the same after a correction with the column and the colours measured on the single visits, G = 18-19, micro-arcsec",
+  "source": "c1_impact_pf17b"
+ },
+ "rawSmooth": {
+  "value": "16",
+  "meaning": "error left in the positions of an RR Lyrae with G < 17 after a correction with the column and a SMOOTH colour, its own error included, micro-arcsec (mean of the medians of four magnitude bins)",
+  "source": "c1_impact_pf17b"
+ },
+ "rawSmoothFaint": {
+  "value": "27",
+  "meaning": "the same for G = 18-19",
+  "source": "c1_impact_pf17b"
+ },
+ "nVisits": {
+  "value": "238,734",
+  "meaning": "visits of the RR Lyrae and Cepheids of the two fits; processed with an epoch colour: 0",
+  "source": "colour_flags"
+ },
+ "sharePre": {
+  "value": "71",
+  "meaning": "per cent of the VARIANCE of the measured changes with time that the column explains as published (1 - variance of measured minus column / variance of measured, over the blocks), preceding field",
+  "source": "c1_pf17b"
+ },
+ "shareFol": {
+  "value": "62",
+  "meaning": "per cent of the VARIANCE of the measured changes with time that the column explains as published (1 - variance of measured minus column / variance of measured, over the blocks), following field",
+  "source": "c1_pf17b"
+ },
+ "chiRowEqualPre": {
+  "value": "228",
+  "meaning": "chi2 for 'measured = column' between the 7 CCD rows, preceding field, 6 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "chiRowFlatPre": {
+  "value": "121",
+  "meaning": "chi2 for 'no difference between the 7 CCD rows', preceding field, 6 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "leftPre": {
+  "value": "0.4",
+  "meaning": "rule of thumb, preceding field: error left in one visit after using the column = this x the star's change in nu_eff, mas um (time and CCD rows together; a lower limit, the mean level is not tested)",
+  "source": "c1_pf17b"
+ },
+ "leftUasPre": {
+  "value": "11",
+  "meaning": "the same as a shift for the median star's rms colour change, preceding field, micro-arcsec",
+  "source": "c1_pf17b, c1_pf17"
+ },
+ "chiRowEqualFol": {
+  "value": "770",
+  "meaning": "chi2 for 'measured = column' between the 7 CCD rows, following field, 6 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "chiRowFlatFol": {
+  "value": "1231",
+  "meaning": "chi2 for 'no difference between the 7 CCD rows', following field, 6 degrees of freedom",
+  "source": "c1_pf17b"
+ },
+ "leftFol": {
+  "value": "0.7",
+  "meaning": "rule of thumb, following field: error left in one visit after using the column = this x the star's change in nu_eff, mas um (time and CCD rows together; a lower limit, the mean level is not tested)",
+  "source": "c1_pf17b"
+ },
+ "leftUasFol": {
+  "value": "16",
+  "meaning": "the same as a shift for the median star's rms colour change, following field, micro-arcsec",
+  "source": "c1_pf17b, c1_pf17"
+ },
+ "brightD": {
+  "value": "892",
+  "meaning": "by how much colour fits the mismatch better than brightness, chi2, same number of free values, both fields",
+  "source": "c1_pf18"
+ },
+ "brightFreePre": {
+  "value": "460",
+  "meaning": "chi2 for 'measured = column' when a brightness-linked shift is free in every time block, preceding field, 19 degrees of freedom",
+  "source": "c1_pf18"
+ },
+ "brightFreeFol": {
+  "value": "403",
+  "meaning": "chi2 for 'measured = column' when a brightness-linked shift is free in every time block, following field, 19 degrees of freedom",
+  "source": "c1_pf18"
+ },
+ "nCeph": {
+  "value": "1214",
+  "meaning": "Cepheids in the fit",
+  "source": "c1_v5c"
+ },
+ "sCephPre": {
+  "value": "\\ensuremath{0.79 \\pm 0.12}",
+  "meaning": "mismatch of the Cepheids relative to that of the RR Lyrae, preceding field (1 = the same, 0 = none)",
+  "source": "c1_v5c"
+ },
+ "chiCephEqualPre": {
+  "value": "217",
+  "meaning": "chi2 for 'measured = column', Cepheids, preceding field, 18 degrees of freedom (the first block has no Cepheid data)",
+  "source": "c1_v5c"
+ },
+ "chiCephFlatPre": {
+  "value": "811",
+  "meaning": "chi2 for 'the factor does not change', Cepheids, preceding field, 18 degrees of freedom (the first block has no Cepheid data)",
+  "source": "c1_v5c"
+ },
+ "shareCephPre": {
+  "value": "78",
+  "meaning": "per cent of the VARIANCE of the Cepheids' measured changes with time that the column explains as published (defined as for the RR Lyrae), preceding field",
+  "source": "c1_v5c"
+ },
+ "pShapePre": {
+  "value": "0.006",
+  "meaning": "p-value for 'the Cepheids' mismatch has the same pattern in time as that of the RR Lyrae': the chance of differences this large if it were exactly the same, preceding field; the limit set beforehand was 0.001",
+  "source": "c1_v5c"
+ },
+ "sCephFol": {
+  "value": "\\ensuremath{0.75 \\pm 0.13}",
+  "meaning": "mismatch of the Cepheids relative to that of the RR Lyrae, following field (1 = the same, 0 = none)",
+  "source": "c1_v5c"
+ },
+ "chiCephEqualFol": {
+  "value": "249",
+  "meaning": "chi2 for 'measured = column', Cepheids, following field, 18 degrees of freedom (the first block has no Cepheid data)",
+  "source": "c1_v5c"
+ },
+ "chiCephFlatFol": {
+  "value": "961",
+  "meaning": "chi2 for 'the factor does not change', Cepheids, following field, 18 degrees of freedom (the first block has no Cepheid data)",
+  "source": "c1_v5c"
+ },
+ "shareCephFol": {
+  "value": "85",
+  "meaning": "per cent of the VARIANCE of the Cepheids' measured changes with time that the column explains as published (defined as for the RR Lyrae), following field",
+  "source": "c1_v5c"
+ },
+ "pShapeFol": {
+  "value": "0.009",
+  "meaning": "p-value for 'the Cepheids' mismatch has the same pattern in time as that of the RR Lyrae': the chance of differences this large if it were exactly the same, following field; the limit set beforehand was 0.001",
+  "source": "c1_v5c"
+ },
+ "cloudZ": {
+  "value": "2.8",
+  "meaning": "largest difference between the two Clouds, in error bars (following field); the limit set beforehand was 3",
+  "source": "c1_v5c"
+ },
+ "brightDCeph": {
+  "value": "245",
+  "meaning": "the same comparison (colour better than brightness, chi2) for the Cepheids",
+  "source": "c1_pf20"
+ },
+ "attPre": {
+  "value": "0.96",
+  "meaning": "share of a simulated signal that the fit returns, time blocks, preceding field; the measured curve is divided by it",
+  "source": "c1_pf17b"
+ },
+ "pInjPre": {
+  "value": "0.003",
+  "meaning": "p-value of the check that simulated data give the column back, time blocks, preceding field; the limit set beforehand was 0.01",
+  "source": "c1_pf17b"
+ },
+ "lateMPre": {
+  "value": "0.5",
+  "meaning": "measured change, mean of the three blocks 2018.97-2019.79, preceding field, mas um",
+  "source": "c1_pf17b"
+ },
+ "lateCPre": {
+  "value": "1.0",
+  "meaning": "change of the column, mean of the three blocks 2018.97-2019.79, preceding field, mas um",
+  "source": "c1_pf17b"
+ },
+ "rmsRowPre": {
+  "value": "0.22",
+  "meaning": "rms difference measured - column between the CCD rows, preceding field, mas um",
+  "source": "c1_pf17b"
+ },
+ "redPre": {
+  "value": "\\ensuremath{0.72 \\pm 0.30}",
+  "meaning": "mismatch of the reddest third of the RR Lyrae relative to that of the bluest third, preceding field (1 = the same); error as for misMid",
+  "source": "c1_pf22"
+ },
+ "chiStaticPre": {
+  "value": "104",
+  "meaning": "chi2 for 'measured = column', constant stars measured with the default colour, preceding field, 19 degrees of freedom",
+  "source": "c1_static"
+ },
+ "attFol": {
+  "value": "0.95",
+  "meaning": "share of a simulated signal that the fit returns, time blocks, following field; the measured curve is divided by it",
+  "source": "c1_pf17b"
+ },
+ "pInjFol": {
+  "value": "0.015",
+  "meaning": "p-value of the check that simulated data give the column back, time blocks, following field; the limit set beforehand was 0.01",
+  "source": "c1_pf17b"
+ },
+ "lateMFol": {
+  "value": "0.2",
+  "meaning": "measured change, mean of the three blocks 2018.97-2019.79, following field, mas um",
+  "source": "c1_pf17b"
+ },
+ "lateCFol": {
+  "value": "-0.1",
+  "meaning": "change of the column, mean of the three blocks 2018.97-2019.79, following field, mas um",
+  "source": "c1_pf17b"
+ },
+ "rmsRowFol": {
+  "value": "0.47",
+  "meaning": "rms difference measured - column between the CCD rows, following field, mas um",
+  "source": "c1_pf17b"
+ },
+ "redFol": {
+  "value": "\\ensuremath{0.76 \\pm 0.15}",
+  "meaning": "mismatch of the reddest third of the RR Lyrae relative to that of the bluest third, following field (1 = the same); error as for misMid",
+  "source": "c1_pf22"
+ },
+ "chiStaticFol": {
+  "value": "116",
+  "meaning": "chi2 for 'measured = column', constant stars measured with the default colour, following field, 19 degrees of freedom",
+  "source": "c1_static"
+ },
+ "visitsPerCell": {
+  "value": "2",
+  "meaning": "visits of one RR Lyrae star per field of view and time block (mean)",
+  "source": "colour_flags"
+ },
+ "nStatic": {
+  "value": "44",
+  "meaning": "constant stars measured with the default colour, first look",
+  "source": "c1_static"
+ },
+ "brightExpC": {
+  "value": "670",
+  "meaning": "the same comparison as brightD, expected if colour is the cause (colour better by this much)",
+  "source": "c1_pf18"
+ },
+ "brightExpB": {
+  "value": "629",
+  "meaning": "expected if brightness is the cause (brightness better by this much)",
+  "source": "c1_pf18"
+ },
+ "plxAbove": {
+  "value": "35",
+  "meaning": "per cent of the RR Lyrae with G < 14.5 whose parallax is shifted by more than its error by the uncorrected signal",
+  "source": "c1_impact_pf17b"
+ },
+ "worseSeventeen": {
+  "value": "60",
+  "meaning": "per cent of the RR Lyrae with G = 17-18 whose positions get worse by a correction with single-visit colours",
+  "source": "c1_impact_pf17b"
+ },
+ "worseEighteen": {
+  "value": "84",
+  "meaning": "per cent of the RR Lyrae with G = 18-19 whose positions get worse by a correction with single-visit colours",
+  "source": "c1_impact_pf17b"
+ },
+ "freshCorr": {
+  "value": "0.99",
+  "meaning": "correlation of the measured curves with those of a second, separately written program (lower of the two fields)",
+  "source": "audit_fresh"
+ },
+ "nCephLMC": {
+  "value": "646",
+  "meaning": "Cepheids of the fit in the LMC",
+  "source": "../data/derived/c1_v5_sample.csv"
+ },
+ "nCephSMC": {
+  "value": "568",
+  "meaning": "Cepheids of the fit in the SMC",
+  "source": "../data/derived/c1_v5_sample.csv"
+ },
+ "misMidPre": {
+  "value": "\\ensuremath{1.34 \\pm 0.13}",
+  "meaning": "size of the mismatch of the RR Lyrae with G = 14.5-17 relative to those with G < 14.5, preceding field; error: larger of the fit's and the one from leaving out time blocks",
+  "source": "c1_pf22"
+ },
+ "misFaintPre": {
+  "value": "\\ensuremath{1.03 \\pm 0.31}",
+  "meaning": "size of the mismatch of the RR Lyrae with G = 17-19 relative to those with G < 14.5, preceding field; error: larger of the fit's and the one from leaving out time blocks",
+  "source": "c1_pf22"
+ },
+ "cloudDiffPre": {
+  "value": "\\ensuremath{-0.17 \\pm 0.21}",
+  "meaning": "size of the Cepheid mismatch, LMC minus SMC, preceding field",
+  "source": "c1_v5c"
+ },
+ "freeUpPre": {
+  "value": "1.7",
+  "meaning": "factor by which the mismatch grows when a brightness term is free in every time block and CCD row (least squares through zero), preceding field",
+  "source": "c1_pf17b, c1_pf18"
+ },
+ "misMidFol": {
+  "value": "\\ensuremath{0.92 \\pm 0.09}",
+  "meaning": "size of the mismatch of the RR Lyrae with G = 14.5-17 relative to those with G < 14.5, following field; error: larger of the fit's and the one from leaving out time blocks",
+  "source": "c1_pf22"
+ },
+ "misFaintFol": {
+  "value": "\\ensuremath{0.62 \\pm 0.15}",
+  "meaning": "size of the mismatch of the RR Lyrae with G = 17-19 relative to those with G < 14.5, following field; error: larger of the fit's and the one from leaving out time blocks",
+  "source": "c1_pf22"
+ },
+ "cloudDiffFol": {
+  "value": "\\ensuremath{-0.43 \\pm 0.16}",
+  "meaning": "size of the Cepheid mismatch, LMC minus SMC, following field",
+  "source": "c1_v5c"
+ },
+ "freeUpFol": {
+  "value": "1.4",
+  "meaning": "factor by which the mismatch grows when a brightness term is free in every time block and CCD row (least squares through zero), following field",
+  "source": "c1_pf17b, c1_pf18"
+ },
+ "jointGain": {
+  "value": "430",
+  "meaning": "fall in chi2 when the free brightness terms are added to the colour terms, both fields, all RR Lyrae",
+  "source": "c1_pf18"
+ },
+ "jointDof": {
+  "value": "52",
+  "meaning": "free values that the brightness terms add (54 columns, 2 of them redundant)",
+  "source": "c1_pf22"
+ },
+ "scaleFolBright": {
+  "value": "0.61",
+  "meaning": "best single scale factor of the column, following field, G = 12-13",
+  "source": "c1_pf22"
+ },
+ "scaleFolFaint": {
+  "value": "1.07",
+  "meaning": "the same for G = 17-18",
+  "source": "c1_pf22"
+ },
+ "scaleFolDiff": {
+  "value": "\\ensuremath{0.45 \\pm 0.11}",
+  "meaning": "difference of the two; error: largest of the scatter between stars and leaving out tenths or twentieths of the time span",
+  "source": "c1_pf22"
+ },
+ "pShapeMin": {
+  "value": "0.002",
+  "meaning": "lowest p of the shape test over the four colour conversions and both fields",
+  "source": "c1_v5c"
+ },
+ "injRmsPre": {
+  "value": "0.6",
+  "meaning": "rms deviation of the recovered from the injected curve in units of the real error bars, preceding field",
+  "source": "c1_pf17b"
+ },
+ "colFirst": {
+  "value": "\\ensuremath{0.91 \\pm 0.03}",
+  "meaning": "scale of the BP-RP colours in the short first block (1 = unchanged)",
+  "source": "c1_pf17b"
+ },
+ "plxSmoothTwelve": {
+  "value": "0.3",
+  "meaning": "typical parallax shift left after a correction with a smooth colour, in parallax errors, G = 12-13",
+  "source": "c1_impact_pf17b"
+ },
+ "nSelected": {
+  "value": "1447",
+  "meaning": "RR Lyrae stars selected; those with fewer than 10 usable colours are not in the fit",
+  "source": "../data/derived/c1_full_analysis_sample.csv"
+ },
+ "corrPre": {
+  "value": "0.86",
+  "meaning": "correlation of the measured curve and the column over the time blocks, preceding field",
+  "source": "c1_pf17b"
+ },
+ "attRowPre": {
+  "value": "0.99",
+  "meaning": "share of a simulated signal that the fit returns, CCD rows, preceding field; the measured row curve is divided by it",
+  "source": "c1_pf17b"
+ },
+ "meanPreVal": {
+  "value": "0.69",
+  "meaning": "meanPre without its error",
+  "source": "c1_pf16"
+ },
+ "agisNewPre": {
+  "value": "0.63",
+  "meaning": "average scale over DR4 when Gaia's second colour term (linear part) is added to the column, preceding field",
+  "source": "c1_pf15"
+ },
+ "freshAmpPre": {
+  "value": "15",
+  "meaning": "per cent by which the curve of the second program is smaller (regression on the main curve), preceding field",
+  "source": "audit_fresh, c1_pf17b"
+ },
+ "rowCephPre": {
+  "value": "\\ensuremath{0.51 \\pm 0.18}",
+  "meaning": "mismatch of the Cepheids between the CCD rows relative to that of the RR Lyrae, preceding field; reported, not part of the test",
+  "source": "c1_v5_reported"
+ },
+ "sameMagPre": {
+  "value": "\\ensuremath{0.71 \\pm 0.11}",
+  "meaning": "as sCeph, but relative to the RR Lyrae with 14.5 <= G < 17 only, preceding field; reported, not part of the test",
+  "source": "c1_v5_reported"
+ },
+ "gCephPre": {
+  "value": "\\ensuremath{0.77 \\pm 0.08}",
+  "meaning": "best single scale factor of the column for the Cepheids, preceding field, error from leaving out time blocks",
+  "source": "c1_v5_reported"
+ },
+ "pUndivPre": {
+  "value": "0.003",
+  "meaning": "pShape without the allowance for the scatter between sky regions, preceding field",
+  "source": "c1_v5_reported"
+ },
+ "inflPre": {
+  "value": "1.07",
+  "meaning": "number by which the chi2 of the shape test was divided (fixed in the plan), preceding field",
+  "source": "c1_v5c"
+ },
+ "corrFol": {
+  "value": "0.84",
+  "meaning": "correlation of the measured curve and the column over the time blocks, following field",
+  "source": "c1_pf17b"
+ },
+ "attRowFol": {
+  "value": "0.92",
+  "meaning": "share of a simulated signal that the fit returns, CCD rows, following field; the measured row curve is divided by it",
+  "source": "c1_pf17b"
+ },
+ "meanFolVal": {
+  "value": "0.64",
+  "meaning": "meanFol without its error",
+  "source": "c1_pf16"
+ },
+ "agisNewFol": {
+  "value": "0.65",
+  "meaning": "average scale over DR4 when Gaia's second colour term (linear part) is added to the column, following field",
+  "source": "c1_pf15"
+ },
+ "freshAmpFol": {
+  "value": "18",
+  "meaning": "per cent by which the curve of the second program is smaller (regression on the main curve), following field",
+  "source": "audit_fresh, c1_pf17b"
+ },
+ "rowCephFol": {
+  "value": "\\ensuremath{0.80 \\pm 0.07}",
+  "meaning": "mismatch of the Cepheids between the CCD rows relative to that of the RR Lyrae, following field; reported, not part of the test",
+  "source": "c1_v5_reported"
+ },
+ "sameMagFol": {
+  "value": "\\ensuremath{0.79 \\pm 0.17}",
+  "meaning": "as sCeph, but relative to the RR Lyrae with 14.5 <= G < 17 only, following field; reported, not part of the test",
+  "source": "c1_v5_reported"
+ },
+ "gCephFol": {
+  "value": "\\ensuremath{0.79 \\pm 0.14}",
+  "meaning": "best single scale factor of the column for the Cepheids, following field, error from leaving out time blocks",
+  "source": "c1_v5_reported"
+ },
+ "pUndivFol": {
+  "value": "0.0002",
+  "meaning": "pShape without the allowance for the scatter between sky regions, following field",
+  "source": "c1_v5_reported"
+ },
+ "inflFol": {
+  "value": "1.35",
+  "meaning": "number by which the chi2 of the shape test was divided (fixed in the plan), following field",
+  "source": "c1_v5c"
+ },
+ "loopPre": {
+  "value": "0.01",
+  "meaning": "change of the single scale factor of a field when the colours come from a Fourier series (order 2) in pulsation phase instead of from G, same stars and model, preceding field",
+  "source": "c1_fov_tests_full"
+ },
+ "withinPre": {
+  "value": "\\ensuremath{0.87 \\pm 0.01}",
+  "meaning": "scale of the part of the column that differs between the CCDs of a visit, average over the RR Lyrae, preceding field",
+  "source": "c1_within_visit"
+ },
+ "loopFol": {
+  "value": "0.05",
+  "meaning": "change of the single scale factor of a field when the colours come from a Fourier series (order 2) in pulsation phase instead of from G, same stars and model, following field",
+  "source": "c1_fov_tests_full"
+ },
+ "withinFol": {
+  "value": "\\ensuremath{0.66 \\pm 0.01}",
+  "meaning": "scale of the part of the column that differs between the CCDs of a visit, average over the RR Lyrae, following field",
+  "source": "c1_within_visit"
+ },
+ "convSmaller": {
+  "value": "10",
+  "meaning": "per cent by which the average scale is smaller with the relation of Lindegren et al. (2021) in place of the model spectra",
+  "source": "c1_pf15"
+ }
+}

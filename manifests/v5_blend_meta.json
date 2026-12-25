@@ -1,0 +1,17 @@
+{
+  "name": "v5_blend_meta",
+  "fetched_utc": "2026-12-22T11:55:48+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "SELECT source_id, phot_bp_n_obs, phot_rp_n_obs, phot_bp_n_blended_transits, phot_bp_n_contaminated_transits, phot_bp_n_deblended_transits, phot_rp_n_blended_transits, phot_rp_n_contaminated_transits, phot_rp_n_deblended_transits, phot_bp_mean_flux, phot_rp_mean_flux, phot_g_mean_flux FROM gaiadr4.all_source_photometry WHERE source_id IN ({ids})",
+  "n_rows": 1276,
+  "files": [
+    {
+      "path": "data/raw/v5_blend_meta.csv",
+      "bytes": 118774,
+      "sha256": "afabf4b00c39cab6b37230fb87d15c6aea4068e114f0adfd6127c12f69223dfd"
+    }
+  ],
+  "code_commit": "cdead086d8d29cdc3c871baa84d81420cbcd8f48+uncommitted",
+  "python": "3.10.12",
+  "notes": "Version 5: blending counts, catalogue only"
+}

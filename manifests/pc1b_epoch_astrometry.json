@@ -1,0 +1,24 @@
+{
+  "name": "pc1b_epoch_astrometry",
+  "fetched_utc": "2026-12-15T12:07:01+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "source_ids in pc1b_sample.csv, 1 per request"
+  },
+  "n_rows": 5172,
+  "files": [
+    {
+      "path": "data/raw/pc1b_epoch_astrometry.csv",
+      "bytes": 10241375,
+      "sha256": "e8b7f077244d83d3a57f452629f01178022eed4df61ae3abeb985ec651386afc"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "60 of 60 sources"
+}

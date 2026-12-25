@@ -1,0 +1,446 @@
+{
+  "pc1_n_sources": {
+    "value": 50,
+    "source": "src/run_controls.py"
+  },
+  "pc1_A_median_dpos_mas": {
+    "value": 5.963455e-06,
+    "source": "src/run_controls.py"
+  },
+  "pc1_A_median_abs_dpmra_masyr": {
+    "value": 2.004344e-06,
+    "source": "src/run_controls.py"
+  },
+  "pc1_A_median_abs_dpmdec_masyr": {
+    "value": 1.48406e-06,
+    "source": "src/run_controls.py"
+  },
+  "pc1_B_median_dpos_mas": {
+    "value": 0.0003022628,
+    "source": "src/run_controls.py"
+  },
+  "pc1_B_median_abs_dpmra_masyr": {
+    "value": 7.301549e-05,
+    "source": "src/run_controls.py"
+  },
+  "pc1_B_median_abs_dpmdec_masyr": {
+    "value": 0.0001599958,
+    "source": "src/run_controls.py"
+  },
+  "pc1_F_median_dpos_mas": {
+    "value": 0.0017829,
+    "source": "src/run_controls.py"
+  },
+  "pc1_F_median_abs_dpmra_masyr": {
+    "value": 0.000595226,
+    "source": "src/run_controls.py"
+  },
+  "pc1_F_median_abs_dpmdec_masyr": {
+    "value": 0.0007886746,
+    "source": "src/run_controls.py"
+  },
+  "pc1_B_median_rchi2": {
+    "value": 1.033328,
+    "source": "src/run_controls.py"
+  },
+  "pc1_F_median_rchi2": {
+    "value": 0.995905,
+    "source": "src/run_controls.py"
+  },
+  "pc1_F_median_eps_mas": {
+    "value": 0.2722902,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_n_sources": {
+    "value": 60,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_A_median_dpos_mas": {
+    "value": 4.595085e-06,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_A_median_abs_dpmra_masyr": {
+    "value": 1.732141e-06,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_A_median_abs_dpmdec_masyr": {
+    "value": 1.28099e-06,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_B_median_dpos_mas": {
+    "value": 0.000700478,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_B_median_abs_dpmra_masyr": {
+    "value": 0.0003258067,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_B_median_abs_dpmdec_masyr": {
+    "value": 0.0003549805,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_F_median_dpos_mas": {
+    "value": 0.0009310745,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_F_median_abs_dpmra_masyr": {
+    "value": 0.0004644426,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_F_median_abs_dpmdec_masyr": {
+    "value": 0.0004189403,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_B_median_rchi2": {
+    "value": 1.0206859,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_F_median_rchi2": {
+    "value": 1.0060309,
+    "source": "src/run_controls.py"
+  },
+  "pc1b_F_median_eps_mas": {
+    "value": 0.079662,
+    "source": "src/run_controls.py"
+  },
+  "pc2_n_fits": {
+    "value": 9000,
+    "source": "src/run_controls.py"
+  },
+  "pc2_along_ratio_0p5": {
+    "value": 1.0117191,
+    "source": "src/run_controls.py"
+  },
+  "pc2_std_z_0p5": {
+    "value": 1.0269752,
+    "source": "src/run_controls.py"
+  },
+  "pc2_frac_pa20_snr5_0p5": {
+    "value": 1.0,
+    "source": "src/run_controls.py"
+  },
+  "pc2_along_ratio_1p0": {
+    "value": 1.005291,
+    "source": "src/run_controls.py"
+  },
+  "pc2_std_z_1p0": {
+    "value": 1.0365047,
+    "source": "src/run_controls.py"
+  },
+  "pc2_frac_pa20_snr5_1p0": {
+    "value": 0.8965517,
+    "source": "src/run_controls.py"
+  },
+  "pc2_along_ratio_scan": {
+    "value": 0.9893394,
+    "source": "src/run_controls.py"
+  },
+  "pc2_std_z_scan": {
+    "value": 1.0550104,
+    "source": "src/run_controls.py"
+  },
+  "pc2_frac_pa20_snr5_scan": {
+    "value": 0.9761905,
+    "source": "src/run_controls.py"
+  },
+  "pc2_along_ratio_bursty": {
+    "value": 1.0196517,
+    "source": "src/run_controls.py"
+  },
+  "pc2_std_z_bursty": {
+    "value": 1.0391923,
+    "source": "src/run_controls.py"
+  },
+  "pc2_frac_pa20_snr5_bursty": {
+    "value": 0.9769231,
+    "source": "src/run_controls.py"
+  },
+  "pc2_along_ratio_ecl": {
+    "value": 0.9856369,
+    "source": "src/run_controls.py"
+  },
+  "pc2_std_z_ecl": {
+    "value": 1.0496576,
+    "source": "src/run_controls.py"
+  },
+  "pc2_frac_pa20_snr5_ecl": {
+    "value": 0.9565217,
+    "source": "src/run_controls.py"
+  },
+  "pc2_null_std_z": {
+    "value": 1.0498765,
+    "source": "src/run_controls.py"
+  },
+  "pc2_null_frac_wald_p05": {
+    "value": 0.0606667,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_aligned_0.5mas": {
+    "value": 0.948,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_aligned_1mas": {
+    "value": 1.0,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_aligned_bursty_1mas": {
+    "value": 1.0,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_aligned_mixed_mis20": {
+    "value": 0.9285,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_nosignal": {
+    "value": 0.026,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_random_0.5mas": {
+    "value": 0.028,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_random_1mas": {
+    "value": 0.027,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_scanaxis_1mas": {
+    "value": 0.0285,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_skyjet_ecl_1mas": {
+    "value": 0.001,
+    "source": "src/run_controls.py"
+  },
+  "pc2_kill_avoided_skyjet_scan_1mas": {
+    "value": 0.0075,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_n_fits": {
+    "value": 10800,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_along_ratio_0p5": {
+    "value": 1.000913,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_std_z_0p5": {
+    "value": 1.071503,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_frac_pa20_snr5_0p5": {
+    "value": 0.953869,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_along_ratio_1p0": {
+    "value": 0.997482,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_std_z_1p0": {
+    "value": 1.0625938,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_frac_pa20_snr5_1p0": {
+    "value": 0.9931232,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_along_ratio_scan": {
+    "value": 1.0033445,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_std_z_scan": {
+    "value": 1.1181176,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_frac_pa20_snr5_scan": {
+    "value": 0.9920273,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_along_ratio_bursty": {
+    "value": 1.0007631,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_std_z_bursty": {
+    "value": 1.1727281,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_frac_pa20_snr5_bursty": {
+    "value": 0.9915445,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_along_ratio_ecl": {
+    "value": 1.0008364,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_std_z_ecl": {
+    "value": 1.0988235,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_frac_pa20_snr5_ecl": {
+    "value": 0.9845361,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_null_std_z": {
+    "value": 1.0810275,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_null_frac_wald_p05": {
+    "value": 0.0866667,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_aligned_0.5mas": {
+    "value": 1.0,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_aligned_1mas": {
+    "value": 1.0,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_aligned_bursty_1mas": {
+    "value": 1.0,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_aligned_mixed_mis20": {
+    "value": 1.0,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_nosignal": {
+    "value": 0.022,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_random_0.5mas": {
+    "value": 0.025,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_random_1mas": {
+    "value": 0.0315,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_scanaxis_1mas": {
+    "value": 0.0325,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_skyjet_ecl_1mas": {
+    "value": 0.008,
+    "source": "src/run_controls.py"
+  },
+  "pc2b_kill_avoided_skyjet_scan_1mas": {
+    "value": 0.0075,
+    "source": "src/run_controls.py"
+  },
+  "jetpa_n": {
+    "value": 9086,
+    "source": "src/run_controls.py"
+  },
+  "jetpa_axial_R": {
+    "value": 0.0621938,
+    "source": "src/run_controls.py"
+  },
+  "jetpa_rayleigh_p": {
+    "value": 5.452301e-16,
+    "source": "src/run_controls.py"
+  },
+  "jetpa_dec_bins_max_R_sqrtn": {
+    "value": 5.9395615,
+    "source": "src/run_controls.py"
+  },
+  "jetpa_ecl_bins_max_R_sqrtn": {
+    "value": 4.8627552,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr3_b_par_mas": {
+    "value": 1.0482865,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr3_b_par_err_mas": {
+    "value": 0.3244994,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr3_dpa_deg": {
+    "value": -5.5792116,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr3_rchi2": {
+    "value": 0.9644031,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr4_b_par_mas": {
+    "value": 1.2279723,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr4_b_par_err_mas": {
+    "value": 0.1713657,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr4_dpa_deg": {
+    "value": -3.4023329,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_dr4_rchi2": {
+    "value": 0.9843489,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_postdr3_b_par_mas": {
+    "value": 1.2310146,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_postdr3_b_par_err_mas": {
+    "value": 0.216764,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_postdr3_dpa_deg": {
+    "value": -3.7052067,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1058_postdr3_rchi2": {
+    "value": 0.9601303,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr3_b_par_mas": {
+    "value": 2.3930692,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr3_b_par_err_mas": {
+    "value": 0.3038402,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr3_dpa_deg": {
+    "value": -2.3368878,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr3_rchi2": {
+    "value": 1.089173,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr4_b_par_mas": {
+    "value": 4.4066953,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr4_b_par_err_mas": {
+    "value": 0.242132,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr4_dpa_deg": {
+    "value": 1.5157943,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_dr4_rchi2": {
+    "value": 1.1003577,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_postdr3_b_par_mas": {
+    "value": 4.5302967,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_postdr3_b_par_err_mas": {
+    "value": 0.5654633,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_postdr3_dpa_deg": {
+    "value": -1.106212,
+    "source": "src/run_controls.py"
+  },
+  "pc3_J1824_postdr3_rchi2": {
+    "value": 1.0462497,
+    "source": "src/run_controls.py"
+  }
+}

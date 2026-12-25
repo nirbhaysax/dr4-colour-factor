@@ -1,0 +1,20 @@
+{
+  "name": "pc3_matches",
+  "fetched_utc": "2026-12-15T10:40:46+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": [
+    "SELECT source_id, ra, dec, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_frac_odd_win,\n  astrometric_matched_transits, pmra, pmdec, parallax, astrometric_excess_noise,\n  DISTANCE(POINT(ra, dec), POINT(164.623355075, 1.5663399055555556)) * 3600000 AS sep_mas\nFROM gaiadr4.gaia_source\nWHERE 1 = CONTAINS(POINT(ra, dec), CIRCLE(164.623355075, 1.5663399055555556, 0.0002777777777777778))",
+    "SELECT source_id, ra, dec, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_frac_odd_win,\n  astrometric_matched_transits, pmra, pmdec, parallax, astrometric_excess_noise,\n  DISTANCE(POINT(ra, dec), POINT(276.02945156249996, 56.85041415)) * 3600000 AS sep_mas\nFROM gaiadr4.gaia_source\nWHERE 1 = CONTAINS(POINT(ra, dec), CIRCLE(276.02945156249996, 56.85041415, 0.0002777777777777778))"
+  ],
+  "n_rows": 2,
+  "files": [
+    {
+      "path": "data/raw/pc3_matches.csv",
+      "bytes": 695,
+      "sha256": "66527317b99f232159abeedd23d66e1be0d38c39f716dc57e7b94e0b6869c242"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "DR4 sources within 1 arcsec of the RFC 2026d positions"
+}

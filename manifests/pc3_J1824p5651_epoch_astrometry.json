@@ -1,0 +1,24 @@
+{
+  "name": "pc3_J1824p5651_epoch_astrometry",
+  "fetched_utc": "2026-12-15T10:41:54+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "2151322077453975936"
+  },
+  "n_rows": 86,
+  "files": [
+    {
+      "path": "data/raw/pc3_J1824p5651_epoch_astrometry.csv",
+      "bytes": 169385,
+      "sha256": "2d67feef8a92e175e468d014fcbcc87248debe5d8ad845872269fb3d4269b8eb"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "J1824+5651 = DR4 2151322077453975936"
+}

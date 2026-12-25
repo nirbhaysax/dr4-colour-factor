@@ -1,0 +1,24 @@
+{
+  "name": "pc1_epoch_astrometry",
+  "fetched_utc": "2026-12-15T09:56:57+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "source_ids in pc1_sample.csv, 1 per request"
+  },
+  "n_rows": 4324,
+  "files": [
+    {
+      "path": "data/raw/pc1_epoch_astrometry.csv",
+      "bytes": 8464961,
+      "sha256": "90dd57950fb8d69a24c6072062ebdcc6213b77aeed6a766be78e1caf71dfbfd3"
+    }
+  ],
+  "code_commit": "788d8a9 (run in a cloud copy of the repo; the laptop shell kept dropping the slow DataLink requests)",
+  "python": "3.13.18",
+  "notes": "50 of 50 sources returned"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "v4_ap_rvs_epoch",
+  "fetched_utc": "2026-12-19T08:23:54+00:00",
+  "service": "Gaia ESA archive TAP (gaiadr4.ap_rvs_epoch)",
+  "query": {
+    "adql": "SELECT * FROM gaiadr4.ap_rvs_epoch WHERE source_id IN (<primary sample>)"
+  },
+  "n_rows": 15120,
+  "files": [
+    {
+      "path": "data/raw/v4_ap_rvs_epoch.csv",
+      "bytes": 5560469,
+      "sha256": "c46dcbeb59f5979794b43db72f2870a0b7f8e0cbaed42c2499fcf53d491bde2a"
+    }
+  ],
+  "code_commit": "1637c1e4d88c2e0fe34de25237a8dc5d0197193f+uncommitted",
+  "python": "3.14.5",
+  "notes": "V4-1 input; time stamps NOT used (OBMT issue)"
+}

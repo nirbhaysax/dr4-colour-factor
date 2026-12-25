@@ -1,0 +1,49 @@
+{
+  "name": "c1_full_epoch_16-17_followup",
+  "fetched_utc": "2026-12-18T11:14:02+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY and EPOCH_PHOTOMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "source_ids of bin 16-17 in data\\raw\\c1_rrl_full_sample.csv, up to 10 per request (earlier parts: 1 per request; split by source_id)"
+  },
+  "n_rows": 3,
+  "files": [
+    {
+      "path": "data/raw/c1_full_epoch_parts/6637578493744168192_astrometry.csv",
+      "bytes": 236140,
+      "sha256": "0a83ed01534e90300517f1a50df678d850c960ff7bac2605ba39cec8f9621319"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6637578493744168192_photometry.csv",
+      "bytes": 34684,
+      "sha256": "57b8b817c7e3db1acea7b5cbf832458e93e01f7deb2639b0bc98185b7e840150"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6743708028980941824_astrometry.csv",
+      "bytes": 104756,
+      "sha256": "c42ff84bcd12b82882a283c876d63495d2f93d3ccca6633fc5bb2b29f1519f58"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6743708028980941824_photometry.csv",
+      "bytes": 15031,
+      "sha256": "1f81c6259c6cd7105f9e3acffdb72f2605ab5c32047f9149e93b0b9c8565a38c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6759731241993744000_astrometry.csv",
+      "bytes": 94208,
+      "sha256": "81281328d1efb808ea5b6fd689c6794ae5841d7e29293c74e0ee0b4fbc4f8282"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6759731241993744000_photometry.csv",
+      "bytes": 13918,
+      "sha256": "08deb567e1aaa51d88a7011a96c1cde134a6cec6e5f3e8cdbf5f6e7a4de7ff7e"
+    }
+  ],
+  "code_commit": "f278b5ed5cc9ad2d333510b843af0d44f9e6d97b+uncommitted",
+  "python": "3.14.5",
+  "notes": "3 RR Lyrae, bin 16-17 (C1 full sample_followup)"
+}

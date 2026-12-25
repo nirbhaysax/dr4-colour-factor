@@ -1,0 +1,14 @@
+{
+  "c1_synw_n_stars": 150,
+  "c1_synw_n_transits": 11110,
+  "c1_synw_frac_outside_grid": 0.4235823582358236,
+  "c1_synw_grid_cmin": 0.4111353656,
+  "c1_synw_grid_cmax": 0.7894455095,
+  "c1_synw_cov_lindegren": -35.5047500395083,
+  "c1_synw_cov_A": -32.98782659753332,
+  "c1_synw_A_ratio": 0.9291102334427296,
+  "c1_synw_cov_B": -30.459821626274376,
+  "c1_synw_B_ratio": 0.85790835289306,
+  "c1_synw_cov_C": -43.3385286828703,
+  "c1_synw_C_ratio": 1.2206402984007738
+}

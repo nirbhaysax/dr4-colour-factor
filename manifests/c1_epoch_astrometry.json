@@ -1,0 +1,24 @@
+{
+  "name": "c1_epoch_astrometry",
+  "fetched_utc": "2026-12-16T05:59:06+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "source_ids in data/raw/c1_rrl_pilot_sample.csv, 1 per request"
+  },
+  "n_rows": 12754,
+  "files": [
+    {
+      "path": "data/raw/c1_epoch_astrometry.csv",
+      "bytes": 24989582,
+      "sha256": "11d0c56a90f2a490dc868d5e5f02606b3082c81a90121ac6d199986a6d047600"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "150 RR Lyrae (C1 pilot)"
+}

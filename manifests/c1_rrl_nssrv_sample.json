@@ -1,0 +1,17 @@
+{
+  "name": "c1_rrl_nssrv_sample",
+  "fetched_utc": "2026-12-18T09:13:33+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "selection from data\\raw\\c1_nss_detail.csv and data\\raw\\c1_rrl_full_candidates.csv",
+  "n_rows": 222,
+  "files": [
+    {
+      "path": "data/raw/c1_rrl_nssrv_sample.csv",
+      "bytes": 61063,
+      "sha256": "a455764680c7eec44bdf826a374bc230672bfeabccef80a771af627eb2c7ef0b"
+    }
+  ],
+  "code_commit": "f278b5ed5cc9ad2d333510b843af0d44f9e6d97b",
+  "python": "3.14.5",
+  "notes": "amendment 2026-12-17d secondary sample: radial-velocity-only NSS types ['SB1', 'SB1C', 'SB1ScanAngleK1', 'SB1ScanAngleK12', 'SB2', 'SB2C', 'SB2ScanAngleK1', 'SB2ScanAngleK12', 'Pulsation', 'PulsationScanAngleK1', 'PulsationScanAngleK12']"
+}

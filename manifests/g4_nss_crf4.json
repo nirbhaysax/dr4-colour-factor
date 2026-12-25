@@ -1,0 +1,21 @@
+{
+  "name": "g4_nss_crf4",
+  "fetched_utc": "2026-12-16T03:09:14+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/async",
+  "query": [
+    "SELECT 'nss_acceleration_astro' AS nss_table, n.source_id, n.solution_type, n.parallax, n.parallax_error, n.significance, c.source_category\nFROM gaiadr4.nss_acceleration_astro AS n JOIN gaiadr4.gaia_crf4 AS c ON c.source_id = n.source_id\nWHERE c.in_crf4 = 'true'",
+    "SELECT 'nss_two_body_orbit' AS nss_table, n.source_id, n.solution_type, n.parallax, n.parallax_error, n.significance, c.source_category\nFROM gaiadr4.nss_two_body_orbit AS n JOIN gaiadr4.gaia_crf4 AS c ON c.source_id = n.source_id\nWHERE c.in_crf4 = 'true'",
+    "SELECT 'nss_vim_fl' AS nss_table, n.source_id, n.solution_type, n.parallax, n.parallax_error, n.significance, c.source_category\nFROM gaiadr4.nss_vim_fl AS n JOIN gaiadr4.gaia_crf4 AS c ON c.source_id = n.source_id\nWHERE c.in_crf4 = 'true'"
+  ],
+  "n_rows": 4,
+  "files": [
+    {
+      "path": "data/raw/g4_nss_crf4.csv",
+      "bytes": 336,
+      "sha256": "7d2769c4c0e272b8ccce2ab2c61b9448560e05b5c582b0fc7b8298ade43052af"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "G4 check step 1 (QUESTION.md v2)"
+}

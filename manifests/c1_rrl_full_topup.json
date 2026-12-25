@@ -1,0 +1,21 @@
+{
+  "name": "c1_rrl_full_topup",
+  "fetched_utc": "2026-12-18T07:20:08+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": {
+    "bin": "SELECT TOP 700 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 16.0 AND r.int_average_g < 17.0\nORDER BY g.random_index",
+    "nss": "as fetch_c1_rrl_full",
+    "neighbours": "as fetch_c1_rrl_full"
+  },
+  "n_rows": 3,
+  "files": [
+    {
+      "path": "data/raw/c1_rrl_full_topup.csv",
+      "bytes": 1102,
+      "sha256": "0a23b734a2d8437b805382073d8f5f1d1b700e061a89648c498b192e6f0e02da"
+    }
+  ],
+  "code_commit": "ce0374726abc425b44a57f7a8fa7f742d5a00716+uncommitted",
+  "python": "3.14.5",
+  "notes": "amendment 2026-12-17d: 16-17 filled to 250 (candidates after the first 500 by random_index: 200 new, 112 pass)"
+}

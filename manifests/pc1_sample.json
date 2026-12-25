@@ -1,0 +1,17 @@
+{
+  "name": "pc1_sample",
+  "fetched_utc": "2026-12-15T09:06:37+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT source_id, random_index, ref_epoch, ra, dec, ra_error, dec_error, parallax, parallax_error,\npmra, pmra_error, pmdec, pmdec_error, pseudocolour, pseudocolour_error, astrometric_params,\nnu_eff_used_in_astrometry, ra_dec_corr, ra_parallax_corr, ra_pmra_corr, ra_pmdec_corr,\ndec_parallax_corr, dec_pmra_corr, dec_pmdec_corr, parallax_pmra_corr, parallax_pmdec_corr,\npmra_pmdec_corr, astrometric_n_obs_al, astrometric_n_good_obs_al, astrometric_matched_transits,\nastrometric_chi2_al, astrometric_gof_al, astrometric_excess_noise, ruwe, phot_g_mean_mag, bp_rp,\nipd_frac_multi_peak\nFROM gaiadr4.gaia_source\nWHERE source_id IN (<source_ids from pc1_crf4_slice.csv, 500 per query>)",
+  "n_rows": 50,
+  "files": [
+    {
+      "path": "data/raw/pc1_sample.csv",
+      "bytes": 21732,
+      "sha256": "e86fec6b3233bf01735f5c5454da3dab36bff7b78c192cab0eaad6d88a9e0e2a"
+    }
+  ],
+  "code_commit": "7392087e26bc9de739b34fc6ed4ef87cd1b12663+uncommitted",
+  "python": "3.10.12",
+  "notes": "2832 of 2832 slice sources found in gaia_source; cuts 14<=G<=19, ruwe<1.4; first 50 by random_index"
+}

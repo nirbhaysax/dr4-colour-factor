@@ -1,0 +1,24 @@
+{
+  "name": "pc3_J1058p0133_epoch_photometry",
+  "fetched_utc": "2026-12-15T10:41:30+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "3808373275462572800"
+  },
+  "n_rows": 53,
+  "files": [
+    {
+      "path": "data/raw/pc3_J1058p0133_epoch_photometry.csv",
+      "bytes": 13981,
+      "sha256": "7c2eb4935653d24cee99929c8d8cc221210120e04408013df8b8dc82c5fe227b"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "J1058+0133 = DR4 3808373275462572800"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "c1_counts_rrl",
+  "fetched_utc": "2026-12-16T09:56:07+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "SELECT t.g_bin, COUNT(*) AS n\nFROM (SELECT FLOOR(int_average_g * 2) / 2.0 AS g_bin\n      FROM gaiadr4.vari_rrlyrae\n      WHERE peak_to_peak_g > 0.5 AND int_average_g >= 10 AND int_average_g < 20) AS t\nGROUP BY t.g_bin\nORDER BY t.g_bin",
+  "n_rows": 20,
+  "files": [
+    {
+      "path": "data/raw/c1_counts_rrl.csv",
+      "bytes": 203,
+      "sha256": "288dae0cf277d7077d3b981fc1d92490db1ac65adb7581cc71d50e9e15df8efc"
+    }
+  ],
+  "code_commit": "4f09417a1b64ba1775c42cc93f31c0e5b493ef43",
+  "python": "3.14.5",
+  "notes": "review 003 finding 4(iii): candidate counts before isolation/NSS cuts"
+}

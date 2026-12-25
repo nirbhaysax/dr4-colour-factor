@@ -1,0 +1,21 @@
+{
+  "name": "pc1b_sample",
+  "fetched_utc": "2026-12-15T11:45:07+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": {
+    "icrf_ids": "SELECT source_id, source_name_in_catalogue FROM gaiadr4.gaia_crf4_external_names\nWHERE catalogue_id = 3",
+    "astrometry": "SELECT source_id, random_index, ref_epoch, ra, dec, ra_error, dec_error, parallax, parallax_error,\npmra, pmra_error, pmdec, pmdec_error, pseudocolour, pseudocolour_error, astrometric_params,\nnu_eff_used_in_astrometry, ra_dec_corr, ra_parallax_corr, ra_pmra_corr, ra_pmdec_corr,\ndec_parallax_corr, dec_pmra_corr, dec_pmdec_corr, parallax_pmra_corr, parallax_pmdec_corr,\npmra_pmdec_corr, astrometric_n_obs_al, astrometric_n_good_obs_al, astrometric_matched_transits,\nastrometric_chi2_al, astrometric_gof_al, astrometric_excess_noise, ruwe, phot_g_mean_mag, bp_rp,\nipd_frac_multi_peak\nFROM gaiadr4.gaia_source\nWHERE source_id IN (<ICRF3 ids, 500 per query>)",
+    "crf4": "SELECT source_id, source_category, in_crf3, in_crf4 FROM gaiadr4.gaia_crf4\nWHERE source_id IN (<selected ids>)"
+  },
+  "n_rows": 60,
+  "files": [
+    {
+      "path": "data/raw/pc1b_sample.csv",
+      "bytes": 27900,
+      "sha256": "b2692fe5f424fd8bc95061ab66b36a6304890e7b627ae243bca977c92a208f95"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "3425 ICRF3 sources, 3425 in gaia_source, 251 pass 13.5<=G<17.0, ruwe<1.4; first 60 by random_index"
+}

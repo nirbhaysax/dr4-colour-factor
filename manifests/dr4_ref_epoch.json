@@ -1,0 +1,17 @@
+{
+  "name": "dr4_ref_epoch",
+  "fetched_utc": "2026-12-15T08:48:14+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "SELECT TOP 5 ref_epoch, COUNT(*) AS n FROM gaiadr4.gaia_source WHERE random_index < 100000 GROUP BY ref_epoch",
+  "n_rows": 1,
+  "files": [
+    {
+      "path": "data/raw/dr4_ref_epoch.csv",
+      "bytes": 26,
+      "sha256": "c3daf7658ff84f62973111c9be038a48c453a2fbe180240cbd6603748261ec1f"
+    }
+  ],
+  "code_commit": "b891aea6d3e206b688d60d7f4115765c0b01bd13+uncommitted",
+  "python": "3.10.12",
+  "notes": "Step 0 live check"
+}

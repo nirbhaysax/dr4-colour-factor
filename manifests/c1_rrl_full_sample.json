@@ -1,0 +1,17 @@
+{
+  "name": "c1_rrl_full_sample",
+  "fetched_utc": "2026-12-17T09:09:38+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "selection from data/raw/c1_rrl_full_candidates.csv",
+  "n_rows": 1444,
+  "files": [
+    {
+      "path": "data/raw/c1_rrl_full_sample.csv",
+      "bytes": 390156,
+      "sha256": "ed4ed4f643909440f6dd6870a609865d98209af9645259006821834000742ddf"
+    }
+  ],
+  "code_commit": "9f2fd8d5c54c84bdf2828eae8ec231f2e7731ec7+uncommitted",
+  "python": "3.14.5",
+  "notes": "first 250 passing per bin (or all): no NSS, no DR4 source within 3.0 arcsec, not a pilot star, finite nu_eff, astrometric_params = 95"
+}

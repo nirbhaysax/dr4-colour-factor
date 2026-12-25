@@ -1,0 +1,17 @@
+{
+  "name": "dr4_step0_sample_source",
+  "fetched_utc": "2026-12-15T08:51:33+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "SELECT n.catalogue_id, n.source_name_in_catalogue, g.source_id, g.ra, g.dec, g.phot_g_mean_mag,\n       g.ref_epoch, g.astrometric_params, g.pmra, g.pmdec, g.parallax,\n       g.astrometric_matched_transits, g.ruwe, g.ipd_frac_multi_peak\nFROM gaiadr4.gaia_crf4_external_names AS n\nJOIN gaiadr4.gaia_source AS g ON g.source_id = n.source_id\nWHERE n.catalogue_id IN (3, 4, 5, 25, 30, 34, 35, 36) AND n.source_name_in_catalogue LIKE '%0851%'",
+  "n_rows": 27,
+  "files": [
+    {
+      "path": "data/raw/dr4_step0_sample_source.csv",
+      "bytes": 4719,
+      "sha256": "b33dacc6700408757271a2f65773889213fc609500230817a09995422743b776"
+    }
+  ],
+  "code_commit": "b891aea6d3e206b688d60d7f4115765c0b01bd13+uncommitted",
+  "python": "3.10.12",
+  "notes": "Step 0 live check"
+}

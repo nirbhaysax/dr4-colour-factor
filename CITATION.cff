@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Data and code: Gaia DR4's colour factor tested with RR Lyrae stars and Cepheids"
+type: dataset
+authors:
+  - family-names: Saxena
+    given-names: Nirbhay
+    orcid: "https://orcid.org/0009-0004-6469-9217"
+    affiliation: "Independent researcher, India"
+version: "1.0.0"
+doi: 10.5281/zenodo.25604043
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/nirbhaysax/dr4-colour-factor"
+preferred-citation:
+  type: article
+  title: "A Time-dependent Mismatch with the Gaia DR4 Colour Factor in RR Lyrae Stars and Cepheids"
+  authors:
+    - family-names: Saxena
+      given-names: Nirbhay
+      orcid: "https://orcid.org/0009-0004-6469-9217"
+  year: 2026
+  doi: 10.5281/zenodo.25604704
+  notes: "Preprint, not peer reviewed"

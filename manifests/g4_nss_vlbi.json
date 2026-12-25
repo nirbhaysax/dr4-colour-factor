@@ -1,0 +1,25 @@
+{
+  "name": "g4_nss_vlbi",
+  "fetched_utc": "2026-12-16T03:10:29+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": {
+    "adql": "SELECT '<table>' AS nss_table, n.source_id, n.solution_type, n.parallax, n.parallax_error, n.significance FROM gaiadr4.<table> AS n WHERE n.source_id IN (<500 ids>)",
+    "tables": [
+      "nss_acceleration_astro",
+      "nss_two_body_orbit",
+      "nss_vim_fl"
+    ],
+    "ids": "source_id of data/derived/killtest_candidates.csv (6,599 distinct)"
+  },
+  "n_rows": 0,
+  "files": [
+    {
+      "path": "data/raw/g4_nss_vlbi.csv",
+      "bytes": 71,
+      "sha256": "08436072598acc75412cdb6f4352be0f48cfcc1d24a0a825b20b996c3a5a9521"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "G4 check step 2 (QUESTION.md v2)"
+}

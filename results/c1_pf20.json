@@ -1,0 +1,30 @@
+{
+ "c1_pf20_n_cepheids": 1214,
+ "c1_pf20_slope_dnu_dG_median_cepheids": -0.1138736291204126,
+ "c1_pf20_sd_dnu_median": 0.023438442908589138,
+ "c1_pf20_sd_dG_median": 0.20355226104859306,
+ "c1_pf20_cepheids_both_gains_colour_bright_joint": [
+  703.6359632431423,
+  458.47328121555813,
+  796.3582393918866
+ ],
+ "c1_pf20_cepheids_both_dchi2": -245.1626820275842,
+ "c1_pf20_cepheids_f1_gains_colour_bright_joint": [
+  235.4849572294483,
+  153.54342321531044,
+  262.7398126240343
+ ],
+ "c1_pf20_cepheids_f1_dchi2": -81.94153401413786,
+ "c1_pf20_cepheids_f2_gains_colour_bright_joint": [
+  491.5040206689249,
+  319.60339960177953,
+  550.6995845841991
+ ],
+ "c1_pf20_cepheids_f2_dchi2": -171.90062106714538,
+ "c1_pf20_together_gain_colour": 3614.717576474467,
+ "c1_pf20_together_gain_bright": 2518.2844993791978,
+ "c1_pf20_together_dchi2": -1096.4330770952693,
+ "c1_pf20_separate_curves_gain_colour": 3773.9939219267994,
+ "c1_pf20_separate_curves_gain_bright": 2636.428566777479,
+ "c1_pf20_reading": "COLOUR"
+}

@@ -1,0 +1,1926 @@
+{
+  "name": "v4_kurucz_ext",
+  "fetched_utc": "2026-12-19T08:20:19+00:00",
+  "service": "SVO Theoretical Spectra SSAP (Kurucz2003all)",
+  "query": {
+    "grid": {
+      "teff_min": 4500,
+      "teff_max": 9000,
+      "logg_min": 1.5,
+      "logg_max": 3.5,
+      "meta_min": -2.0,
+      "meta_max": -0.5
+    }
+  },
+  "n_rows": 380,
+  "files": [
+    {
+      "path": "data/raw/synth/kurucz/ssap_query_v4.xml",
+      "bytes": 293290,
+      "sha256": "5f106d9df15719f7b29d79a7f4855e6e4618ecdb4a698e78ad065c4f35e2b17c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g1.5_m-0.5_a0.4.xml",
+      "bytes": 57757,
+      "sha256": "b53c73c7cb3f6018642e2c2ee6082d6466ed10c3c720b4708849a6d2553c1788"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.0_m-0.5_a0.4.xml",
+      "bytes": 57749,
+      "sha256": "818646e2795e41e7290ab49c402decbb6c18f5af7e01725896c14a35c1a5abf5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.5_m-0.5_a0.4.xml",
+      "bytes": 57769,
+      "sha256": "435591fabd0f339be6de11d542868c0c055d2221cd71106f0ac72e97107b500a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.0_m-0.5_a0.4.xml",
+      "bytes": 57736,
+      "sha256": "36dd306bf995116e06415a65a5abc2ade45ebb8cbc3aaaf8809e83a6cef22a6b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57723,
+      "sha256": "4a4eeea528822a2bc51f8464ee9b22333d8de436de56bc6628838068e96e795f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 57873,
+      "sha256": "8b512830197b51899c1f9d0ab42cd94246a858a68bfd9959abeabef72d1456cd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 57878,
+      "sha256": "f42f6826278a90dfd8573871a743fb3f31949dff8747e49edafef292dd2145d9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 57882,
+      "sha256": "68862648e507aa6611b745752e98734d6f8321bc4263576c2de8a9100eaa9ff7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 57882,
+      "sha256": "831c59478bb416e0b30a6c15da98b7d205e3a62a1333c5d99587a5d1833c270d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57866,
+      "sha256": "fd37266cb2f2e053f8b02b4c6afa62937515cdb4c8328055d1ed702866bab593"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58051,
+      "sha256": "7d9b3d52f93a625b3996dbbd1e54d5b8aaec7659be649ab714ee04f9d500cbdd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58040,
+      "sha256": "33abdb2599cf5631b96516186638414f23856985ff5029ba976a9317ca4cd0b3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58040,
+      "sha256": "b02ed2fc464327f91ebc5117f02c36d3dd0fce49260c99cc3be6c5db2c7ca65b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58041,
+      "sha256": "b0d6a372a174fb8d22b018794fd53de763d222c4593c9a37f4569dfe42633bc7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57996,
+      "sha256": "d0a7daf8e269b3a5855c91bd0db1270f0cba3115b933d36799d5d0e90826648f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58065,
+      "sha256": "2104b06fd491f56fec3f8740691eb7903123ff5e2cb3804e32a0f42eb876dc68"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58091,
+      "sha256": "0e68772653693074f124b050a3ef9a93fd146b0b1f1d516fef81780a8182acc0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58139,
+      "sha256": "536666056f501983cbaf733b498cc8da5cf2afc978abfc77905570c090fb6f71"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58107,
+      "sha256": "1ae16e396b789541bd3c58297b12c748cbb6ddc22a5c10805bc04960a48f9bbe"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58095,
+      "sha256": "95f4c1c9215c3f3775c05c36cbdc84c9d28e382061ca99d8143d32af401a61af"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58097,
+      "sha256": "ef4b49682a00fb77d2ae7ff21ea0b09ad7d738a06be9617d41c7d0eccb658ea2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58114,
+      "sha256": "cfd88beff0dbe4aabfd77aae40fb200f48870db45b5feb4e07bbc3fda8b5bfd6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58147,
+      "sha256": "f80a1d1e325311c166951f4d0f8b72c4970ee82cafbbdb54706788e6db5dc789"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58130,
+      "sha256": "41c46e4c5b1c7e570cebc77cfe190598436f9ad5e21696542ce79347266892d0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58129,
+      "sha256": "71402d249b5f62d3ba82079c60f13e85bbacfd2f5de400ec7ef6d992b3d0ab15"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58075,
+      "sha256": "770685fb25d63e87ea4c5bde6bb4570ddf8c665ca833aa175d43a9b4f56a7038"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58104,
+      "sha256": "f3b083d814c7a0713b35e063fd5777cce8ae2e70ddb60ef57c071b4b5db381de"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58111,
+      "sha256": "83d2ad87707992b7ef5232f081fbd2ace650fba68ec80352e8236f7a0164083b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58106,
+      "sha256": "43ccfac29ea6c2d4dfeb4794c4c8ff19175d90188176ac1f2a80d93f3597b0af"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58121,
+      "sha256": "ccf88b75649ac0799a4025ca4382e1d26b961c48738715b8235ce71d90f45847"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58099,
+      "sha256": "0b1dba6b7ec49f3c05d8510f888ec19121dd55bce1b3d5a525d8b6b6964333bd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58085,
+      "sha256": "ab81420840e742902d7e0fa5ea90f35a38837c901f0f6d32bf601ded25638d0c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58126,
+      "sha256": "725c5790dd82f78778d871185bfb67347e3a833e5766e816fb2c7b04b5805e3e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58178,
+      "sha256": "99b8d59e03eceefe6f93cfe512bf5fb39088f6698e018d3e499d1e24b3c2c068"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58240,
+      "sha256": "4fdae65cbed5761eb227f498508df4366ecab301881a2726afefdfa47627865e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58163,
+      "sha256": "7b3f62f7d1469b0a31790b8f95d2158727d3a1a66906c5fd510bd2a3f8c73c3a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58258,
+      "sha256": "9fb791a49357d65ec343dc4d7da30f71e89faeb33a7ae572756c3a576931c1a8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58316,
+      "sha256": "ff886561b2957086ac5049d45e007f0bd1ce895b2dbc60cab2a7807ad686ed70"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58328,
+      "sha256": "0b6a0df526973c9db12f133e2c0d6c9dbd4e6c7e3853315b113671b3b055ba24"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58326,
+      "sha256": "abf2b027ac620986dcc863c1feddfe80546c944be6936b580e58acf44acee559"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58267,
+      "sha256": "b0bf331c9e5dc6d0704997aebde41c5f94c01f45dae6f5bf7e6a556bf3c47d2a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58383,
+      "sha256": "283c21648be3d4dd73a923bb097ea08a3e4e0cdfeb1fc722060337ac772d572c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58416,
+      "sha256": "5ee83ea20fb16e9b3aa94821c7b5e08ca32e93526a98d4deab8a40a61845884b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58388,
+      "sha256": "93edf1cd12fe67adf2c8a435e691c3bea17ac4fa968423eda738530e6be49cdc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58446,
+      "sha256": "f185bbfc89c31bb9d0750d1aea914c7052a65e8622ade45abc6ac1f3d97ca9cb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58020,
+      "sha256": "a14ffd1f7592f7176765560ff67b42fcfe1999b75dd2ae2d843d55a48fbb42fa"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58345,
+      "sha256": "4c0bdce0807c9ba8be07de514370a7a0085c10e2ba9059464c57b0d56f3bad50"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58511,
+      "sha256": "74da0fc15bd6188b069d71f45e492b2bd4fc2c263dcd9900a99dd95f21bb1e14"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58503,
+      "sha256": "50ef6570e502532486f61839362404804a5d4b4aad6cb29d7ce3ad89e47f5110"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58536,
+      "sha256": "251f3cb4e9992b76967cdd56f433527daff33ecad8e57304f021b7c35ac8f494"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 57682,
+      "sha256": "5fd414da210c3f33cd9f936ff538851c645831405821402afa99dc8bdfcccffd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 57875,
+      "sha256": "bbdaa37f8c40e194cb698c4ac1fffeb2c8f810e1a758512a2ecedd4337a9d9f6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58059,
+      "sha256": "2b9be04693bf155590a4f5a9dd00d87872af6f742f7f4cc62dc1de03142dd923"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58212,
+      "sha256": "b3ce397373d8330060145bd831ce968179bb02c3429264fa50b1c569c8661206"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58305,
+      "sha256": "bf5b831145d76f7baed363ce2bc3d54db217e388a1ed58a1f40749aafcc2dbfb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-0.5_a0.4.xml",
+      "bytes": 57009,
+      "sha256": "10c1dacf40bdb782000423c1161b3f6774d6534b475d91b8f20768da1531de88"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-0.5_a0.4.xml",
+      "bytes": 57319,
+      "sha256": "454d1fca2950aabc66f0d8ae6ba466632200dfc738e82e82a277ba8e657a1728"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-0.5_a0.4.xml",
+      "bytes": 57489,
+      "sha256": "a0a78a999b5823eb79769b4af5720cc562ea9d19079f518e56dcec9b35b7b502"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-0.5_a0.4.xml",
+      "bytes": 57712,
+      "sha256": "78c5d202d64038b2586bbe5a5576dee3c8f3a4be0005fd0b4d6d9967a523ccba"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57855,
+      "sha256": "2496e9b04b1c26147aee49461c617891f225e0d28f6172afdaedfc6bbadec8d9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56547,
+      "sha256": "c1be2d8381e20327d1c63b7452e4d5eaaea5adf7b1836630427306b26ac040b1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56751,
+      "sha256": "dbb128eb9ab9065e99f458c84af43ab1d7b29bc0ae652cb192ca1ae66f4348f5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56958,
+      "sha256": "5d335b6328e4054e57a01c0ec9e5c739768b02856e7ffaafb2b2017d132851ab"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-0.5_a0.4.xml",
+      "bytes": 57151,
+      "sha256": "83054a0c630aff30788765dcf2495cf2dbb90f9db3f7c286691a052053352418"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57382,
+      "sha256": "b9feb4478c18c0a3589a7fe4dda8765e6766fcb22ce801c2da9cc073ed52b208"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56630,
+      "sha256": "7f8ed311f972386e39037a82f6a3c6c0d55468f9ecfccd26ce5ddde9147ace89"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56711,
+      "sha256": "b448687408ab43c149ac8d897d16998d74127b48fff9d19e999ecc72877154c2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56725,
+      "sha256": "955b4da0e9c6f7d9920bc4c8526df90c1c4e0291a4d5e29412912355256a0a30"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 56774,
+      "sha256": "469ddd533354514a78ff1e5e4f0f12dc7b091f4c47e9c02b8474e6b81e8ca461"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 56894,
+      "sha256": "d5f7d031bfec2c635adaac5c1bdae45f51e8f88ce8d00947f344e359ddc75315"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56645,
+      "sha256": "2263eb476e8be3f1750f8520c96b45468fe2a0f9c8668636a9441936848dd983"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56718,
+      "sha256": "2433dfe6290e72fd73fc1b440d07c882537059ab201bf0fafd20e33b5068f007"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56738,
+      "sha256": "d032739121ec83c70c67b2c153998cb0fe429e987fb0c93bcd45e0b7e9e546ad"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 56765,
+      "sha256": "8c35322bc4ef44460300608f83bdd5214b27732efb4719b733643fa60f8b76e0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 56803,
+      "sha256": "ab887c61ac419cc137d45928bcecf6c38bac195dc8b1ebec1b9f0cffc92df268"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56821,
+      "sha256": "441c07c7b36a84f97502cabcbb65443ca3d5c9fd2b2534bf3133798512d68cc9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56818,
+      "sha256": "9b0dc8942f26179cb826997eb8bb224d22f0f2b7cfc9b93a6f30240eb3e6ddd6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56798,
+      "sha256": "b7a00dfe5ef500f3cdda6e86742a4d12b7447011be155b2bb70cf33f20591be9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.0_m-0.5_a0.4.xml",
+      "bytes": 56819,
+      "sha256": "6eb296434ca4de4b2d2a99eb08d6937e364ec2bcd9b3a80165daa278c18fbeb9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.5_m-0.5_a0.4.xml",
+      "bytes": 56871,
+      "sha256": "9fa1f778091d97e7d6f1cb9c33e7f65ffe72dfe5e814cdbdde49a1c1433a8cf2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56950,
+      "sha256": "fba7c43287ee43f51adaa0a79f51b3c5d878e7674e007dc4562aeb5e5dd97309"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56896,
+      "sha256": "13baf722bb1d9101216e8d810f691f5f157de8a3664df9effb14e6afb4ed36bd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56904,
+      "sha256": "2759f8f64172a0b9968e00ad07832dc2c71877dce434569640cae10f411cde15"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.0_m-0.5_a0.4.xml",
+      "bytes": 56944,
+      "sha256": "9be1662c3de06364d45eada1c6a7f321f77ec177e4593924659bfe9272bdc958"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.5_m-0.5_a0.4.xml",
+      "bytes": 56907,
+      "sha256": "8c97aec29d5f4918f5abc96feb9c6b37d6b89c6f7c1eaafa70a7204ad67b5a1a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56982,
+      "sha256": "83ca19669048960b92b718b713aba1835090cb0ad2525443c45c026eb7f20b89"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56960,
+      "sha256": "d7bc1d26ae88fd6f76d7350409baae2d1670a8a48eda0ad4705e442bd9b01641"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56991,
+      "sha256": "2b3aa4f5e6a4312e91bb0ed5ebff8cb94f0e008d3ed97bd3cf48bd60f0f05bae"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 56981,
+      "sha256": "dc2ed2b5f8e35787b881e1a63c76dd9bd912c59eb98de51a6138fbae6bf87928"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 56980,
+      "sha256": "38325142b23a3ef8bf62ec8c065442a4c9b71634ad51ba22e7d75e2874bcd5c0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 57049,
+      "sha256": "43c11e8b2f920e4959b9b399aa92fed4d92df1692548a58f1f2c6fe29e1fc72e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 57013,
+      "sha256": "b40807f1de034d558978b8753862811ac424d93aeeb416729e3a4856f9797c1e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 57050,
+      "sha256": "60f022c3e25706201733be68a97711847de277dd307ed5c8098b4506af421d32"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 57062,
+      "sha256": "e291c111dd26789d86db9c8e1d3c4a741fda371dba89b6bcde130af89780453b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57049,
+      "sha256": "f60a0c38c451ca3bd07a8d63b7f4fd350af11395496e26d1f0e4c98db3608df5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57750,
+      "sha256": "9a412fa21d8295007ca6f574fed591c689ebc4ad0ba4c96872d47f58e60a97a2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.0_m-1.0_a0.4.xml",
+      "bytes": 57727,
+      "sha256": "c2baa87c3b5ce11dd7c2a207af2af2aeab5668bd87e40a5c9cbf238047a5b061"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57723,
+      "sha256": "2174a931b1934933b4860e078c55d9b76d34557e4e366b3bce1c39673dc6865b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57702,
+      "sha256": "0f22fed24cf5f2686774324f13f313a4960edbdbb82ca964718c9f3b54baddda"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57675,
+      "sha256": "e3bbd9b9eb78245ebfd08fc82f39816b00fbeb0a3b64322dc1d6877411db9934"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57893,
+      "sha256": "963916aa234f66d5d5d1494e8cf63fdb30f73f1c052cf5c855bb5484c62145d2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 57904,
+      "sha256": "34e5626c25770c17607883400beda15a1faefcfbcce683d848b8ba7ac49b8a55"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57888,
+      "sha256": "dbf4b04798ef91e4fda3eca5043d43871e4cf06425365336ea1c96479bfa26c0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57876,
+      "sha256": "c9d356531a50cb66127b4df4f9240fbcf13437d24a3d3d7b84fa44d47d05a16e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57834,
+      "sha256": "c0c32f7dd5786f1cebe2a522de9cb80adcb4a94ccf18c4df1c0e8b69f50fdeed"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58025,
+      "sha256": "c44431d23eed4174cd852e0d2c0cdfe4b0b000c9ab382bc9ea7cb29ac51c180d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58028,
+      "sha256": "38b3e769eef09b3274e1b14b876dbf7aeaead24d29b8da976897157687b28132"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58030,
+      "sha256": "27bd41c0243ca9783f974731ef9d96ea557c3da6643b17efc3c5ac72e3ed525a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58014,
+      "sha256": "6e111890fefd02d43529da49d1d28a95d92f7a5e31e0e2b850da98c443e0b6d8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57992,
+      "sha256": "1bf4cd004049cb2b81a1f1cf148b04fdbfa8b265fca7e367230ec487591753f7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58078,
+      "sha256": "0307ca8c86fe150860f85915f68e9f2ac0fc37eb1726645a034adf2d8262b2ae"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58105,
+      "sha256": "50273be25c4b986919e90880715de19e26293ee9fb3dd098048b41b0c3798373"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58075,
+      "sha256": "db16448a3b68509f98809537169519c84844023177b5aa810d60f6b786b4e2e1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58081,
+      "sha256": "3618e78cf264d4fdbf19b0c2bf84d949adf363269172a5ef260aa6761b4d883a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58058,
+      "sha256": "1888c7e604a5e884f688f86a55ff0389fabe37b5e30fa485490107c926f3ed1d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58058,
+      "sha256": "fcbc1b5a73f84b3fab7a4e7d3013dc680ab62080aa21a195ba21474841d246dd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58084,
+      "sha256": "9fabb5c647020187336aad0d4e2c6196dcc513541a629b4ef02e4e411388d7f1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58092,
+      "sha256": "4e4d7f6c4e921f53e0b88804007fd82705db26b5ce9b1f062ac313220650f5f7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58090,
+      "sha256": "f5a27025a45f3769dbd007485bd052f261083deae718d900c339b4f0ec69f889"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58095,
+      "sha256": "0c10822b11b6c5916ef300b91b3a20efb79f816157a22cb08d007e9b8231e867"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58044,
+      "sha256": "1fbfeb167552ffb859d9135a33dba894d99c77fcf7b77f6a94114f8cddc2287a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58085,
+      "sha256": "2502710b538c909ab3cb9bf346aeec97bf00f1384341953c2990652c582e7018"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58148,
+      "sha256": "e30fee7bfe81c6f43314bfd057c71ad9f6a1845c889d33d61140ca2b0bbfdfe3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58205,
+      "sha256": "e95fd66fe15e8825e40babdb10f8ec6fef8aab208f8a1edb26f273d5f7c9fd23"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58218,
+      "sha256": "f1a3d368e9321c094c91da12b0cfabd78a27d0caf5b1f7a5c310f328fbe41504"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58156,
+      "sha256": "2aa018e661a53109b4e25e4500a91d49a8eaa124563a8a09b18d7a984b1781e7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58233,
+      "sha256": "fc610dee5f85b0dac531afb13d8c4fd3c1861a89be1da4e828fb8baacd773cea"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58290,
+      "sha256": "cacf81911b43e23177f35974abdd528f09dee8e04c204f4fc28d68253746abb6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58319,
+      "sha256": "357649798256aa1878ef18197b0d3c0c0d1bf1d71f57cbb74ab7a362aa27d417"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58327,
+      "sha256": "38705c2a0217fa3c264ab06ed9429aca637b85afe8aeda46c9a565c61a62755c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58326,
+      "sha256": "9cb4d2ae7c2bf58e2a63c1707b85cb8f585ad9d211fd2fd8b11e799fc4c9eb97"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58343,
+      "sha256": "2cf6bb37627bbfdec928d1a2acc66a9211d210bfc9105b7309a697a82409500f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58399,
+      "sha256": "21def92b750358f84bcfc40912090e7d7afc2e2c09ee7c6ed08b3942d4ced6f8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58406,
+      "sha256": "9940573bc5ab0c996bcd262970a98bd60fb7786f7794000b76822c7ffa17c873"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58429,
+      "sha256": "149c4506ebba504cc4fe718583490dbdeab316d2b93434ac3bc7cd6eeef15b80"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58259,
+      "sha256": "e364159644f495899a0b191738a29a3e5c299da078ae5812c516d3056d25b6b1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58429,
+      "sha256": "b318c1bb243e02c60ad569314fc37e41aae739282c0df7672be8ef600dffe64f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58458,
+      "sha256": "50a5307eda3c4d578759fae25ac71c742f9984825dc1f3c5fdf847d63674ed46"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58489,
+      "sha256": "da6930c6cbe0614f1cddd30d4f3b4f1a5bc0e9021e696fdffa3c7b4d1fcd43f2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58497,
+      "sha256": "06e8822447c0ca114b16e76e57842da1c0b13888b0f94f676aa78414f8ec4213"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57862,
+      "sha256": "1740e6f728a34c9b8096eec4b248d2b148a266dd3c81215e5245bb553bba6637"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58093,
+      "sha256": "09fa6e16234308dd7c12fcac61964c766c55b89bc8b5302881ad3cccc206fe60"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58282,
+      "sha256": "1488d35a389f8e41ad6deafdd1f15244fd40b13a58bcec20cbb85484d8580869"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58382,
+      "sha256": "26aa1fe781457c5cf92f9b67e8500e5b7d4dad19d08faff06524cf3b2ad2b8d5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58519,
+      "sha256": "ee06a916cb5a5973912f0b7ddb216e075e9e639b76df2d5bd1232870d7ea8924"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57376,
+      "sha256": "193aee75ce2ee9bb97658d49a86e2af913ae43ce31fbab3bc6df7013fd551096"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 57516,
+      "sha256": "b4b63de829154c147151d4b45a0f0d668460480c84b4245d0f2d47efda880e1a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57777,
+      "sha256": "1a24d2c77da4a09f47b4b8d1dcd74f91adf29c45c0dd3c1f4dd930969a8826eb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57998,
+      "sha256": "27da39cd9292c5d7e35048a9e94a5238a255c422b942e9b196f57e38267668a4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58096,
+      "sha256": "f9014acac6e2059f3db425c484d07b03470d3685087a1b1b0472228a41707a61"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56800,
+      "sha256": "5943fcb1653c5755cfce7acf586441ce0e369f4eb5e5051d1013f7fb1e77f982"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56969,
+      "sha256": "a81cd9f62cd1c5b6d99b12d824a9ddd942751ee4fb7ce996d6e69362c6a53568"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57241,
+      "sha256": "872086e86798dae8f038ee27d43ae94b1fcdc4377afa3eb0d3c72ae8180962ec"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57460,
+      "sha256": "13b2ca36ea443c74faad9007028ec95802d4d85613cef296cb5b86f99fe66db8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57641,
+      "sha256": "bf9c4d1ee1585df92f921db136f0b6e5d66b3edeb59c10dfb7c165bbe2509735"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56619,
+      "sha256": "a4cdaebb5ca37fa3dc10b9c0c669582c68b822dc5c19e39bcff2e6a9f386d73b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56612,
+      "sha256": "f1ab3457a606e60ade2d1471f230a752dde162e95906c0c36a303ae0a9eafd90"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56750,
+      "sha256": "33e4cb3ad129e8ba6256f64f8309daa3fb49f9e1c3013c8255d9ab743b7b012c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56943,
+      "sha256": "ece566f2543c82866562f173ebde2a4357c99de68f17dff326f49636708b4279"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57155,
+      "sha256": "f1760fad11590b2b3fb3d21c0d5761811e7ae2045839ce241d2ef0f5aaf722ec"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56664,
+      "sha256": "cf379add8110e546269323858a4c787dd7e4fa8e73444b690b46c9a9ce38537d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56688,
+      "sha256": "e9a2aef051744bbef36de3b37da6247fde16bdc52803a93fa6a8d78bf4241af6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56724,
+      "sha256": "d003ea19a4f272a24c14cac26491ab8706a714866cf0d4f7f4ca4938bf91bf96"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56762,
+      "sha256": "d6cf6a2f4184e88d948c96bf667b557e5cea007a74f32aa848f607119df1acec"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 56767,
+      "sha256": "6138e2be9ee237573b8000428ce0e5cadd7fecb9aeaf0c0b3e3e184a8e3fd667"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56785,
+      "sha256": "00e3ee371954eefbb288935a7bc8235d1364720c0b730d0d8d879186c4df7dca"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56800,
+      "sha256": "cad1aaee130d126cac030eb90283d41a82043915a3803a5e540ef054c0ae9729"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56767,
+      "sha256": "60f899530fa41b8da9c50b9de20227746e42cec08333c6086635a6bdc204930c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56806,
+      "sha256": "a3be7d17f8081d5bc9c63b3ca71444be68679c56177af1853fb392e17e6d7d56"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 56838,
+      "sha256": "2df1c56c23fb1cbc18a50931f7c384763f78735c44f21586925ed67b4ab42ae5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56912,
+      "sha256": "f907e5603c930faf556955fe80c9cd1128fc597e3197cdc072d9f3391008f7af"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56892,
+      "sha256": "992adb85cff55818585270f77c9c79b0ccfdb4e2594aa9d9a3f600a159ddd075"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56884,
+      "sha256": "a7c9e918349da487680c137872f31446b6f6c452784e57557783f0c6b4a81e20"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56939,
+      "sha256": "24bb844d5e9f10af0f5f7bb3e7b5a430e32cd3a54a50084f28cc90324f928dcd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.5_m-1.0_a0.4.xml",
+      "bytes": 56918,
+      "sha256": "e6b77c7c3cb4deb6ebf05cbd58eca9327aa34d5a2971b67afa98d1702bfdfbeb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56950,
+      "sha256": "8aec6232d62783f401fce8bfd153628d6581922b34a75a2aa2590966db67d2ab"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56954,
+      "sha256": "dae6f6b47e144a3d707ee92f6e7543f6626da02f2f35b36892e823d64414938b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56946,
+      "sha256": "da34c870afb7b414422cbfbbe68dbc3d134c8e7acaf6555a4ded2fb058700e2e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56982,
+      "sha256": "3b29a54f8683e30ce2df692dd7a7d55e7fd73800be50e730ac07693f9bd82eba"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.5_m-1.0_a0.4.xml",
+      "bytes": 56960,
+      "sha256": "49d3528b4d196c209f41fd2694126ef59523593e94e0ef10a38a369737a76a1e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57025,
+      "sha256": "922ae42bfd33f033d68e247ce4507ab428bd8416fa300e88d379fe00229ea188"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56995,
+      "sha256": "0beefc9302961f2bdc24bc26482eb7aa3c53a61e360ea79640693a2a05fc9391"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57018,
+      "sha256": "326f9f23f3b5ffa878cc3fa6bbe4ec56bcd3c9201d6e7f7c33a2f89e29040a1d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57008,
+      "sha256": "b04d9ce4d3607dcb5b59778a135f29b1234277fe9f2e4566e9f5c57df8d579ba"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57064,
+      "sha256": "0b804d9120811652686ddce2ffc15c8a87caa78fbd3f5f9c26e3c9da78b1e53a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57121,
+      "sha256": "de7df2feec268709d55420e38813cd05987f1ea45cc31c8eb7c114bd69f00535"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 57105,
+      "sha256": "3176e7ba0bc82d8c52ad73affe4b81a9ff3e47ec9048195d15aed86395049ed0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57123,
+      "sha256": "9a9461f89a6d4709df54b863f660ede5c00245cb107541d4fefe29c613ed8583"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57132,
+      "sha256": "750a03e6d9dce2b909f7cd7b306dff00927fe37fb2ae9282b99283b64d112de7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57112,
+      "sha256": "8d2a14b8f6c788e8932991050a3e8b2619b4e9dff47c83cb79c429553cbedf5e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g1.5_m-1.5_a0.4.xml",
+      "bytes": 57716,
+      "sha256": "2c4de6e10ca5b5fc81b8186db94531ec72802066aba11dad17087cafdb7b896e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57692,
+      "sha256": "fade9e09d3a17d901ae73fba0eeeade6e2d0fc6c7fc8df0bd8ac5448e44b6759"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.5_m-1.5_a0.4.xml",
+      "bytes": 57672,
+      "sha256": "510fa26ab27c31e99b488a44ffed59563bc3de00e4c49a86a3a665ab2a4c0432"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57667,
+      "sha256": "e02a6b456fd58ed73fed0bfe7a1ef3f0a5df45a7a6843bd5e1234311941bce01"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57658,
+      "sha256": "319d15b9bf9eef1a803ce132cdba02bc5b7a6c63e1037b59d74f46e972b0c92d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 57889,
+      "sha256": "09ba0a5712792867491ef9c010fd71f5be55ac56115786e180c6e67f9c24b493"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57883,
+      "sha256": "e94c15ace4e51c76ce8982904e5e6a2be5f6c7be6c9b297e991e9694cb3ca82f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 57879,
+      "sha256": "d60fdfa570e6a1ae94fcd36a88030e100ebe0e5ea9ac61f746d41a4a6263f07d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57857,
+      "sha256": "42a2a6931b9706d039c6204a243736762836e5a9f74e7c8942236cfdd6595226"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57864,
+      "sha256": "786a1f8912cb9f74fe8cb06692847e040ce5b4bf90f5157ed20b03499fa0a9c7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58002,
+      "sha256": "ad5fae027b658bb45d39f48366e3ae0a262e37cf102e4453bc4d400ad56485c6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57984,
+      "sha256": "81f0fed5a20f6e5078fca10db00fddbe3c2ff2b16a2d6577d0a3f150dd143990"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58007,
+      "sha256": "08dea42a43869e335261c940b9959aac40227ecb30bd01c340429e1babeb538d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57987,
+      "sha256": "ddae092264a26eafda5e49f0addd9804f259efcdc4d8ab32a29675637a35b902"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58016,
+      "sha256": "a39d00fc3ca641e78093b8e172127f2bfadf4a97bc5270f3af457f891b9334b2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58043,
+      "sha256": "3e951756403ee42816098a68ffd68e1275d6838cf21b36c1775efb2905e90505"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58041,
+      "sha256": "2cfc4bdf8ea9f7d9145ff92030f05162ab209d2e339ec2f97018ed65e77a2f2b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58064,
+      "sha256": "ec26689fa098bc6ce3cac6a49a0320f73478d6c2dbbf7fd8013641f9b3dc02e6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58062,
+      "sha256": "77816d1179fc1c0724fb6823f9b8ba21be2327724d3778047794f6f42b3ccf6b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58070,
+      "sha256": "6a5150109b911513cebfdb0849479104236d875c1d92b46d149104916ceb2c19"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58064,
+      "sha256": "e1633d21881e4ea1171be77ed0391f1a0556d15e2f196740c65a836f861c19d6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58101,
+      "sha256": "aa6dce8eff6eb358d6e30b165cee4f1bda32119eda996aab4007c8982698e080"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58103,
+      "sha256": "b89d054e1f222c2fd2f5f662fae1cbcc7677619991919345ea7151a08f3a3c0d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58147,
+      "sha256": "6d9d59dfa7ae6474202b2be888fdb7673960cc52d71966f75ef71fd424c3da09"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58156,
+      "sha256": "c1080246d7e970536bfd0a9b81dc689ffa2c8e0d76bf9a75e1c95f6c2af2b0e7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58105,
+      "sha256": "623c1c50c92017454490550e64ddb8574c5117da7a5232f788b558f7a197677d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58156,
+      "sha256": "989181f5d09c06aa4665f2178cf7a7c18d945d6a97fdc6e075de41b79e8c4b80"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58239,
+      "sha256": "ad5df158ce6833119595309df5695c2f9b2e47b502c852c006bc952f02910ba6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58296,
+      "sha256": "29728d7ea722cac25299207b012a9d7e5923a75b0616b470af2e178e673e4138"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58341,
+      "sha256": "7bf468af43372617484602b7d9c02e63b4af8f266c525b79b739013cfa9438bc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58235,
+      "sha256": "858f4589447ad21386bdf5fc48f59cc010de5c9ad260d97d9ae56bc4b0bd37de"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58350,
+      "sha256": "a1b94d06137e3e4430b339e1a430fc8fc26851b1894e40ea096d84374f86ca09"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58372,
+      "sha256": "d93654c5bd986af0030e48847fcbba34357f6c565f7f8ec9b76442f9233ee9f9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58402,
+      "sha256": "788a9bb92abf553f21e75e5599db95a290e1b2150e21796f7d798c62cd8ef944"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58423,
+      "sha256": "447a6c9bdd3305a6fa647ae5dcd44e29589ecc19a6cb09fa578cb8cf34cd7aa1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58349,
+      "sha256": "8f613a663c45cfed336e75dfb86b13695ff896a9e2470cf4996b8935a14061a6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58395,
+      "sha256": "0bf7fbeccbbce2b64cea2fdcee2f4fe57692bcd3915ac2eeacb78a9b27d1a7fa"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58413,
+      "sha256": "f476d22ad11d3b93ce56b91c818c09fcb3f6944e7fe523486bf4d07b0a88642f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58474,
+      "sha256": "c3fd4f0063997374178c2890ca85ad3cc5a9868be1f70e38742701ce81c2732b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58475,
+      "sha256": "d22b4a18e6ea8bc51c7ae3507989a56fec950cb661aa7b6bbce725bede33dcea"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58076,
+      "sha256": "923ed6975635d66061bc6b9dfe0208157216339af7eda095d378fb548b533a7a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58320,
+      "sha256": "d76c5310c005d6caa801b6e54d99daf794e671636efca6dbff10003aef036996"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58490,
+      "sha256": "68af2995eafc2082b22768c078ee25b9a31551cc1c70c93b10606c3e5be1cf17"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58493,
+      "sha256": "7f3b301d7c62a33ce648ec0296c05edc1f8fe76d7d1dd2642ecb99d2644ef8a9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58511,
+      "sha256": "c3314b6dedca9d2895cbf6db37a2f3ba1ef64510405a421e56064c599e998f79"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 57559,
+      "sha256": "e68bfbdcda7f6e41d5ba1db2d3a0eb757d48fba1a1ae8953db33a042a2085882"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57796,
+      "sha256": "1ec7f48d985e8e05d951db0f45a230c8dff1822781d02877bc8767a26b3031e8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58025,
+      "sha256": "a0845db5bc14f35a00d79a8e4b065209b15acd7c2f27d27c6dfb622df095b6b1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58189,
+      "sha256": "db5f05d7403777a8fe0800f9debe7ef83dbe3dedf5b959b6d2946473665dee2e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58313,
+      "sha256": "57f2442787471c52b340488298b7cd5d6e836f9e09485239d7effc2202523230"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56854,
+      "sha256": "53b09caefcfa0df54823d2af8699670903e5295484031d1353c8ead88d434195"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57195,
+      "sha256": "83106a0a18cdb3a1fcd17fdd35c5f52769618d92f291282e182fa6963b8911f3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 57410,
+      "sha256": "39d81824a783b46340ef5812c6365b310132c93a2559a000fb13951d2d37e830"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57654,
+      "sha256": "daf4805f1d5bd74d18bf2dcf192f4d7c15e528926c819e8ac470afb2c08935e2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57861,
+      "sha256": "4115d5f9aae4833487e7549ddbf6266130ac7d9ed6ac52ac65a5864284be1a9d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56587,
+      "sha256": "301613e44ec15a4ef51d598efa16fdc6cb0ca889bf8277052357c0f08f3f871e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56568,
+      "sha256": "d646b3019d216be716b72940cb1a3c448228866592cc1a193cafff5a3d131260"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56809,
+      "sha256": "8c6269083a3367620c056c3ca2e93014212edb7f3de3cf2f8f6b3ea0a7ff02d8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57064,
+      "sha256": "bdfc27dd5d967e5793e960310023a9d216add67c2051fea3e0165228539da4d7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57365,
+      "sha256": "8394df8e6cd75d4d12397fc90f1ef3e8429616d32d308f78977d3bf992246d30"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56670,
+      "sha256": "01cc0dac08202770eb8f7903385bdb90c6d9283cd989e8e05a1f235a62b3a78b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56654,
+      "sha256": "8d0e85ac2c25bbac745eebd4dc2b0fd7b75ce3bd675d1c711a491280520fdda8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56684,
+      "sha256": "8a50a895ddd51bf00c711a9e610fc925df2831771ee3ebb8da7c0a392bb09a98"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-1.5_a0.4.xml",
+      "bytes": 56711,
+      "sha256": "4a408ab5767bd78583d8efb7ffcd0cd5a9e971875c0a80ab87eac0908b091557"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-1.5_a0.4.xml",
+      "bytes": 56808,
+      "sha256": "9c381910213d4dd031d966c239e0cba0f3983d4e7ca82a62392c1cea98b195ee"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56764,
+      "sha256": "63fbd8e30ec0f7d3badade156da1fd159803adcb91e7170cd37b80987187c7fd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56789,
+      "sha256": "71b94c2a49949814942ed66e05b00254aab2b4dcbcb361acdb0c1c2fd4dcfbd9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56821,
+      "sha256": "1adc2748b6f359b268678198d4b637b8811a8801356a7ab0bc84e877afdd3bd9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 56839,
+      "sha256": "a3490fc074e4c5122cf81feff24a699bd0150cd5c346fa14ba39e37882959663"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 56762,
+      "sha256": "7b7dcde70192587652b72a26fd43492ef9dcf322473edb473d870839b3b9ec6d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56890,
+      "sha256": "1d1165adffb81286525345fc1c1c967838bd97e4b0f4699ac73a0ee02a5d293c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56889,
+      "sha256": "0728b64e66103481c1af92714c1bb635ff4f847fed533779731047f9157c6816"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56897,
+      "sha256": "3fdfccf3a27244742ed5832bb031491bad1236602887a3c70afe41b003c259f3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 56907,
+      "sha256": "b6a3272ccff2a0617a641f1dbab9b4bfeb5ce1d2e2cf90eb6124e3395541b5b7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 56918,
+      "sha256": "6ecaadcd76cc3c9d71c8844bda1ced3c8749995c0dad2cf98598f3383333e89a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56953,
+      "sha256": "cb39b96f75b5a14ce3ed2ffbc361c94ed78227ccbd5f06a82d726cc43d99b6b6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56948,
+      "sha256": "c97d7538230039e30f7629e79da7419c2717a412320a5e506d28805c5de05c2c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56959,
+      "sha256": "b6d5acf2f21760926cb67d68bd08c91f617b787d1ab57543a81603db5ae6cf48"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.0_m-1.5_a0.4.xml",
+      "bytes": 56971,
+      "sha256": "30ede0dc3a0888304cd26d1bf1e361dc68a93480bb60639013d07561947f191b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.5_m-1.5_a0.4.xml",
+      "bytes": 56969,
+      "sha256": "f05595524bd615a7d5a4dfbcdefcbaa4a7ab10f652413802e984190a17772472"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56997,
+      "sha256": "8e510c304e1fbb1b3fb59d2f0837f40e09028469cc3a1fbf4ba10e2222b471f7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56987,
+      "sha256": "bb3e40f0a84d0f2687d79a109ba77ecdf8a7017b825678ac98f496f9b759dc0f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.5_m-1.5_a0.4.xml",
+      "bytes": 57024,
+      "sha256": "b512ecf76f007abb26b5704944524cefbcbe84fee39523589c046027b9539083"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57030,
+      "sha256": "5efc5fa5d8b5b67b2a952e92c14fba7786cdefa08b90e77662b8a88e75ddb30a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57057,
+      "sha256": "a0e88fc55b5a8c019bab9096697d783a2f17f3d80e7e5e2c722767d449fb736c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 57101,
+      "sha256": "7a9aa5e99e674bc331e9440b651386da1d7ff7c4f1f00e811431bfa5aee25591"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57119,
+      "sha256": "ae05a740dcd529da50bb826c40e5eec47cab0013cd6cdbc0ee94fcc7a689240f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 57166,
+      "sha256": "323902df974de037493a2bef4222629a49a41274ce26f22c80b68de2bc3bc186"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57123,
+      "sha256": "e6aefb0a1715a0e0204dd6d09df0c66b9cf773fd03830f4c3cc7288004bb2488"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57153,
+      "sha256": "9b77a72185f87d84c82ba1f81aed5485a88a1fa4540fe721ff5df4d8f5e5c9a7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 57205,
+      "sha256": "4b90c4e74d6b1a84866b40fdd532e828648d6987b3e3c629059af6175752ec5e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57186,
+      "sha256": "2dbb57950e606e1a97c1c8f117dcc952b54a5a7e0f732969ffbc497877b105b5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 57164,
+      "sha256": "26f30c78456bdad51cd714a66c9c9e6fdb4f7b51b0c27c64d7950c1c94487f55"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57201,
+      "sha256": "27b9e595022d9c759664f1425a2bc1761d5f7e05cea5bf326faded017e0a39ae"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57211,
+      "sha256": "e91fd0c94c4d4053d7934813ffc5d015f9da99e88568af1e8f7567daa0641f88"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57673,
+      "sha256": "f22a98b7b34eb05ff50d8061896218be8a5387f5d3e03d5ffb5423b2f2fe5b46"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57672,
+      "sha256": "09f4b107b37f6c5a2fdf271b9a9084f8d78430f5f56c9dcb7c2d3306c81a8f01"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57654,
+      "sha256": "fd76a02d9899989f22cf8a205f28b08bf428c0d58490f3eb0c4447785fc4dd7e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57630,
+      "sha256": "a39b6540bbaf2e7060db9ccabd21899fd90b828100ad57a1a1fd05045bfe3438"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4500_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57635,
+      "sha256": "4c6d207749234f4b0e740674203ecd8750d7d745940adda0397dee238ab01bb4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57872,
+      "sha256": "fd3946d22fd218380a447e84b288be39babd7cb839e856451c0ecf6a15548cbe"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57852,
+      "sha256": "e9f8f5e7e53340d8cc6399311297f489df1fcd689b8850a97ef655f803ea7674"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57841,
+      "sha256": "80149b9d9e2fef63b1e2007fb5cc0ce0d925be76b28637fff68f2bc7024a2b72"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57830,
+      "sha256": "4f9555ccda6f811610191d9bd5cd4a18da44a43a8bd7b1786de8c3182febe2db"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t4750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57849,
+      "sha256": "d4e0e197497663d2d92031b56301cd2cf0942549d079f07e8a492a4574fded06"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57934,
+      "sha256": "32aebca90fddaccc83a5c9c04ecb2440d3f0b9f14ecdb0ed2be92aee141ca354"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57962,
+      "sha256": "ffe556b2475394f2e6235e6947a57eac1fa8f7e936577d70e4e17053be474e38"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57982,
+      "sha256": "87d79fa8197ccb5b08383b7ff954e63020359984207cdc75a007fb905ddf5cc2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57970,
+      "sha256": "7c6208c7821bddea8bb81aed26df07acffd83517f3f3d18d23dc22b00796fc63"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57947,
+      "sha256": "42bb1b7ec46c09d1a3a6f4d68844ab03a838eda2d11c59cfe4644b9cabc20d76"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58020,
+      "sha256": "230de258c9735455eedda489aaca1b27aff5906cef757a50a9107a596d6825ca"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58029,
+      "sha256": "a6508883bc4cbf422a8e9718077063cdef32e7097e586f2fd465781922616a20"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58051,
+      "sha256": "f3f0beb4a484496cbc658cd37a89545bc82ecc9c41388e7c0cdb7eddaa945e09"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58096,
+      "sha256": "b8d8400c3cdf2e050b090cff5c05e44f84533c0cc79d89a4756df9511952f58c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5250_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58063,
+      "sha256": "b3e8b82b82371e36ef3d6734328eb9b31c61d24f77d00c1466057c3379e99c55"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58086,
+      "sha256": "f13b32fae8e54879d259889ad63f71b94b8e838dcc54bab8707511a6f0da77cb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58110,
+      "sha256": "a4f1e084188db0bfe34620056453c4a59b7c609070557d73cf8505abdbd68d45"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58154,
+      "sha256": "94dea60b76495d9c8a5388048ff9cc08adec36a60d2c31c013eaa6520fdcc707"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58183,
+      "sha256": "f0cdc716d76692ba44ceb8e766c657b2e6749dc9ff70aedc2c614ddf6360dfc1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5500_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58215,
+      "sha256": "7aa5cdba898e3a16fecdb1b2c96ce865d257a9d679e713c5293d9b875de87627"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58194,
+      "sha256": "1fe79fe99693a5fed64019c065208aa52de2319f20080996403091ac1e5f0ae7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58222,
+      "sha256": "ae2f0217bb49ca9aa83c58b1b367ddb9117fda275bd66542e7c9b635e02fc942"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58294,
+      "sha256": "8640eaa5dddcaf123d90d4caf573e949fb9b71dbb3c7712302638d875d360b0d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58352,
+      "sha256": "2f11b47edfd44cc9415865bcfa096a580ed4c2ac0214d389838eebb00e5e0f63"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58354,
+      "sha256": "44a5c07ad7d2485ff1a806f22e03f0945ece7465ba421153a1c2efd378d6d780"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58268,
+      "sha256": "a0f643ee1c2310b991d73c30ec91f98ef3b448d8be544b4bf806433e0197d6e0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58365,
+      "sha256": "036a014a2dd491ed36d638fc442a59e1d4cd9053ab2e0c79bde8b6a65c99f0e0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58384,
+      "sha256": "2615e59d527179fe8889d55173f8fb4e4a71be4493c10e371e6c6fdbe10db1cd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58391,
+      "sha256": "5a55435626d881eb5d0f01fc70fec78694db99549c7d6a1ca94dfacc422c9c12"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58423,
+      "sha256": "98266cea531db675fd061c9edecbaaa2a273cb6b6800f200974572d630d9de8d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58237,
+      "sha256": "43eae50d9437c220e1e2e0480d43d07e8769c9571f7fbfc3c535e74509855e3b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58404,
+      "sha256": "a979174210b35cb0b1a321fe2d1dd7ab9414cd9ad2634cd711274b3a4e3c5f6c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58451,
+      "sha256": "960fe672e0c10b633e38fdcaa4f22238095743979922ad60fde82b7684d926d7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58431,
+      "sha256": "c410bf088e61f6ca87d097b47551e308bebe288db59dba9579709e10e57bac29"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58474,
+      "sha256": "14eb6eda1dada552a44349d981a80c2788b7af8adf1b8d38246a16e24f6970c3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57690,
+      "sha256": "023f811c8578c9ee7330705be8ebd371985816cf7796aca0e91b7a6612d66b21"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57973,
+      "sha256": "98a5a67c338ceff80dabb3a99be4700b92c34e7288e734b18428d046e8e61bc6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58264,
+      "sha256": "7f64c2b53197fc53f2ba53070531580df94afc8e20439b4ed974ab5a004a54ef"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58407,
+      "sha256": "1b4944839f658dfe9a37812d73984476ab2bca6fee1d42d4d4b8788e7e316966"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58486,
+      "sha256": "3d3236d973a00259ef6e8cc49c4b029dbcafb56ccf3681f7fd636c14abbaeaef"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56884,
+      "sha256": "ba99c8e82e14a8ce7d7f4403eec2fc9d32336705e4441712612656736505a59f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57243,
+      "sha256": "f8fcc3c1898a283cd7f6273a2d0058bba1a7164b9cb423a8ca10023a23135be9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57499,
+      "sha256": "d7dee4dd07c050e69e9e6f3a48cd3643dc010348436bfa05e4251abc68f4946d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57816,
+      "sha256": "0e75e2d42c8d4b3ce7c0bf5061e0841e36ed2ade25ca03a460f020466c71c111"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57994,
+      "sha256": "6bc628d6e76433fe30676a6b0669da2f3c22493a627dc0076e318b4119220fbb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56539,
+      "sha256": "78b618176d93dea07945c25837fd079c75ba12028645edfa02f0f3be2a3772e9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56570,
+      "sha256": "f9243038e8662d2a33955255151061d39723958c38cb7eaaca3d82a670a6270a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56780,
+      "sha256": "0263eb7db2683d2b659882a1fb3019d6be9e231424d68e6f5e0a21abb3b7d662"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57129,
+      "sha256": "777b246cf121789b2833727db9504e10bef45fdfbd86635dd833b5fc59aa75a4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57437,
+      "sha256": "73ef43b706a64d0b0a09da7d77ac8964fe8d09bc1911ffdba15f23510c59e2cd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56616,
+      "sha256": "14407c5e86512539b4870d7972cbcb65f78bedd7f983032f45831c0847131b13"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56663,
+      "sha256": "ff6c23b215da5e6f9d7f52476c5571ba371923662ac3debe92f1d4437ea87d92"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56680,
+      "sha256": "68ad7be6bdcad6d72a2f41615c6ee3999b0a0791d799eb6682983855e71b4901"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56718,
+      "sha256": "ba586124eb470a00f564107c81ee2a9a55efa94d2a8d43a8a3382ffeed3b141d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56813,
+      "sha256": "d6c08ffa5a242c62e4cce3e5df3b1e682ddc93884cc04f4b4492cfd75252e518"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56718,
+      "sha256": "046426e418ded1b3f13d1ae27e06bcbc7943a4f0c3260e14307a49206e9eca17"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56771,
+      "sha256": "9fdc5ad7792da6ba19736c407b829ccdc3a6863b23044aba6dbb4aa5dd1ab877"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56727,
+      "sha256": "6c342c1d1974275d1c848ce92715932fb0847fbea27f43e36421158a09a35ee4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56745,
+      "sha256": "c28810a3cc5383b55baad52410270800ddf2385cd7650f76a64121a222f530c5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56777,
+      "sha256": "a8ffb3f8ecc28dc99664bcd365837da774f1b973d7f2ab3a61c2d2832b7406d5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56843,
+      "sha256": "1982f1dd17f08ec81a09a174906062f9abbba83ff0f0b5a7e31eac1e5d5be176"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56848,
+      "sha256": "0138c234940874671c59550b5b03e9c8634ec145a068cb3bd77e5ca76a40c44f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56879,
+      "sha256": "b8fee3a0a7e55dc1e62228126cdf1f845a1078cceaec1c1a70a976211a649f66"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56858,
+      "sha256": "327d5e8f281a661d4cde1be48019a0c1f784b4be0aa97a9207105ce5a73591e1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56867,
+      "sha256": "a53f89434d8f21f2fe0209f6428d92e5386551cd388249948193257aeb73bb00"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56940,
+      "sha256": "1cf53f688fce6ea27e7bbefb75fd55d84a87005d880f074eaae122c04782ad0d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56920,
+      "sha256": "be5eadfb02faed877dce3ffaec1a26b6ab61d8ee98dddddf8c4f96303d579d5b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56972,
+      "sha256": "a1bc10699eb8322f031be2277c8e1abfe81cb4357793bc5548c18ff9df21820b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56946,
+      "sha256": "1f3380b4b6c7afcb141705974b2d5791544013c20fdce219dbf20e2c80a14713"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56990,
+      "sha256": "16814d37aaca3eb186a14d2bd9b24a550cc08ca176c9f3bc4e90b74da5e130e2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56990,
+      "sha256": "b8b9c02ee4456fe5bbdd6bf444f9f17369dd448a0b77677d95b81b788685308b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56971,
+      "sha256": "2c90a065e4d3b076dc2e6eeb162fc3312d9d98a29e5ac9704e64e94f4b918214"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57010,
+      "sha256": "9971aa43dab279eadf8bbcdca56ec97231633e0f0830f22ce09be73a6729e0ed"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57037,
+      "sha256": "4c383b5e47355a27c7601809f4122c241cfff9ccb96e229693cf7514c453e747"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8250_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57035,
+      "sha256": "3394764b95c7fad35dc9b77b835f6031f7501ccc210aada6bbb2fdfa745116cd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57132,
+      "sha256": "e74c63af1854868843eca3a952ad6ea4851409c0729ef44b6a8fd5d2e82fe327"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57128,
+      "sha256": "559774249aa6c51bf3d0cc9d4a6d3275f1f8c14e464bcd71abc4910ea376a4d3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57120,
+      "sha256": "47d1386755e0b88046a33d4a6cc76aeea7031b22ee8db7b1c114a47bf58ea2c6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57093,
+      "sha256": "e75334eb8ae41fa055cd62ef066061b698046f0c08c9f44077de00ffc9b81b64"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8500_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57111,
+      "sha256": "acabd3dfb3f14e35272227862ac9d019286b8ef495e176ceaee0b40f04de6dfd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57244,
+      "sha256": "babc4baab795071035830ae972fef4e3300d12a5ea2eefe9d3518672910e7c72"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57233,
+      "sha256": "52bc3c5a162acb4c02da5d1baabc7c29f94e4781b3a94f7eae720d55706cfb31"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57204,
+      "sha256": "958c852e289b88a0b99d99828ece63d83d74b4e74144ccb2f3a46393e0e61fb0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57201,
+      "sha256": "c17210a5247539ea5ccbbf17ea1a2700fe93c33cea397651d767dddace7fffcf"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57257,
+      "sha256": "5d7199520d1365fc2cfe7a991a24f43262eb341299ae69495a755f9d2779d93e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57330,
+      "sha256": "e99ca52a04881b7caf24a53a0b7804077e155b16733a74ed2e7d9b109994e7a1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57329,
+      "sha256": "cac94f44a6df945459000d3d0a887525f8f6321a0dbbd0ec8c3f6da04749c800"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57327,
+      "sha256": "69c6437ebfb3d6789a4cd4bb93ca8b0d8ab815a2f46b2b336b3fd27c7463a0c5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57327,
+      "sha256": "5bdbcf4c09313e20af92bb50c1749a46e225896cc7341ffb04f688e761ced2a0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t9000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57338,
+      "sha256": "7f00e5399f7152fe05fbf2a51f4b04d98de8e3d20c8c85bd694174f9f0bdf6a0"
+    }
+  ],
+  "code_commit": "1637c1e4d88c2e0fe34de25237a8dc5d0197193f+uncommitted",
+  "python": "3.14.5",
+  "notes": "Version 4 grid, alpha +0.4 (files already present kept)"
+}

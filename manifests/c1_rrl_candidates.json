@@ -1,0 +1,29 @@
+{
+  "name": "c1_rrl_candidates",
+  "fetched_utc": "2026-12-16T03:14:05+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": {
+    "bands": [
+      "SELECT TOP 150 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 13.5 AND r.int_average_g < 15.5\nORDER BY g.random_index",
+      "SELECT TOP 150 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 15.5 AND r.int_average_g < 16.5\nORDER BY g.random_index",
+      "SELECT TOP 150 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 16.5 AND r.int_average_g < 18.5\nORDER BY g.random_index"
+    ],
+    "nss": [
+      "SELECT source_id FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (<candidate ids>)",
+      "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (<candidate ids>)",
+      "SELECT source_id FROM gaiadr4.nss_vim_fl WHERE source_id IN (<candidate ids>)"
+    ],
+    "neighbours": "SELECT source_id, ra, dec, phot_g_mean_mag FROM gaiadr4.gaia_source WHERE <level-12 HEALPix source_id ranges>"
+  },
+  "n_rows": 450,
+  "files": [
+    {
+      "path": "data/raw/c1_rrl_candidates.csv",
+      "bytes": 112941,
+      "sha256": "d46d95c32d6366826f56d0015de7e513753d4ac602ec19c38417478d967b1724"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "first 150 per band by random_index with cut flags (QUESTION.md v2)"
+}

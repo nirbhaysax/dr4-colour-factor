@@ -1,0 +1,31 @@
+{
+ "c1_v5cp_s=0.0": {
+  "COLUMN RIGHT FOR CEPHEIDS": 0.94,
+  "INCONCLUSIVE": 0.06
+ },
+ "c1_v5cp_s=0.0_median_err": 0.059,
+ "c1_v5cp_s=0.3": {
+  "RELATED MISMATCH": 0.897,
+  "INCONCLUSIVE": 0.102
+ },
+ "c1_v5cp_s=0.3_median_err": 0.06,
+ "c1_v5cp_s=0.5": {
+  "RELATED MISMATCH": 0.965,
+  "SAME MISMATCH": 0.035
+ },
+ "c1_v5cp_s=0.5_median_err": 0.063,
+ "c1_v5cp_s=0.7": {
+  "SAME MISMATCH": 0.95,
+  "RELATED MISMATCH": 0.05
+ },
+ "c1_v5cp_s=0.7_median_err": 0.066,
+ "c1_v5cp_s=1.0": {
+  "SAME MISMATCH": 0.995,
+  "RELATED MISMATCH": 0.005
+ },
+ "c1_v5cp_s=1.0_median_err": 0.072,
+ "c1_v5cp_other pattern": {
+  "OTHER MISMATCH": 1.0
+ },
+ "c1_v5cp_other pattern_median_err": 0.536
+}

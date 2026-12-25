@@ -1,0 +1,17 @@
+{
+  "name": "pc1_crf4_slice",
+  "fetched_utc": "2026-12-15T09:05:17+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT source_id, source_category, in_crf3\nFROM gaiadr4.gaia_crf4\nWHERE in_crf4 = 'true' AND MOD(source_id, 997) = 0",
+  "n_rows": 2832,
+  "files": [
+    {
+      "path": "data/raw/pc1_crf4_slice.csv",
+      "bytes": 79154,
+      "sha256": "9ec724b0d78537bde26052c6d96d5e329664bd758526154847c1edf92991dd28"
+    }
+  ],
+  "code_commit": "7392087e26bc9de739b34fc6ed4ef87cd1b12663+uncommitted",
+  "python": "3.10.12",
+  "notes": "step 1 of the PC1 selection rule"
+}

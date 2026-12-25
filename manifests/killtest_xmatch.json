@@ -1,0 +1,21 @@
+{
+  "name": "killtest_xmatch",
+  "fetched_utc": "2026-12-15T17:13:47+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": {
+    "adql": "SELECT source_id, ra, dec, phot_g_mean_mag FROM gaiadr4.gaia_source WHERE <source_id ranges of the level-12 HEALPix pixels touching a 3.2 arcsec cone around each of 150 VLBI positions>",
+    "positions": "data/derived/killtest_jets.csv",
+    "kept": "separation <= 3.0 arcsec (computed locally)"
+  },
+  "n_rows": 7853,
+  "files": [
+    {
+      "path": "data/raw/killtest_xmatch.csv",
+      "bytes": 757686,
+      "sha256": "751bff272b8364c0acb0f696a4bf0b1c93d1f571adea4b28ebd29488515cf16f"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "9086 VLBI positions in 61 queries; 6756 have a DR4 source within 3.0 arcsec"
+}

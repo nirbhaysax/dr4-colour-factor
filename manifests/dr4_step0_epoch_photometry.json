@@ -1,0 +1,17 @@
+{
+  "name": "dr4_step0_epoch_photometry",
+  "fetched_utc": "2026-12-15T08:52:53+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_PHOTOMETRY&ID=5625201959882192128&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_GAIA&FORMAT=csv&VALID_DATA=false",
+  "n_rows": 113,
+  "files": [
+    {
+      "path": "data/raw/dr4_step0_epoch_photometry.csv",
+      "bytes": 33486,
+      "sha256": "acb96f1e9fa189018ee18eaa63f6746d224134e556fb796b157430983bd8c748"
+    }
+  ],
+  "code_commit": "b891aea6d3e206b688d60d7f4115765c0b01bd13+uncommitted",
+  "python": "3.10.12",
+  "notes": "source_id 5625201959882192128"
+}

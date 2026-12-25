@@ -1,0 +1,44 @@
+{
+  "name": "static_candidates",
+  "fetched_utc": "2026-12-23T05:53:05+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": {
+    "step1": "SELECT source_id, ra, dec, l, b, random_index, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_frac_odd_win, nu_eff_used_in_astrometry, pseudocolour, pseudocolour_error,\n  parallax, parallax_error, astrometric_params, astrometric_matched_transits, astrometric_excess_noise, phot_variable_flag, blended, unreliable_astrometry\nFROM gaiadr4.gaia_source WHERE ({ranges}) AND phot_g_mean_mag >= 13.2 AND phot_g_mean_mag < 16.5\n  AND nu_eff_used_in_astrometry BETWEEN 1.42999 AND 1.43001 AND (bp_rp <= {blue:.4f} OR bp_rp >= {red:.4f})",
+    "nss": [
+      "nss_two_body_orbit",
+      "nss_acceleration_astro",
+      "nss_vim_fl"
+    ],
+    "need": {
+      "blue": 350,
+      "red": 250
+    },
+    "step": 4
+  },
+  "n_rows": 600,
+  "files": [
+    {
+      "path": "data/raw/static_step1.csv",
+      "bytes": 9625192,
+      "sha256": "621674b0fb623c1c8a7ce665ccfb075511a04a407764c4e1890e6246b24a489b"
+    },
+    {
+      "path": "data/raw/static_step2.csv",
+      "bytes": 98,
+      "sha256": "a68c119b3468347c5085c7be533c44cb41906afcc947f8a0cc594b037c06ed06"
+    },
+    {
+      "path": "data/raw/static_step3.csv",
+      "bytes": 29108,
+      "sha256": "1739cfd1624f0c8dba7086209ae14ebe4d53eace6765f82b0a5555cbdb9e250f"
+    },
+    {
+      "path": "data/raw/static_candidates.csv",
+      "bytes": 169218,
+      "sha256": "5e505c5726f36accd3e206a5c690bbf8db0290bbe90ef31b88b38576a12c4148"
+    }
+  ],
+  "code_commit": "042285f4ea9d68f3848c3add129ba6893bd1fdf7+uncommitted",
+  "python": "3.10.12",
+  "notes": "Version 6 draft; metadata only"
+}

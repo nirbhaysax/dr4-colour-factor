@@ -1,0 +1,119 @@
+{
+  "name": "c1_full_epoch_12-13_smoke",
+  "fetched_utc": "2026-12-17T09:20:27+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY and EPOCH_PHOTOMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "source_ids of bin 12-13 in data\\raw\\c1_rrl_full_sample.csv, 1 per request"
+  },
+  "n_rows": 10,
+  "files": [
+    {
+      "path": "data/raw/c1_full_epoch_parts/6767877356142698752_astrometry.csv",
+      "bytes": 197730,
+      "sha256": "409cb53cf2f01419b83298e2c10bc92c953a48e58cb342e645c780229bd3987f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6767877356142698752_photometry.csv",
+      "bytes": 27015,
+      "sha256": "a8d85e0ee7c3d84344654212e83cab3888a7c77ec51ead777403f294cf6a8cb4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3915944064285661312_astrometry.csv",
+      "bytes": 138643,
+      "sha256": "95db038ba6af39f066c33bca2450aa0c019b4a7d9f87e5dab941351cd998170e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3915944064285661312_photometry.csv",
+      "bytes": 19379,
+      "sha256": "8c1cd570e19235d1d3b1f4f19ffbebfe38374abd922a50aa859c3adcfcf60538"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4384406420824774528_astrometry.csv",
+      "bytes": 136127,
+      "sha256": "db8dcf927379e49b249bdb039b3cd79ed3ec9bfae9829217cd9a9921407b1e49"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4384406420824774528_photometry.csv",
+      "bytes": 19165,
+      "sha256": "b3deadb13c67923aec73a03f3024d44d0f256158b3b9dee8fd74e75b97caf80f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4574762051442201472_astrometry.csv",
+      "bytes": 261581,
+      "sha256": "06769627d5a129db15ba70b4e5f2029dba0ebecfe15a95b0576dc9890f7800d2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4574762051442201472_photometry.csv",
+      "bytes": 35047,
+      "sha256": "6d1a257357063e4d7a926fb21c43ee4aff1b811d316a5dc18952744d1c9e7a7e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4513230322780207488_astrometry.csv",
+      "bytes": 177212,
+      "sha256": "e39e7d4b48cb2d1f20b82bac3cb05fa8b27d548b83b1dff343e453ff4fdef560"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4513230322780207488_photometry.csv",
+      "bytes": 25260,
+      "sha256": "a5ca32a9fc371b8976ad1f40ae1ff628f418b859f133dbc72de1b532760af5db"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3161357716702696448_astrometry.csv",
+      "bytes": 136602,
+      "sha256": "5d6a5227dd41af49478b6ce35a869b1c754b5334d1d563bd6007dcb0d3e71569"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3161357716702696448_photometry.csv",
+      "bytes": 19772,
+      "sha256": "78c61d58fe6bec2021e5e876a98d417c9b8a245eecd09ec80ee637882ec9c8b1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2775076157761178240_astrometry.csv",
+      "bytes": 144914,
+      "sha256": "912963cfab7b3075492d051fe0df6d7ac4a03a104fea9fa378386965ea7f4c54"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2775076157761178240_photometry.csv",
+      "bytes": 19007,
+      "sha256": "4ca2207bf2bcbd84f4ab3434383d709a5103e820d3c5eb59e2deb32af05d4e6f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2875539776437822592_astrometry.csv",
+      "bytes": 170934,
+      "sha256": "b2ee9cfb2711d0d2f3a05ed7eb17aa772ea6e80ca4efe92dcfe42423e8441449"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2875539776437822592_photometry.csv",
+      "bytes": 21665,
+      "sha256": "8c76e3a7dceeb3621a5e6d0eaec83998a0abe56bdfa97f109ac0db83ce3a2fc8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/346213160500048000_astrometry.csv",
+      "bytes": 154238,
+      "sha256": "be3aca900372c03cb82af966571175be4170b041c1d9b828bfd7c7dc86e7a6bf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/346213160500048000_photometry.csv",
+      "bytes": 18715,
+      "sha256": "965be6cd15a34d893db4cd4d54cc0bf978f70d1598124c06d4fd5ec8a39aecb1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2421758717630493696_astrometry.csv",
+      "bytes": 164407,
+      "sha256": "422211dc680b629eeaa1d4e1344886acfcf695c2c14ec1d970c30d2fc2201360"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2421758717630493696_photometry.csv",
+      "bytes": 21803,
+      "sha256": "67d7767e243ab216886e93f98006d34054fe8c9d12266b1015c2ce939af0d9e4"
+    }
+  ],
+  "code_commit": "9f2fd8d5c54c84bdf2828eae8ec231f2e7731ec7+uncommitted",
+  "python": "3.14.5",
+  "notes": "10 RR Lyrae, bin 12-13 (C1 full sample_smoke)"
+}

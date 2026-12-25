@@ -1,0 +1,34 @@
+{
+ "rrl": {
+  "stars": 1445,
+  "visits": 121747,
+  "epoch_colour_visits": 0,
+  "single_parameter_colour_visits": 121747,
+  "default_colour_visits": 61,
+  "default_colour_stars": [
+   "4062489035874297088"
+  ],
+  "default_colour_nu_eff_used": [
+   1.43
+  ],
+  "stars_with_changing_nu_eff_used": 0
+ },
+ "cepheids": {
+  "stars": 1214,
+  "visits": 116987,
+  "epoch_colour_visits": 0,
+  "single_parameter_colour_visits": 116987,
+  "default_colour_visits": 298,
+  "default_colour_stars": [
+   "4655181328411985536",
+   "4660512207430600576",
+   "5282938180733494656"
+  ],
+  "default_colour_nu_eff_used": [
+   1.43
+  ],
+  "stars_with_changing_nu_eff_used": 0
+ },
+ "visits_total": 238734,
+ "epoch_colour_visits_total": 0
+}

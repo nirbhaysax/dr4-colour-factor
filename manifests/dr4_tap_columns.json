@@ -1,0 +1,17 @@
+{
+  "name": "dr4_tap_columns",
+  "fetched_utc": "2026-12-15T08:47:12+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "SELECT table_name, column_name, datatype, arraysize, unit, ucd, indexed, description\nFROM tap_schema.columns\nWHERE table_name LIKE 'gaiadr4.%'\nORDER BY table_name, column_index",
+  "n_rows": 5459,
+  "files": [
+    {
+      "path": "data/raw/dr4_tap_columns.csv",
+      "bytes": 735009,
+      "sha256": "7d08d166be35e5ff2b94b3b9665845c24f2112b4be99188b1771ee888aca163c"
+    }
+  ],
+  "code_commit": "b891aea6d3e206b688d60d7f4115765c0b01bd13+uncommitted",
+  "python": "3.10.12",
+  "notes": "Step 0 live schema check (QUESTION.md v1.1)"
+}

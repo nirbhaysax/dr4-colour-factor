@@ -1,0 +1,17 @@
+{
+  "name": "c1_rrl_pilot_sample",
+  "fetched_utc": "2026-12-16T03:14:05+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "selection from data/raw/c1_rrl_candidates.csv",
+  "n_rows": 150,
+  "files": [
+    {
+      "path": "data/raw/c1_rrl_pilot_sample.csv",
+      "bytes": 37847,
+      "sha256": "c6b7c5c82b2ad255f6f61c2d7fae9b82d9f5c0425438ae2134b0e7cd611002ce"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "first 50 passing per band (no NSS solution, no DR4 source within 3.0 arcsec)"
+}

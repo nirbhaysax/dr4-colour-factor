@@ -1,0 +1,27 @@
+{
+  "name": "v4_sfd",
+  "fetched_utc": "2026-12-19T08:21:25+00:00",
+  "service": "GitHub kbarbary/sfddata (SFD98 maps)",
+  "query": {
+    "urls": [
+      "https://raw.githubusercontent.com/kbarbary/sfddata/master/SFD_dust_4096_ngp.fits",
+      "https://raw.githubusercontent.com/kbarbary/sfddata/master/SFD_dust_4096_sgp.fits"
+    ]
+  },
+  "n_rows": 2,
+  "files": [
+    {
+      "path": "data/raw/sfd/SFD_dust_4096_ngp.fits",
+      "bytes": 67115520,
+      "sha256": "50b6aaad0b880762d0fd081177802dcc17c39d7044a410dd5649e2dfd0503e97"
+    },
+    {
+      "path": "data/raw/sfd/SFD_dust_4096_sgp.fits",
+      "bytes": 67115520,
+      "sha256": "84891a59054adab44a7be54051e4dcf0e66e3f13eee0d845ce3739242f553b83"
+    }
+  ],
+  "code_commit": "1637c1e4d88c2e0fe34de25237a8dc5d0197193f+uncommitted",
+  "python": "3.14.5",
+  "notes": "SFD98 E(B-V) maps, 4096 px ZEA, north and south"
+}

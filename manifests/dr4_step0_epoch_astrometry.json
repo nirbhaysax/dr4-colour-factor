@@ -1,0 +1,17 @@
+{
+  "name": "dr4_step0_epoch_astrometry",
+  "fetched_utc": "2026-12-15T08:52:25+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=5625201959882192128&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_GAIA&FORMAT=csv&VALID_DATA=false",
+  "n_rows": 117,
+  "files": [
+    {
+      "path": "data/raw/dr4_step0_epoch_astrometry.csv",
+      "bytes": 231161,
+      "sha256": "fa6b05c25d0867811a425f6296f3b84a7b470df2d0df8e10c0cc7ce3d3076c30"
+    }
+  ],
+  "code_commit": "b891aea6d3e206b688d60d7f4115765c0b01bd13+uncommitted",
+  "python": "3.10.12",
+  "notes": "source_id 5625201959882192128"
+}

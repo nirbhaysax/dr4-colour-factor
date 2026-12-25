@@ -1,0 +1,16 @@
+{
+  "c1_v4r_n_stars": 0,
+  "c1_v4r_feasible": 0,
+  "c1_v4r_all_reading": "INFEASIBLE",
+  "c1_v4r_hilat_reading": "INFEASIBLE",
+  "c1_v4r_n_stars_in_ap_rvs_epoch": 382,
+  "c1_v4r_skip_reasons": {
+    "not in ap_rvs_epoch": 1065,
+    "N good RVS epochs": 382
+  },
+  "c1_v4r_epochs_raw": 15120,
+  "c1_v4r_epochs_cut": 15120,
+  "c1_v4r_epochs_unmatched": 0,
+  "c1_v4r_epochs_nonfinite": 0,
+  "c1_v4r_epochs_used": 0
+}

@@ -1,0 +1,2427 @@
+{
+  "name": "synth_inputs",
+  "fetched_utc": "2026-12-17T12:32:19+00:00",
+  "service": "ESA cosmos (passbands); SVO Theoretical Spectra SSAP (Kurucz2003all)",
+  "query": {
+    "urls": [
+      "https://www.cosmos.esa.int/documents/29201/4226701/GaiaEDR3_passbands_zeropoints.zip/b03ab6ac-8b02-9850-7586-7dd7cdbc84c9?t=1603980987171",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&REQUEST=queryData&teff_min=5750&teff_max=8000&logg_min=1.5&logg_max=3.5&meta_min=-2.0&meta_max=-0.5",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16510",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16511",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16512",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16513",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16514",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16521",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16522",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16523",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16524",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16525",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16531",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16532",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16533",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16534",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16535",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16541",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16542",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16543",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16544",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16545",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16551",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16552",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16553",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16554",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16555",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16561",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16562",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16563",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16564",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16565",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16571",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16572",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16573",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16574",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16575",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16581",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16582",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16583",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16584",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16585",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16590",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16591",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16592",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16593",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16594",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16599",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16600",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16601",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16602",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16603",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16986",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16987",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16988",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16989",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16990",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16997",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16998",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=16999",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17000",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17001",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17007",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17008",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17009",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17010",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17011",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17017",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17018",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17019",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17020",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17021",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17027",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17028",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17029",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17030",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17031",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17037",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17038",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17039",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17040",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17041",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17047",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17048",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17049",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17050",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17051",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17057",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17058",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17059",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17060",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17061",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17066",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17067",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17068",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17069",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17070",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17075",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17076",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17077",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17078",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17079",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17462",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17463",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17464",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17465",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17466",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17473",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17474",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17475",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17476",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17477",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17483",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17484",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17485",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17486",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17487",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17493",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17494",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17495",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17496",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17497",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17503",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17504",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17505",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17506",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17507",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17513",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17514",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17515",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17516",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17517",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17523",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17524",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17525",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17526",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17527",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17533",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17534",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17535",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17536",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17537",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17542",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17543",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17544",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17545",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17546",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17551",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17552",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17553",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17554",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17555",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17938",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17939",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17940",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17941",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17942",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17949",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17950",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17951",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17952",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17953",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17959",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17960",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17961",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17962",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17963",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17969",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17970",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17971",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17972",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17973",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17979",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17980",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17981",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17982",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17983",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17989",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17990",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17991",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17992",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17993",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=17999",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18000",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18001",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18002",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18003",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18009",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18010",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18011",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18012",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18013",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18018",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18019",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18020",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18021",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18022",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18027",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18028",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18029",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18030",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=18031",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20318",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20319",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20320",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20321",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20322",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20329",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20330",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20331",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20332",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20333",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20339",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20340",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20341",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20342",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20343",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20349",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20350",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20351",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20352",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20353",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20359",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20360",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20361",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20362",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20363",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20369",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20370",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20371",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20372",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20373",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20379",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20380",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20381",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20382",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20383",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20389",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20390",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20391",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20392",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20393",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20398",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20399",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20400",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20401",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20402",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20407",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20408",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20409",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20410",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20411",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20794",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20795",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20796",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20797",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20798",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20805",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20806",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20807",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20808",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20809",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20815",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20816",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20817",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20818",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20819",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20825",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20826",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20827",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20828",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20829",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20835",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20836",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20837",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20838",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20839",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20845",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20846",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20847",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20848",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20849",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20855",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20856",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20857",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20858",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20859",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20865",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20866",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20867",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20868",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20869",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20874",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20875",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20876",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20877",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20878",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20883",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20884",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20885",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20886",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=20887",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21270",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21271",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21272",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21273",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21274",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21281",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21282",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21283",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21284",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21285",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21291",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21292",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21293",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21294",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21295",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21301",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21302",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21303",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21304",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21305",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21311",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21312",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21313",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21314",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21315",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21321",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21322",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21323",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21324",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21325",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21331",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21332",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21333",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21334",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21335",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21341",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21342",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21343",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21344",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21345",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21350",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21351",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21352",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21353",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21354",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21359",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21360",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21361",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21362",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21363",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21746",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21747",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21748",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21749",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21750",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21757",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21758",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21759",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21760",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21761",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21767",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21768",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21769",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21770",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21771",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21777",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21778",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21779",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21780",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21781",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21787",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21788",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21789",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21790",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21791",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21797",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21798",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21799",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21800",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21801",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21807",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21808",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21809",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21810",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21811",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21817",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21818",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21819",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21820",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21821",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21826",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21827",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21828",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21829",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21830",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21835",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21836",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21837",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21838",
+      "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=Kurucz2003all&fid=21839"
+    ]
+  },
+  "n_rows": 402,
+  "files": [
+    {
+      "path": "data/raw/synth/GaiaEDR3_passbands_zeropoints.zip",
+      "bytes": 27941,
+      "sha256": "d22a1d765a2e3e6815a9cb7e9bf0cf999c4bd1473148c0b031e57e6aac0e3b8f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/ssap_query.xml",
+      "bytes": 158268,
+      "sha256": "45a2f2a0bae4046a838fbd357594e11256bca88ad897250fdbae56eaeb2942a9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-0.5_a0.0.xml",
+      "bytes": 58089,
+      "sha256": "469affb8c4b02e0e7845defd4799fcc84218e310f6b4001f1abf3608152e24c6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-0.5_a0.0.xml",
+      "bytes": 58082,
+      "sha256": "b6f7d23aeeb3e31fa0af31b32d2d00538d8b0c2a563ae970b34b9d6e2dec9dc9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-0.5_a0.0.xml",
+      "bytes": 58095,
+      "sha256": "bdc8c0e0ac18996bbf0ebe85bb974fd15afc6d8837cc2ebe83954686a5d5b89d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-0.5_a0.0.xml",
+      "bytes": 58087,
+      "sha256": "fd1154897a81221208a3e97adb41dbe61fffd53478d03f1d390fb5b856f93a45"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-0.5_a0.0.xml",
+      "bytes": 58127,
+      "sha256": "e5708e52d4ef1ebb4ca64ed94a7ccf85c9d3f725ce66e204f0189cf3b233d497"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-0.5_a0.0.xml",
+      "bytes": 58094,
+      "sha256": "726309d25db42ea16094bee4404b05a48c6ee79ea314f191a32c8b91b0d9f530"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-0.5_a0.0.xml",
+      "bytes": 58100,
+      "sha256": "5c209958b7fb985e2cfd9792510e0f8768ecec98932bdc5eca0941ba8f8d064b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-0.5_a0.0.xml",
+      "bytes": 58172,
+      "sha256": "803440efb70b9aeb3be40fa9cf6438063faff80d3c7f6c78e9301662302ea50f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-0.5_a0.0.xml",
+      "bytes": 58230,
+      "sha256": "9094164f832f8d18a0d168c7917fcaf358c38b2c2e2b1cbc8880cb9d7930c425"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-0.5_a0.0.xml",
+      "bytes": 58276,
+      "sha256": "3be46a0c8b2ba28f3511d04e22f512ee6b4bbacc8c7f6f1d2cce77ee8b89c43b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-0.5_a0.0.xml",
+      "bytes": 58212,
+      "sha256": "de0ae52cdc4e6e5474a863f79735d4bc2d84e1b07e5b93cc432649812405594c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-0.5_a0.0.xml",
+      "bytes": 58295,
+      "sha256": "0a00b9bcec9182e1a16df920b5abd8c2538fd1cd0f8ba33853dc7f5b6563c541"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-0.5_a0.0.xml",
+      "bytes": 58341,
+      "sha256": "fd4f61ea50a0689d09be203c77b39780f5050ea82747e0c53da6b6207018c64d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-0.5_a0.0.xml",
+      "bytes": 58325,
+      "sha256": "2a8775a754a1e7d8000ff6e342a134cd2a57251fbd3ce94a57bcf4676f4b3745"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-0.5_a0.0.xml",
+      "bytes": 58360,
+      "sha256": "c8f5cbb2ecc21ee9089646ba9ee0c43ecd6bb0bef5cd06ca4fed7dcaa39699ab"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-0.5_a0.0.xml",
+      "bytes": 58192,
+      "sha256": "29997577b0c831fb8bd38ad51e9d428732aa3fd1db93e06998a4b95f76b8c91d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-0.5_a0.0.xml",
+      "bytes": 58372,
+      "sha256": "f4d3ca8bd2632708a1bd15d18353a21853de81006a5f20db150e70f39c6d537d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-0.5_a0.0.xml",
+      "bytes": 58432,
+      "sha256": "4f68e42e4be2923e7cf5b811802fbeec7e155d11e491132f15fd79762ad83687"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-0.5_a0.0.xml",
+      "bytes": 58451,
+      "sha256": "4f3c81a46ae2757c5b62fed3fe4ffc599d522dec174c65a582556188b9dccbb1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-0.5_a0.0.xml",
+      "bytes": 58478,
+      "sha256": "81ecb8612f96eb47036587545b673c50b7d73366d7b1a26066f1431c0b0574f8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-0.5_a0.0.xml",
+      "bytes": 57916,
+      "sha256": "5af451e45f4c84adae91552984ba7e2239a94a932c7c3e5a8b95dd5f5302971c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-0.5_a0.0.xml",
+      "bytes": 58229,
+      "sha256": "3dc006506372c896edf3e2b7a77c4ce6408df74c0a7d5541d4394a088901b8a9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-0.5_a0.0.xml",
+      "bytes": 58356,
+      "sha256": "e68b749c74e58d872f73c34f8e5905790bc16e3f82aeef8f6a77e1f312095b89"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-0.5_a0.0.xml",
+      "bytes": 58494,
+      "sha256": "9468523e58cd3fc60ed0eb60fa74bc5145069968108e88f24e3a882e917f0424"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-0.5_a0.0.xml",
+      "bytes": 58511,
+      "sha256": "fb9be6e09c89fe1a4fa01aecb82ff09a94fd07df9f9afd94da7f91354d8c97d4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-0.5_a0.0.xml",
+      "bytes": 57399,
+      "sha256": "6a4e9264c4b01929dae389e94c38ecdcfcf266dfc5ad88a9db68a521cfafffb2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-0.5_a0.0.xml",
+      "bytes": 57655,
+      "sha256": "cc3a7ac4d7253c5bad6c94e47b027ea449032912a951c93f4c2a915ac767ffcc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-0.5_a0.0.xml",
+      "bytes": 57860,
+      "sha256": "d87f2808c4f3f8c175e4894e10787fb7e3a6dd8c1378ece985ae892af5f59b4a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-0.5_a0.0.xml",
+      "bytes": 58038,
+      "sha256": "02f757246e1c653e93727a08bd8d6f7574568307e93363e4f23e172c1d5df565"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-0.5_a0.0.xml",
+      "bytes": 58133,
+      "sha256": "bb35e7192df99206770b1bfae88f7870666419cdb0d6077775f323474fedb48f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-0.5_a0.0.xml",
+      "bytes": 56853,
+      "sha256": "abf12c9b6f4090726f45196c90020bf2ec55bba1e6a8bd83d0f7490a03f9e48c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-0.5_a0.0.xml",
+      "bytes": 57061,
+      "sha256": "e08beb49250e049f3ae836af2d69cce62537819b4bcb905247a7c3ea9bc6e4d5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-0.5_a0.0.xml",
+      "bytes": 57320,
+      "sha256": "89ce00b14b1ad1fe4b992bded9c7eb854293f81339aaf91bf9f3b3b6c5a34803"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-0.5_a0.0.xml",
+      "bytes": 57501,
+      "sha256": "06e5d28631325f3edc9966d0a9c2eb316d038e751e25e8ed3bdd8590915da3ac"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-0.5_a0.0.xml",
+      "bytes": 57726,
+      "sha256": "03f690825dc6cfe85bb963e57818c0c71b7aeac59dbcc6ec899713511ca0970b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-0.5_a0.0.xml",
+      "bytes": 56601,
+      "sha256": "d233a4ea328f73b20427da11ce2f9ff63e0e03dfab8f4afdba0d35e75efee162"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-0.5_a0.0.xml",
+      "bytes": 56650,
+      "sha256": "eaf7e023c8c05f96905def31794acf32e5f0e29ca17d857a0f454d9e5ce665f9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-0.5_a0.0.xml",
+      "bytes": 56812,
+      "sha256": "1791aa2778de531fbfa0849bfc273b6240b44577eae2ea389368b99e85795619"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-0.5_a0.0.xml",
+      "bytes": 57010,
+      "sha256": "69cdc386a3bf02e53c08afe204c09bccb21bb0ca14fcb45f85c37898c73f562d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-0.5_a0.0.xml",
+      "bytes": 57239,
+      "sha256": "27015ad24e98d7f1d2b3d34b5cd132337bdfaf946dadd1be13d9debf4f7bc9ab"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-0.5_a0.0.xml",
+      "bytes": 56655,
+      "sha256": "b9d30a4198414e6bcf633013924069bf3555d04047334b2a729d8a08c4342209"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-0.5_a0.0.xml",
+      "bytes": 56668,
+      "sha256": "93a8d7104117bcd889a3f9c5d0de6edf5ad9fb8574683824e748527f5fc7bd27"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-0.5_a0.0.xml",
+      "bytes": 56734,
+      "sha256": "e0a09e9ce32804c7903befaac698dcaa17fa9330b38b8ac9ffadf0d165b660b5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-0.5_a0.0.xml",
+      "bytes": 56744,
+      "sha256": "2acbcf37a6c11e9f7d9d40038b258865dbb3f175c92145a1f126533ceb8b5516"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-0.5_a0.0.xml",
+      "bytes": 56829,
+      "sha256": "b4bcbf4093bcb484816e3d905e3203815618ffeb69b859bfc57cf46bb7a77038"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-0.5_a0.0.xml",
+      "bytes": 56693,
+      "sha256": "9e1b2a050631ab15bc90c3e4cadcc41b8049a1e65ec84b87f9551efa626e8af7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-0.5_a0.0.xml",
+      "bytes": 56714,
+      "sha256": "5eac929a7f77977842ff5abc034c1682147927ff29fe769c0bf5c2f0167a7a31"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-0.5_a0.0.xml",
+      "bytes": 56762,
+      "sha256": "6bf662f5efc69cb81ccc15021f6cd47e54baacb63c6b9a6aa25c97394e423d50"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-0.5_a0.0.xml",
+      "bytes": 56757,
+      "sha256": "0d0513c037c0dd258214a1e590c8a10487d10c0e47037713ebdcd0c101585b34"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-0.5_a0.0.xml",
+      "bytes": 56823,
+      "sha256": "7be34c624581a0d61050db38fb82b2123f029cdb5f0c7dc2784714ca72ef1513"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-1.0_a0.0.xml",
+      "bytes": 58071,
+      "sha256": "ab5c961fc21d6e5bfa9c1f539eae8542f3adedc81622901e53abe7c68faef1c6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-1.0_a0.0.xml",
+      "bytes": 58102,
+      "sha256": "96a4bddf0387bfaee8f6179a33fe57e68f5f32b9fbe9b0c501fc05623d3f91bd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-1.0_a0.0.xml",
+      "bytes": 58136,
+      "sha256": "514296822159e9761b9c93abd0569dcf2d38216ec070c9ce71f97ad2f38eb290"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-1.0_a0.0.xml",
+      "bytes": 58179,
+      "sha256": "505b2a51f7d7feb4b4254afed94941c24d2933d78235630cf5d008d769afcc2f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-1.0_a0.0.xml",
+      "bytes": 58238,
+      "sha256": "dbadf7e728ba55307c5a2f71c7fe21d6a3a3562360efc9e41a44326c2eb5f87a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-1.0_a0.0.xml",
+      "bytes": 58148,
+      "sha256": "653d599fb3e6b9cda9cc750bd2aec1898951ed1111c81bfcc24e413b43960a27"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-1.0_a0.0.xml",
+      "bytes": 58240,
+      "sha256": "c0ba34b53e5c657d11e38f4e1b8dfe28f7166e21714831a847dbc5166f776f73"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-1.0_a0.0.xml",
+      "bytes": 58314,
+      "sha256": "5d1f3cbb779a26e4ea6e32dae80e6bd3d0efd7a287af23ff185d192fbab997ff"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-1.0_a0.0.xml",
+      "bytes": 58302,
+      "sha256": "6e56db93c85c3c415d4573e5dc54fd45f709c81608dcf363191c3cefd1d83c42"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-1.0_a0.0.xml",
+      "bytes": 58365,
+      "sha256": "6bee06271e73f6245d9b152be087d6eb8b52020eb032b3388ccaf28fb9b85c30"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-1.0_a0.0.xml",
+      "bytes": 58301,
+      "sha256": "d76c1c2a77bb4ea2f8bb80c958aceaa69c7b7be2c870bf185f44d931c559d6a6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-1.0_a0.0.xml",
+      "bytes": 58347,
+      "sha256": "0ca9478b476d266a79b44c98b985eefb399892d8d02ff41e0facd92092985726"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-1.0_a0.0.xml",
+      "bytes": 58386,
+      "sha256": "ed414f4168a5b74a71a882ede28d1c0ab7594063d831fe99577854ed243574b4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-1.0_a0.0.xml",
+      "bytes": 58429,
+      "sha256": "88528291ab98ac361bc87625e441f239a92938a47b728556ab6b96a89f91661a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-1.0_a0.0.xml",
+      "bytes": 58425,
+      "sha256": "07abdb61331163e1483b6a840a024a2fb2693822d58750f9342765fdba4bee9a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-1.0_a0.0.xml",
+      "bytes": 58085,
+      "sha256": "06e5f8b7b4dbaaee518d538e6b832f106f499255ae5674b330accfd0bc5974a7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-1.0_a0.0.xml",
+      "bytes": 58417,
+      "sha256": "64c79c4e1755680dfd66ceb3e9ae51df7e82d5a3cb38c883612b5ace52c56640"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-1.0_a0.0.xml",
+      "bytes": 58495,
+      "sha256": "abbdb6e73c4683e97025aef2c5a16c0faeacdd09cde75a24d6d19455be01da9e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-1.0_a0.0.xml",
+      "bytes": 58490,
+      "sha256": "5156107d025724cbbc585849c0ef499efbcb4d520db18032bf98845dd32e81f4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-1.0_a0.0.xml",
+      "bytes": 58505,
+      "sha256": "ba6a42e59d5558637fce5b66893d08287f959348a93934153ae85baecadf1814"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-1.0_a0.0.xml",
+      "bytes": 57678,
+      "sha256": "2ff9a90f4d93dacac8f9f8d08cc52cc604b28cdd9afaaf8d7c7fcf100feb3263"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-1.0_a0.0.xml",
+      "bytes": 57910,
+      "sha256": "78541fced0415096b47b334f8f017939fe912c1c386156fd4103176556fbb834"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-1.0_a0.0.xml",
+      "bytes": 58139,
+      "sha256": "27e21b77ea58d6810cbf56bdaa99abb065c6aa234f532f7469e7590c781ba7e9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-1.0_a0.0.xml",
+      "bytes": 58264,
+      "sha256": "e03175fc7102d493687a113df312d27ae5ac9e8a99a8cc206a7116f9bd38255e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-1.0_a0.0.xml",
+      "bytes": 58352,
+      "sha256": "4daeeda8ab0e262ccaaeea222a11223e99073e934fb48b4c36809a67c0ccfc7c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-1.0_a0.0.xml",
+      "bytes": 57156,
+      "sha256": "8e2d59d8a09ec01f9f554741ecb02ef24e102fcc4ab2ff5bb77d86e89cb408b4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-1.0_a0.0.xml",
+      "bytes": 57393,
+      "sha256": "f5df33ed1035507190527a3ce195de06f41fbdbc673a18a532f884e14fc9b5b8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-1.0_a0.0.xml",
+      "bytes": 57598,
+      "sha256": "7602d05ede8b7fdc6517e264ebd03f294ff97fcb90e1403ef0a3f3f2859c3912"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-1.0_a0.0.xml",
+      "bytes": 57738,
+      "sha256": "d0e19e26c134261fdea90b2f8b74afee165ba79414c8f13675ada01fd84dc544"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-1.0_a0.0.xml",
+      "bytes": 57913,
+      "sha256": "e490cef541ace520407b841761cd3bd47d81168fc8588047eca53fc36d01178d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-1.0_a0.0.xml",
+      "bytes": 56701,
+      "sha256": "94f2d13359d9fe41470e6f3d92031e23b7106a9fd840cf35ff6bfc5ec10c66be"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-1.0_a0.0.xml",
+      "bytes": 56814,
+      "sha256": "56fbdbd9fde014400cb2e991911db540c55605918c05639c22f2419717306c62"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-1.0_a0.0.xml",
+      "bytes": 57040,
+      "sha256": "5f05bb1f4a88c6f32b0f751be100ae5945199c242da2646f8bc5b84d9bd84145"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-1.0_a0.0.xml",
+      "bytes": 57312,
+      "sha256": "49248fd597f2aa898b77894cb02e1da226aafdb2c8b10f438d227934c5090132"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-1.0_a0.0.xml",
+      "bytes": 57476,
+      "sha256": "dc855bc2b468f45c4bc5cefe23ce9da21b99d58889eba2d09082c207479a0ffe"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-1.0_a0.0.xml",
+      "bytes": 56623,
+      "sha256": "bbbf7c0288d78f669b3eabdf0ffaa78b2c0a04c88327ee163ccef016a1417e79"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-1.0_a0.0.xml",
+      "bytes": 56667,
+      "sha256": "d18fe533177fd367b6f8adb76c996269c1238e920233297e38e34f3e284a260c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-1.0_a0.0.xml",
+      "bytes": 56668,
+      "sha256": "0175961c97f9b716ab60685db043be51c52b0fa8e49a0a4b3085a6403cce5045"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-1.0_a0.0.xml",
+      "bytes": 56835,
+      "sha256": "89d75762f4e89caf877b16271f8a7cc257ef6e1dd7aa5bdf5b00e98b403e8494"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-1.0_a0.0.xml",
+      "bytes": 57024,
+      "sha256": "a6b526441d0926f266a4e2ad6ff867ffa2d0ba6137bd8b08940ba19fd45298c4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-1.0_a0.0.xml",
+      "bytes": 56689,
+      "sha256": "dc21d872cf07e3b5b79d3810e6b7d66a8e20015e6693268f537b19b224c9450c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-1.0_a0.0.xml",
+      "bytes": 56734,
+      "sha256": "2fb829bb38fcc896a9f78fd1dfc3648a02f2c97801262179ed18572b936afd69"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-1.0_a0.0.xml",
+      "bytes": 56725,
+      "sha256": "1b7e46ae8bc3934c510bd9d922aac8e0e92e1467453b3082dba88cc94f072ece"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-1.0_a0.0.xml",
+      "bytes": 56763,
+      "sha256": "7e96f130b8559fe3246a9ac7be02b8da34350cd3122f8595a2fead2887b86e35"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-1.0_a0.0.xml",
+      "bytes": 56730,
+      "sha256": "76e4a532d299c842e877e64bda68ed05ae9084f3b6a73dc7555700185176f176"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-1.0_a0.0.xml",
+      "bytes": 56793,
+      "sha256": "a652b3811aca7ceb73ff38079b39adec9d315373f509673733a4aa683ef84987"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-1.0_a0.0.xml",
+      "bytes": 56800,
+      "sha256": "3f93c28484f1f67002d35e15e9dedea866a6586d693c75f255d3bff1c3f232c9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-1.0_a0.0.xml",
+      "bytes": 56842,
+      "sha256": "952f27f45c2b67548bfa6c6dc04ffba382a98552f3f54e9f2147b4bbc2291aa8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-1.0_a0.0.xml",
+      "bytes": 56848,
+      "sha256": "62731e8f9732e7b9571215b9c081442def4cbe8f1cbc2e743692ac02c059bc21"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-1.0_a0.0.xml",
+      "bytes": 56911,
+      "sha256": "9ae394fdd185e2823f2ff69b077e36d034f93a6f5a234d06fce15f7019c9712d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-1.5_a0.0.xml",
+      "bytes": 58105,
+      "sha256": "a1ef86833b2d65ca97000b49874e803df0512746340387dbd03fe6064d7fc2c3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-1.5_a0.0.xml",
+      "bytes": 58178,
+      "sha256": "f65e04e4d43aa076bf8aa64a93279232857088a650d2a1de6031d616a618b547"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-1.5_a0.0.xml",
+      "bytes": 58255,
+      "sha256": "e33fc0a8ed3dc9d7065b596b2052c46c7b5931442425ac1d8d553af29dea67e8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-1.5_a0.0.xml",
+      "bytes": 58295,
+      "sha256": "354af0f1cbf41532108f74517bf46902491cc4e6321b0fb7702f4d0b00a5e562"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-1.5_a0.0.xml",
+      "bytes": 58341,
+      "sha256": "3ef7568a192dfe98cb72f0a57afa87fe39229d65bd20e6ec2ccca5fb2c683432"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-1.5_a0.0.xml",
+      "bytes": 58217,
+      "sha256": "b97b78af6695060cad4dd1bb1f85353a0a5951d2b6303851415eea904c04aa38"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-1.5_a0.0.xml",
+      "bytes": 58330,
+      "sha256": "9bb7158387fdb36db4c69422750d3a8a309d7c4692929436cbe2d489f07f342f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-1.5_a0.0.xml",
+      "bytes": 58369,
+      "sha256": "2836cf67646806ae99c6c5280b7edeb7433c303baf4cd9767033aefe0658ff27"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-1.5_a0.0.xml",
+      "bytes": 58406,
+      "sha256": "7baf56d69f4511d4316ae5d370756b7637ad370c84354d80f747b54b62cd2cea"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-1.5_a0.0.xml",
+      "bytes": 58418,
+      "sha256": "c0d00b1927e159383de42e14039f2a88d040743727c41aef7e40e7e9d7bbebfe"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-1.5_a0.0.xml",
+      "bytes": 58351,
+      "sha256": "526ec6d3a040b7c39e3ea64570aeb5aeb538b53ba398fb7443a42d66c589b6eb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-1.5_a0.0.xml",
+      "bytes": 58408,
+      "sha256": "17e69b952f67ce3bc40ffd064c833a2688e292432049a8514e7a767647fe7c73"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-1.5_a0.0.xml",
+      "bytes": 58443,
+      "sha256": "18f680e62ea1a9f3d7a7edecea8d77ff56d44513ac42813d284bef0fc1cef35f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-1.5_a0.0.xml",
+      "bytes": 58453,
+      "sha256": "2df97cb858d836cf88914892026eb05076dd8c5793b5a85a4a3eb151ec427815"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-1.5_a0.0.xml",
+      "bytes": 58477,
+      "sha256": "02364fc213821229909411e3fd7e7e80b6e7392e779da802dbfe8e1b909da949"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-1.5_a0.0.xml",
+      "bytes": 57962,
+      "sha256": "dd8f5f427ca219c329106ab2e655e1d125bed198fca42787ba71ef238556b10f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-1.5_a0.0.xml",
+      "bytes": 58190,
+      "sha256": "638051ee6c36cd366b1018063b996a913b7d5597f83050b98f88e072633e66a5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-1.5_a0.0.xml",
+      "bytes": 58392,
+      "sha256": "0ec273c60d16771fffcd90dea4c6c9a421724e46a7d77445381393b5b8d4f052"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-1.5_a0.0.xml",
+      "bytes": 58472,
+      "sha256": "c090dd77096b816ea91061eb745f28558086750000fb4163e89810c6440f4dcc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-1.5_a0.0.xml",
+      "bytes": 58490,
+      "sha256": "9fa942191e2edafd6fc1cdf0d884d9e061db5bd200b5712a3661adb22524da53"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-1.5_a0.0.xml",
+      "bytes": 57411,
+      "sha256": "4bea1db0f705f82b9cabe21d54b4fffe1e2eda38381e7123f3848cb92b6a588b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-1.5_a0.0.xml",
+      "bytes": 57662,
+      "sha256": "9076f04950c3a35a2ef07a50b0c5d10b163411faa9ea8b33d739895e7d750838"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-1.5_a0.0.xml",
+      "bytes": 57867,
+      "sha256": "4cb2eacd3d105e79b820fd347e52e31e929a13e6c41be7bc64e646747c54c890"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-1.5_a0.0.xml",
+      "bytes": 58073,
+      "sha256": "f38194acb3ddd09760c2e17ca0e287e0def985b5ee4b47da9d6c2bdd5501349d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-1.5_a0.0.xml",
+      "bytes": 58222,
+      "sha256": "c61ab7119c2e309fcebc3985f88306a8b8e9d54ba349bc64e2853cf7a5e76324"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-1.5_a0.0.xml",
+      "bytes": 56778,
+      "sha256": "0e000e5619f1bb4c21b4030d63cd516002763d5251c00dee3cbfacfe3d36767a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-1.5_a0.0.xml",
+      "bytes": 57022,
+      "sha256": "a7d5e3f99e76e956eb91d12021aa867b41a94fcf8c4c1a24afb70751bc8efedd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-1.5_a0.0.xml",
+      "bytes": 57319,
+      "sha256": "b4d6569929e1b222bd0ff667e2d318dbd5e23de205a939596dd76823e2d3710f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-1.5_a0.0.xml",
+      "bytes": 57570,
+      "sha256": "992aba374b25cb6b77733db5729b2d17c433a4136fe6fe6a3bda846d06511dfc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-1.5_a0.0.xml",
+      "bytes": 57742,
+      "sha256": "9ad9fc11999e4b6e45bb29000a2efe092112310d150286cca62a8038ecddae68"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-1.5_a0.0.xml",
+      "bytes": 56567,
+      "sha256": "4e323b0acf3b2156b9a142e8f1eed6c90620dc5e68638960d43645b031a0d080"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-1.5_a0.0.xml",
+      "bytes": 56618,
+      "sha256": "68fddeabbed0aeed3625ce3a49228dcc9cd43e9b6d3dc0fdc9f6ab1b75d89298"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-1.5_a0.0.xml",
+      "bytes": 56752,
+      "sha256": "7ad4fe4f33f0a5476ebb12d2a6f7e7be0bed89cb967a188bd98c184e2340a56b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-1.5_a0.0.xml",
+      "bytes": 56981,
+      "sha256": "a08afbcb642fb4d76358019fa3dae0b8c257d9955a774fd2897adc3f696841f3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-1.5_a0.0.xml",
+      "bytes": 57290,
+      "sha256": "0fc50b81b1b7ce814bd0f849d87748bc01ba82281cab13113efb221c596df684"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-1.5_a0.0.xml",
+      "bytes": 56665,
+      "sha256": "c3aee0496974fb19bb9f94cd4098fabb6e1628e63154efe7d2cf59cff563cbef"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-1.5_a0.0.xml",
+      "bytes": 56721,
+      "sha256": "f6c4af1d86ceb080d038babb9f9cc3f644e5a45aeff1471acde9d8b11dff656a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-1.5_a0.0.xml",
+      "bytes": 56681,
+      "sha256": "4c28c4f493349fa153b1eb6f4f0874026502b82aae5018be874b25dff6ab7213"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-1.5_a0.0.xml",
+      "bytes": 56709,
+      "sha256": "433f5218a49889826fcdbb838b8b758e42ed88a609ee3fb118383a941f0b9d32"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-1.5_a0.0.xml",
+      "bytes": 56749,
+      "sha256": "35bd518880c84c3223130495c5907d37994f4d2705d27034d913c1925684031d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-1.5_a0.0.xml",
+      "bytes": 56778,
+      "sha256": "ec9751aae294dbff33d7a8ba880b249e9fb63bbf76db5c59343efc578898e3c6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-1.5_a0.0.xml",
+      "bytes": 56805,
+      "sha256": "940b18ae6d441458711886be882a32a9f33cd51d568df40ec8f8b6b141b76e33"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-1.5_a0.0.xml",
+      "bytes": 56813,
+      "sha256": "3d0a511bb145e43d8393fb2eb786c2b000b4d5e3de8cae5764e45c04cb907615"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-1.5_a0.0.xml",
+      "bytes": 56843,
+      "sha256": "c8dc5d1c57eb1e66834f67b3d2f3a66bcc74f0a44326d3712425d7c29cfcf68b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-1.5_a0.0.xml",
+      "bytes": 56771,
+      "sha256": "bb697458bf7a12611f182bfee0e1dc0f4e548e5d8606b171768ca9085a976e2e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-1.5_a0.0.xml",
+      "bytes": 56856,
+      "sha256": "2ed828949f0f52cc6891242998b62a73823df8ceecc486f9efe4c7e8d22f7f90"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-1.5_a0.0.xml",
+      "bytes": 56870,
+      "sha256": "98f52b400dce67a05f0a265e983b68dc7c350204727124af0b6ba6973d71c48b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-1.5_a0.0.xml",
+      "bytes": 56871,
+      "sha256": "abff518686806be594977fa706db23b38c75185af274b63db608e44b38c5ebfe"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-1.5_a0.0.xml",
+      "bytes": 56909,
+      "sha256": "67a7cd9f3f8e6a80b1f8aed035171b5cffdd205e258c18adbc21804b115c8407"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-1.5_a0.0.xml",
+      "bytes": 56912,
+      "sha256": "b9d978df150a4bfe6f502bfe361e3b9d0fb0bb52878ec11a3a6dbca55e015a1f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-2.0_a0.0.xml",
+      "bytes": 58173,
+      "sha256": "8fc97ad8228984ab2e98bdba66c309564f8a95c091a94010eb1323266f4b4a51"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-2.0_a0.0.xml",
+      "bytes": 58209,
+      "sha256": "44a7b43ac8c6ede1c141743a5b3270933e669ba2fc5e26ccc455d0d6692988f4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-2.0_a0.0.xml",
+      "bytes": 58293,
+      "sha256": "6ccc863cb8e83a5bab7b635d89e9345c9148d83afcf4e1cc4be75f38d00353df"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-2.0_a0.0.xml",
+      "bytes": 58359,
+      "sha256": "220f6935f37ffa92f48b7af17c28fa61e7b6aab0f124e952c4c25375f50dccd4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-2.0_a0.0.xml",
+      "bytes": 58360,
+      "sha256": "3176e6d599ab756f9b46a49345dccc604c5402c950e0aa94ae4d77b6ee757967"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-2.0_a0.0.xml",
+      "bytes": 58282,
+      "sha256": "5ae1a3258a8bf3b20ed423a91e9b5251b7d88558b8f21115c75c9119e6ce048d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-2.0_a0.0.xml",
+      "bytes": 58350,
+      "sha256": "3c002ee49bf485cf8ecd0775aa5820bf4dbb3d827bc0176a0d9b5aac506f82e3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-2.0_a0.0.xml",
+      "bytes": 58392,
+      "sha256": "64498af8c01f5402104a19ae5f6b6e526858b7dfe48bbcbce5a6e40166514763"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-2.0_a0.0.xml",
+      "bytes": 58393,
+      "sha256": "90d0e0d9981be8a959aed6a9ac9c151981b1eeb87c0f0fc64c4017b943c3ee4f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-2.0_a0.0.xml",
+      "bytes": 58441,
+      "sha256": "f70beccda345b8f5fa5315ddde962bd0e6e2a1607f8651b2a4b6d9cdce7998be"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-2.0_a0.0.xml",
+      "bytes": 58127,
+      "sha256": "a6fd0b8e478057ba6e9a266fbb957118dfaa2b15ebf7aa81c4a850a91f48fef5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-2.0_a0.0.xml",
+      "bytes": 58414,
+      "sha256": "f3694f2d67074fddccb0bf86799af48e2ec2937d8d08b0470bbed0b9c6d34439"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-2.0_a0.0.xml",
+      "bytes": 58455,
+      "sha256": "a6a56c32c9359b2b01e0efe3116536df72e66b42f30bc1cfac0a38b15cb88ec5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-2.0_a0.0.xml",
+      "bytes": 58444,
+      "sha256": "6cfe4ae80fc11115e368fc0aea9fb7e105b105ccd4209158670a6c44e0162eb1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-2.0_a0.0.xml",
+      "bytes": 58462,
+      "sha256": "d563fcd4e7f84a42ac752bdaa04428b6d85df26cfa1b266e2a571dcc59eda044"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-2.0_a0.0.xml",
+      "bytes": 57585,
+      "sha256": "a1e068718cd1d6d72d660bd370af0711967d344f6480e6157245b2cde3be9d09"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-2.0_a0.0.xml",
+      "bytes": 57883,
+      "sha256": "d61dfcc0c800fd7a52989cc54eb8a0ff85eaa6426ed748d3126140bd7e427593"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-2.0_a0.0.xml",
+      "bytes": 58170,
+      "sha256": "251e663adc0575f53dbc1de29c0f05c012bede1b11d1282a9f80e280e90f3f1e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-2.0_a0.0.xml",
+      "bytes": 58344,
+      "sha256": "ac57db296bd95b6579f81aecac995b71506968dfe9d3aecce5c22968f7434b99"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-2.0_a0.0.xml",
+      "bytes": 58450,
+      "sha256": "d29b9a707b2d67f1c29db44513eb1fff3db367ea5136702a68208900ae11fbad"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-2.0_a0.0.xml",
+      "bytes": 56800,
+      "sha256": "5d5f112d17787396ccb9796b0d5ec3ec121b9ee2e47783e8596a9689322cd9a5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-2.0_a0.0.xml",
+      "bytes": 57090,
+      "sha256": "1714dfcdd9df69f6869dad90869d9c8acbcb77acb8d4d1231243b04de08a169a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-2.0_a0.0.xml",
+      "bytes": 57410,
+      "sha256": "e7351804ac8b25d3dab7f8c39dedeb09d31ea9409c7e5333da41f6aa8a18b512"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-2.0_a0.0.xml",
+      "bytes": 57729,
+      "sha256": "f44ad4f69a3c659de90269a1c8c7a16fee6723c4ca0cf05277e2abaff2195eef"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-2.0_a0.0.xml",
+      "bytes": 57927,
+      "sha256": "b440b4681831f14a7827c619dda1e328dd8dfa00240d07f123d367d7486c8c8b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-2.0_a0.0.xml",
+      "bytes": 56548,
+      "sha256": "be6f5a347565993b8120822a7bd3fc204979dbf061da30a5bf4d82d45ac58474"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-2.0_a0.0.xml",
+      "bytes": 56606,
+      "sha256": "0c596484c8cbfea63b31883adf651b0b044763075492cc6dc1ed3492736f1f32"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-2.0_a0.0.xml",
+      "bytes": 56716,
+      "sha256": "99354d7031154055dbe1c4b1b19afe55714fef015a779591b01d8f2e5c5c59af"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-2.0_a0.0.xml",
+      "bytes": 57021,
+      "sha256": "e12061dc4e5dca208d90c72fb7b2ea93181dfad14ea60c832aca89cb9aef2912"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-2.0_a0.0.xml",
+      "bytes": 57400,
+      "sha256": "ed6ba0a7c812b9c00eb42ee464db81baa99bdea9ae63ebe1e3463a35ae6122a6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-2.0_a0.0.xml",
+      "bytes": 56606,
+      "sha256": "ef92a3cd3c009ae6e194b5be99d3be33c5e1121c25f159a45152e12ecf6e2d16"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-2.0_a0.0.xml",
+      "bytes": 56652,
+      "sha256": "c2c852d35da8172c18a301ee276ca4ed0cdb1c1ffea3f7c9597c4faa5c47a416"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-2.0_a0.0.xml",
+      "bytes": 56682,
+      "sha256": "f74b716a991c3f17ddaece2d1cc3bf50d9b034d48ae9c29ed6af6d67ae5a3cab"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-2.0_a0.0.xml",
+      "bytes": 56693,
+      "sha256": "0a44e15fe4b526a8ee810f375ca8b67e132a6824b513d74744af192785857423"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-2.0_a0.0.xml",
+      "bytes": 56757,
+      "sha256": "ba57a25e3c0b0ea35d3b457509e2f282c79142a01342ca02c4d2842fe316faca"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-2.0_a0.0.xml",
+      "bytes": 56737,
+      "sha256": "b5cf9207ad890654750be23c0c033712f4f2ae2bce8de0f0da4571d5d77240be"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-2.0_a0.0.xml",
+      "bytes": 56758,
+      "sha256": "8594e2061109e7b68cb90c5091b7502337a5b69e5c1e90b380fd6c356a77f3ff"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-2.0_a0.0.xml",
+      "bytes": 56805,
+      "sha256": "e68312c7e77350e61777d1b3667aac52b1e9649bd909759b2020ebd7a277e1be"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-2.0_a0.0.xml",
+      "bytes": 56753,
+      "sha256": "a86d3b900ca266f2b1f4788983e990e6b6b1c8c5d1b8f2dbe588743bca2b45fd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-2.0_a0.0.xml",
+      "bytes": 56772,
+      "sha256": "5c7feb99d9a698ad5ac9a08974707361c2714a0b56353f59dba4f85f116b24f0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-2.0_a0.0.xml",
+      "bytes": 56830,
+      "sha256": "cb13e379f748d537b16b13f4dfd90bc5557711d4122d4fe6dfbc2c1599bcaab8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-2.0_a0.0.xml",
+      "bytes": 56828,
+      "sha256": "7bf7f4496c944a6432ca65a2cadf01c49774d86a6da6a8bb8d68bc8ff64f6c74"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-2.0_a0.0.xml",
+      "bytes": 56872,
+      "sha256": "0d92c9e03b27c85342b28cef59adaf2a9bdf2b791a4f3a59d8825527e6ea561e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-2.0_a0.0.xml",
+      "bytes": 56885,
+      "sha256": "c0e2b934229bf2749a4650a0bc052d5aa09b851bdad4fb6aec1200cb6d971b66"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-2.0_a0.0.xml",
+      "bytes": 56881,
+      "sha256": "c1a89f8d0edd0813ed89f4624938daa6d67b764fd411c942f790225ddf318de0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-2.0_a0.0.xml",
+      "bytes": 56913,
+      "sha256": "318f626f57e29b8ab518a8634d7a311db545c758eac0e41a1ad950e1af38faa8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-2.0_a0.0.xml",
+      "bytes": 56905,
+      "sha256": "34d3b89eb5b888e526e4f4ad1aa64d07d339e5233b8e71bde9b3dd5a5e6520da"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-2.0_a0.0.xml",
+      "bytes": 56917,
+      "sha256": "03534c2f8820558de8b28a79cfb1069b474aec39df1aeab880b3ce2d26742035"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-2.0_a0.0.xml",
+      "bytes": 56939,
+      "sha256": "7c8614a59a32d5c71f6f5ebafe5579e287980584a67cadc8435e3db3d67912e0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-2.0_a0.0.xml",
+      "bytes": 56953,
+      "sha256": "80fd836942daa24314462f8ec8caccd5759b494e97fa12c246f3ab10e80d1abc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58075,
+      "sha256": "770685fb25d63e87ea4c5bde6bb4570ddf8c665ca833aa175d43a9b4f56a7038"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58104,
+      "sha256": "f3b083d814c7a0713b35e063fd5777cce8ae2e70ddb60ef57c071b4b5db381de"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58111,
+      "sha256": "83d2ad87707992b7ef5232f081fbd2ace650fba68ec80352e8236f7a0164083b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58106,
+      "sha256": "43ccfac29ea6c2d4dfeb4794c4c8ff19175d90188176ac1f2a80d93f3597b0af"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58121,
+      "sha256": "ccf88b75649ac0799a4025ca4382e1d26b961c48738715b8235ce71d90f45847"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58099,
+      "sha256": "0b1dba6b7ec49f3c05d8510f888ec19121dd55bce1b3d5a525d8b6b6964333bd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58085,
+      "sha256": "ab81420840e742902d7e0fa5ea90f35a38837c901f0f6d32bf601ded25638d0c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58126,
+      "sha256": "725c5790dd82f78778d871185bfb67347e3a833e5766e816fb2c7b04b5805e3e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58178,
+      "sha256": "99b8d59e03eceefe6f93cfe512bf5fb39088f6698e018d3e499d1e24b3c2c068"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58240,
+      "sha256": "4fdae65cbed5761eb227f498508df4366ecab301881a2726afefdfa47627865e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58163,
+      "sha256": "7b3f62f7d1469b0a31790b8f95d2158727d3a1a66906c5fd510bd2a3f8c73c3a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58258,
+      "sha256": "9fb791a49357d65ec343dc4d7da30f71e89faeb33a7ae572756c3a576931c1a8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58316,
+      "sha256": "ff886561b2957086ac5049d45e007f0bd1ce895b2dbc60cab2a7807ad686ed70"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58328,
+      "sha256": "0b6a0df526973c9db12f133e2c0d6c9dbd4e6c7e3853315b113671b3b055ba24"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58326,
+      "sha256": "abf2b027ac620986dcc863c1feddfe80546c944be6936b580e58acf44acee559"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58267,
+      "sha256": "b0bf331c9e5dc6d0704997aebde41c5f94c01f45dae6f5bf7e6a556bf3c47d2a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58383,
+      "sha256": "283c21648be3d4dd73a923bb097ea08a3e4e0cdfeb1fc722060337ac772d572c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58416,
+      "sha256": "5ee83ea20fb16e9b3aa94821c7b5e08ca32e93526a98d4deab8a40a61845884b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58388,
+      "sha256": "93edf1cd12fe67adf2c8a435e691c3bea17ac4fa968423eda738530e6be49cdc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58446,
+      "sha256": "f185bbfc89c31bb9d0750d1aea914c7052a65e8622ade45abc6ac1f3d97ca9cb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 58020,
+      "sha256": "a14ffd1f7592f7176765560ff67b42fcfe1999b75dd2ae2d843d55a48fbb42fa"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 58345,
+      "sha256": "4c0bdce0807c9ba8be07de514370a7a0085c10e2ba9059464c57b0d56f3bad50"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58511,
+      "sha256": "74da0fc15bd6188b069d71f45e492b2bd4fc2c263dcd9900a99dd95f21bb1e14"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58503,
+      "sha256": "50ef6570e502532486f61839362404804a5d4b4aad6cb29d7ce3ad89e47f5110"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58536,
+      "sha256": "251f3cb4e9992b76967cdd56f433527daff33ecad8e57304f021b7c35ac8f494"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 57682,
+      "sha256": "5fd414da210c3f33cd9f936ff538851c645831405821402afa99dc8bdfcccffd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 57875,
+      "sha256": "bbdaa37f8c40e194cb698c4ac1fffeb2c8f810e1a758512a2ecedd4337a9d9f6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 58059,
+      "sha256": "2b9be04693bf155590a4f5a9dd00d87872af6f742f7f4cc62dc1de03142dd923"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 58212,
+      "sha256": "b3ce397373d8330060145bd831ce968179bb02c3429264fa50b1c569c8661206"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 58305,
+      "sha256": "bf5b831145d76f7baed363ce2bc3d54db217e388a1ed58a1f40749aafcc2dbfb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-0.5_a0.4.xml",
+      "bytes": 57009,
+      "sha256": "10c1dacf40bdb782000423c1161b3f6774d6534b475d91b8f20768da1531de88"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-0.5_a0.4.xml",
+      "bytes": 57319,
+      "sha256": "454d1fca2950aabc66f0d8ae6ba466632200dfc738e82e82a277ba8e657a1728"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-0.5_a0.4.xml",
+      "bytes": 57489,
+      "sha256": "a0a78a999b5823eb79769b4af5720cc562ea9d19079f518e56dcec9b35b7b502"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-0.5_a0.4.xml",
+      "bytes": 57712,
+      "sha256": "78c5d202d64038b2586bbe5a5576dee3c8f3a4be0005fd0b4d6d9967a523ccba"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57855,
+      "sha256": "2496e9b04b1c26147aee49461c617891f225e0d28f6172afdaedfc6bbadec8d9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56547,
+      "sha256": "c1be2d8381e20327d1c63b7452e4d5eaaea5adf7b1836630427306b26ac040b1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56751,
+      "sha256": "dbb128eb9ab9065e99f458c84af43ab1d7b29bc0ae652cb192ca1ae66f4348f5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56958,
+      "sha256": "5d335b6328e4054e57a01c0ec9e5c739768b02856e7ffaafb2b2017d132851ab"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-0.5_a0.4.xml",
+      "bytes": 57151,
+      "sha256": "83054a0c630aff30788765dcf2495cf2dbb90f9db3f7c286691a052053352418"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-0.5_a0.4.xml",
+      "bytes": 57382,
+      "sha256": "b9feb4478c18c0a3589a7fe4dda8765e6766fcb22ce801c2da9cc073ed52b208"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56630,
+      "sha256": "7f8ed311f972386e39037a82f6a3c6c0d55468f9ecfccd26ce5ddde9147ace89"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56711,
+      "sha256": "b448687408ab43c149ac8d897d16998d74127b48fff9d19e999ecc72877154c2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56725,
+      "sha256": "955b4da0e9c6f7d9920bc4c8526df90c1c4e0291a4d5e29412912355256a0a30"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-0.5_a0.4.xml",
+      "bytes": 56774,
+      "sha256": "469ddd533354514a78ff1e5e4f0f12dc7b091f4c47e9c02b8474e6b81e8ca461"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-0.5_a0.4.xml",
+      "bytes": 56894,
+      "sha256": "d5f7d031bfec2c635adaac5c1bdae45f51e8f88ce8d00947f344e359ddc75315"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-0.5_a0.4.xml",
+      "bytes": 56645,
+      "sha256": "2263eb476e8be3f1750f8520c96b45468fe2a0f9c8668636a9441936848dd983"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-0.5_a0.4.xml",
+      "bytes": 56718,
+      "sha256": "2433dfe6290e72fd73fc1b440d07c882537059ab201bf0fafd20e33b5068f007"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-0.5_a0.4.xml",
+      "bytes": 56738,
+      "sha256": "d032739121ec83c70c67b2c153998cb0fe429e987fb0c93bcd45e0b7e9e546ad"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-0.5_a0.4.xml",
+      "bytes": 56765,
+      "sha256": "8c35322bc4ef44460300608f83bdd5214b27732efb4719b733643fa60f8b76e0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-0.5_a0.4.xml",
+      "bytes": 56803,
+      "sha256": "ab887c61ac419cc137d45928bcecf6c38bac195dc8b1ebec1b9f0cffc92df268"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58044,
+      "sha256": "1fbfeb167552ffb859d9135a33dba894d99c77fcf7b77f6a94114f8cddc2287a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58085,
+      "sha256": "2502710b538c909ab3cb9bf346aeec97bf00f1384341953c2990652c582e7018"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58148,
+      "sha256": "e30fee7bfe81c6f43314bfd057c71ad9f6a1845c889d33d61140ca2b0bbfdfe3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58205,
+      "sha256": "e95fd66fe15e8825e40babdb10f8ec6fef8aab208f8a1edb26f273d5f7c9fd23"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58218,
+      "sha256": "f1a3d368e9321c094c91da12b0cfabd78a27d0caf5b1f7a5c310f328fbe41504"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58156,
+      "sha256": "2aa018e661a53109b4e25e4500a91d49a8eaa124563a8a09b18d7a984b1781e7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58233,
+      "sha256": "fc610dee5f85b0dac531afb13d8c4fd3c1861a89be1da4e828fb8baacd773cea"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58290,
+      "sha256": "cacf81911b43e23177f35974abdd528f09dee8e04c204f4fc28d68253746abb6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58319,
+      "sha256": "357649798256aa1878ef18197b0d3c0c0d1bf1d71f57cbb74ab7a362aa27d417"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58327,
+      "sha256": "38705c2a0217fa3c264ab06ed9429aca637b85afe8aeda46c9a565c61a62755c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58326,
+      "sha256": "9cb4d2ae7c2bf58e2a63c1707b85cb8f585ad9d211fd2fd8b11e799fc4c9eb97"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58343,
+      "sha256": "2cf6bb37627bbfdec928d1a2acc66a9211d210bfc9105b7309a697a82409500f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58399,
+      "sha256": "21def92b750358f84bcfc40912090e7d7afc2e2c09ee7c6ed08b3942d4ced6f8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58406,
+      "sha256": "9940573bc5ab0c996bcd262970a98bd60fb7786f7794000b76822c7ffa17c873"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58429,
+      "sha256": "149c4506ebba504cc4fe718583490dbdeab316d2b93434ac3bc7cd6eeef15b80"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-1.0_a0.4.xml",
+      "bytes": 58259,
+      "sha256": "e364159644f495899a0b191738a29a3e5c299da078ae5812c516d3056d25b6b1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58429,
+      "sha256": "b318c1bb243e02c60ad569314fc37e41aae739282c0df7672be8ef600dffe64f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58458,
+      "sha256": "50a5307eda3c4d578759fae25ac71c742f9984825dc1f3c5fdf847d63674ed46"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58489,
+      "sha256": "da6930c6cbe0614f1cddd30d4f3b4f1a5bc0e9021e696fdffa3c7b4d1fcd43f2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58497,
+      "sha256": "06e8822447c0ca114b16e76e57842da1c0b13888b0f94f676aa78414f8ec4213"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57862,
+      "sha256": "1740e6f728a34c9b8096eec4b248d2b148a266dd3c81215e5245bb553bba6637"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 58093,
+      "sha256": "09fa6e16234308dd7c12fcac61964c766c55b89bc8b5302881ad3cccc206fe60"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 58282,
+      "sha256": "1488d35a389f8e41ad6deafdd1f15244fd40b13a58bcec20cbb85484d8580869"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 58382,
+      "sha256": "26aa1fe781457c5cf92f9b67e8500e5b7d4dad19d08faff06524cf3b2ad2b8d5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58519,
+      "sha256": "ee06a916cb5a5973912f0b7ddb216e075e9e639b76df2d5bd1232870d7ea8924"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 57376,
+      "sha256": "193aee75ce2ee9bb97658d49a86e2af913ae43ce31fbab3bc6df7013fd551096"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 57516,
+      "sha256": "b4b63de829154c147151d4b45a0f0d668460480c84b4245d0f2d47efda880e1a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57777,
+      "sha256": "1a24d2c77da4a09f47b4b8d1dcd74f91adf29c45c0dd3c1f4dd930969a8826eb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57998,
+      "sha256": "27da39cd9292c5d7e35048a9e94a5238a255c422b942e9b196f57e38267668a4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 58096,
+      "sha256": "f9014acac6e2059f3db425c484d07b03470d3685087a1b1b0472228a41707a61"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56800,
+      "sha256": "5943fcb1653c5755cfce7acf586441ce0e369f4eb5e5051d1013f7fb1e77f982"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56969,
+      "sha256": "a81cd9f62cd1c5b6d99b12d824a9ddd942751ee4fb7ce996d6e69362c6a53568"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-1.0_a0.4.xml",
+      "bytes": 57241,
+      "sha256": "872086e86798dae8f038ee27d43ae94b1fcdc4377afa3eb0d3c72ae8180962ec"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-1.0_a0.4.xml",
+      "bytes": 57460,
+      "sha256": "13b2ca36ea443c74faad9007028ec95802d4d85613cef296cb5b86f99fe66db8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57641,
+      "sha256": "bf9c4d1ee1585df92f921db136f0b6e5d66b3edeb59c10dfb7c165bbe2509735"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56619,
+      "sha256": "a4cdaebb5ca37fa3dc10b9c0c669582c68b822dc5c19e39bcff2e6a9f386d73b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56612,
+      "sha256": "f1ab3457a606e60ade2d1471f230a752dde162e95906c0c36a303ae0a9eafd90"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56750,
+      "sha256": "33e4cb3ad129e8ba6256f64f8309daa3fb49f9e1c3013c8255d9ab743b7b012c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56943,
+      "sha256": "ece566f2543c82866562f173ebde2a4357c99de68f17dff326f49636708b4279"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-1.0_a0.4.xml",
+      "bytes": 57155,
+      "sha256": "f1760fad11590b2b3fb3d21c0d5761811e7ae2045839ce241d2ef0f5aaf722ec"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56664,
+      "sha256": "cf379add8110e546269323858a4c787dd7e4fa8e73444b690b46c9a9ce38537d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56688,
+      "sha256": "e9a2aef051744bbef36de3b37da6247fde16bdc52803a93fa6a8d78bf4241af6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56724,
+      "sha256": "d003ea19a4f272a24c14cac26491ab8706a714866cf0d4f7f4ca4938bf91bf96"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56762,
+      "sha256": "d6cf6a2f4184e88d948c96bf667b557e5cea007a74f32aa848f607119df1acec"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-1.0_a0.4.xml",
+      "bytes": 56767,
+      "sha256": "6138e2be9ee237573b8000428ce0e5cadd7fecb9aeaf0c0b3e3e184a8e3fd667"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-1.0_a0.4.xml",
+      "bytes": 56785,
+      "sha256": "00e3ee371954eefbb288935a7bc8235d1364720c0b730d0d8d879186c4df7dca"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-1.0_a0.4.xml",
+      "bytes": 56800,
+      "sha256": "cad1aaee130d126cac030eb90283d41a82043915a3803a5e540ef054c0ae9729"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-1.0_a0.4.xml",
+      "bytes": 56767,
+      "sha256": "60f899530fa41b8da9c50b9de20227746e42cec08333c6086635a6bdc204930c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-1.0_a0.4.xml",
+      "bytes": 56806,
+      "sha256": "a3be7d17f8081d5bc9c63b3ca71444be68679c56177af1853fb392e17e6d7d56"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-1.0_a0.4.xml",
+      "bytes": 56838,
+      "sha256": "2df1c56c23fb1cbc18a50931f7c384763f78735c44f21586925ed67b4ab42ae5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58105,
+      "sha256": "623c1c50c92017454490550e64ddb8574c5117da7a5232f788b558f7a197677d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58156,
+      "sha256": "989181f5d09c06aa4665f2178cf7a7c18d945d6a97fdc6e075de41b79e8c4b80"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58239,
+      "sha256": "ad5df158ce6833119595309df5695c2f9b2e47b502c852c006bc952f02910ba6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58296,
+      "sha256": "29728d7ea722cac25299207b012a9d7e5923a75b0616b470af2e178e673e4138"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58341,
+      "sha256": "7bf468af43372617484602b7d9c02e63b4af8f266c525b79b739013cfa9438bc"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58235,
+      "sha256": "858f4589447ad21386bdf5fc48f59cc010de5c9ad260d97d9ae56bc4b0bd37de"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58350,
+      "sha256": "a1b94d06137e3e4430b339e1a430fc8fc26851b1894e40ea096d84374f86ca09"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58372,
+      "sha256": "d93654c5bd986af0030e48847fcbba34357f6c565f7f8ec9b76442f9233ee9f9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58402,
+      "sha256": "788a9bb92abf553f21e75e5599db95a290e1b2150e21796f7d798c62cd8ef944"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58423,
+      "sha256": "447a6c9bdd3305a6fa647ae5dcd44e29589ecc19a6cb09fa578cb8cf34cd7aa1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58349,
+      "sha256": "8f613a663c45cfed336e75dfb86b13695ff896a9e2470cf4996b8935a14061a6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58395,
+      "sha256": "0bf7fbeccbbce2b64cea2fdcee2f4fe57692bcd3915ac2eeacb78a9b27d1a7fa"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58413,
+      "sha256": "f476d22ad11d3b93ce56b91c818c09fcb3f6944e7fe523486bf4d07b0a88642f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58474,
+      "sha256": "c3fd4f0063997374178c2890ca85ad3cc5a9868be1f70e38742701ce81c2732b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58475,
+      "sha256": "d22b4a18e6ea8bc51c7ae3507989a56fec950cb661aa7b6bbce725bede33dcea"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-1.5_a0.4.xml",
+      "bytes": 58076,
+      "sha256": "923ed6975635d66061bc6b9dfe0208157216339af7eda095d378fb548b533a7a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-1.5_a0.4.xml",
+      "bytes": 58320,
+      "sha256": "d76c5310c005d6caa801b6e54d99daf794e671636efca6dbff10003aef036996"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58490,
+      "sha256": "68af2995eafc2082b22768c078ee25b9a31551cc1c70c93b10606c3e5be1cf17"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58493,
+      "sha256": "7f3b301d7c62a33ce648ec0296c05edc1f8fe76d7d1dd2642ecb99d2644ef8a9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58511,
+      "sha256": "c3314b6dedca9d2895cbf6db37a2f3ba1ef64510405a421e56064c599e998f79"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 57559,
+      "sha256": "e68bfbdcda7f6e41d5ba1db2d3a0eb757d48fba1a1ae8953db33a042a2085882"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57796,
+      "sha256": "1ec7f48d985e8e05d951db0f45a230c8dff1822781d02877bc8767a26b3031e8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 58025,
+      "sha256": "a0845db5bc14f35a00d79a8e4b065209b15acd7c2f27d27c6dfb622df095b6b1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 58189,
+      "sha256": "db5f05d7403777a8fe0800f9debe7ef83dbe3dedf5b959b6d2946473665dee2e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 58313,
+      "sha256": "57f2442787471c52b340488298b7cd5d6e836f9e09485239d7effc2202523230"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56854,
+      "sha256": "53b09caefcfa0df54823d2af8699670903e5295484031d1353c8ead88d434195"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 57195,
+      "sha256": "83106a0a18cdb3a1fcd17fdd35c5f52769618d92f291282e182fa6963b8911f3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 57410,
+      "sha256": "39d81824a783b46340ef5812c6365b310132c93a2559a000fb13951d2d37e830"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57654,
+      "sha256": "daf4805f1d5bd74d18bf2dcf192f4d7c15e528926c819e8ac470afb2c08935e2"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57861,
+      "sha256": "4115d5f9aae4833487e7549ddbf6266130ac7d9ed6ac52ac65a5864284be1a9d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56587,
+      "sha256": "301613e44ec15a4ef51d598efa16fdc6cb0ca889bf8277052357c0f08f3f871e"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56568,
+      "sha256": "d646b3019d216be716b72940cb1a3c448228866592cc1a193cafff5a3d131260"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56809,
+      "sha256": "8c6269083a3367620c056c3ca2e93014212edb7f3de3cf2f8f6b3ea0a7ff02d8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-1.5_a0.4.xml",
+      "bytes": 57064,
+      "sha256": "bdfc27dd5d967e5793e960310023a9d216add67c2051fea3e0165228539da4d7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-1.5_a0.4.xml",
+      "bytes": 57365,
+      "sha256": "8394df8e6cd75d4d12397fc90f1ef3e8429616d32d308f78977d3bf992246d30"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56670,
+      "sha256": "01cc0dac08202770eb8f7903385bdb90c6d9283cd989e8e05a1f235a62b3a78b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56654,
+      "sha256": "8d0e85ac2c25bbac745eebd4dc2b0fd7b75ce3bd675d1c711a491280520fdda8"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56684,
+      "sha256": "8a50a895ddd51bf00c711a9e610fc925df2831771ee3ebb8da7c0a392bb09a98"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-1.5_a0.4.xml",
+      "bytes": 56711,
+      "sha256": "4a408ab5767bd78583d8efb7ffcd0cd5a9e971875c0a80ab87eac0908b091557"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-1.5_a0.4.xml",
+      "bytes": 56808,
+      "sha256": "9c381910213d4dd031d966c239e0cba0f3983d4e7ca82a62392c1cea98b195ee"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56764,
+      "sha256": "63fbd8e30ec0f7d3badade156da1fd159803adcb91e7170cd37b80987187c7fd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56789,
+      "sha256": "71b94c2a49949814942ed66e05b00254aab2b4dcbcb361acdb0c1c2fd4dcfbd9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56821,
+      "sha256": "1adc2748b6f359b268678198d4b637b8811a8801356a7ab0bc84e877afdd3bd9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-1.5_a0.4.xml",
+      "bytes": 56839,
+      "sha256": "a3490fc074e4c5122cf81feff24a699bd0150cd5c346fa14ba39e37882959663"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-1.5_a0.4.xml",
+      "bytes": 56762,
+      "sha256": "7b7dcde70192587652b72a26fd43492ef9dcf322473edb473d870839b3b9ec6d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-1.5_a0.4.xml",
+      "bytes": 56890,
+      "sha256": "1d1165adffb81286525345fc1c1c967838bd97e4b0f4699ac73a0ee02a5d293c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-1.5_a0.4.xml",
+      "bytes": 56889,
+      "sha256": "0728b64e66103481c1af92714c1bb635ff4f847fed533779731047f9157c6816"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-1.5_a0.4.xml",
+      "bytes": 56897,
+      "sha256": "3fdfccf3a27244742ed5832bb031491bad1236602887a3c70afe41b003c259f3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-1.5_a0.4.xml",
+      "bytes": 56907,
+      "sha256": "b6a3272ccff2a0617a641f1dbab9b4bfeb5ce1d2e2cf90eb6124e3395541b5b7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-1.5_a0.4.xml",
+      "bytes": 56918,
+      "sha256": "6ecaadcd76cc3c9d71c8844bda1ced3c8749995c0dad2cf98598f3383333e89a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58194,
+      "sha256": "1fe79fe99693a5fed64019c065208aa52de2319f20080996403091ac1e5f0ae7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58222,
+      "sha256": "ae2f0217bb49ca9aa83c58b1b367ddb9117fda275bd66542e7c9b635e02fc942"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58294,
+      "sha256": "8640eaa5dddcaf123d90d4caf573e949fb9b71dbb3c7712302638d875d360b0d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58352,
+      "sha256": "2f11b47edfd44cc9415865bcfa096a580ed4c2ac0214d389838eebb00e5e0f63"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t5750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58354,
+      "sha256": "44a5c07ad7d2485ff1a806f22e03f0945ece7465ba421153a1c2efd378d6d780"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58268,
+      "sha256": "a0f643ee1c2310b991d73c30ec91f98ef3b448d8be544b4bf806433e0197d6e0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58365,
+      "sha256": "036a014a2dd491ed36d638fc442a59e1d4cd9053ab2e0c79bde8b6a65c99f0e0"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58384,
+      "sha256": "2615e59d527179fe8889d55173f8fb4e4a71be4493c10e371e6c6fdbe10db1cd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58391,
+      "sha256": "5a55435626d881eb5d0f01fc70fec78694db99549c7d6a1ca94dfacc422c9c12"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58423,
+      "sha256": "98266cea531db675fd061c9edecbaaa2a273cb6b6800f200974572d630d9de8d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g1.5_m-2.0_a0.4.xml",
+      "bytes": 58237,
+      "sha256": "43eae50d9437c220e1e2e0480d43d07e8769c9571f7fbfc3c535e74509855e3b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.0_m-2.0_a0.4.xml",
+      "bytes": 58404,
+      "sha256": "a979174210b35cb0b1a321fe2d1dd7ab9414cd9ad2634cd711274b3a4e3c5f6c"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58451,
+      "sha256": "960fe672e0c10b633e38fdcaa4f22238095743979922ad60fde82b7684d926d7"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58431,
+      "sha256": "c410bf088e61f6ca87d097b47551e308bebe288db59dba9579709e10e57bac29"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6250_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58474,
+      "sha256": "14eb6eda1dada552a44349d981a80c2788b7af8adf1b8d38246a16e24f6970c3"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g1.5_m-2.0_a0.4.xml",
+      "bytes": 57690,
+      "sha256": "023f811c8578c9ee7330705be8ebd371985816cf7796aca0e91b7a6612d66b21"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57973,
+      "sha256": "98a5a67c338ceff80dabb3a99be4700b92c34e7288e734b18428d046e8e61bc6"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g2.5_m-2.0_a0.4.xml",
+      "bytes": 58264,
+      "sha256": "7f64c2b53197fc53f2ba53070531580df94afc8e20439b4ed974ab5a004a54ef"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.0_m-2.0_a0.4.xml",
+      "bytes": 58407,
+      "sha256": "1b4944839f658dfe9a37812d73984476ab2bca6fee1d42d4d4b8788e7e316966"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6500_g3.5_m-2.0_a0.4.xml",
+      "bytes": 58486,
+      "sha256": "3d3236d973a00259ef6e8cc49c4b029dbcafb56ccf3681f7fd636c14abbaeaef"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56884,
+      "sha256": "ba99c8e82e14a8ce7d7f4403eec2fc9d32336705e4441712612656736505a59f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 57243,
+      "sha256": "f8fcc3c1898a283cd7f6273a2d0058bba1a7164b9cb423a8ca10023a23135be9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 57499,
+      "sha256": "d7dee4dd07c050e69e9e6f3a48cd3643dc010348436bfa05e4251abc68f4946d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57816,
+      "sha256": "0e75e2d42c8d4b3ce7c0bf5061e0841e36ed2ade25ca03a460f020466c71c111"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t6750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57994,
+      "sha256": "6bc628d6e76433fe30676a6b0669da2f3c22493a627dc0076e318b4119220fbb"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56539,
+      "sha256": "78b618176d93dea07945c25837fd079c75ba12028645edfa02f0f3be2a3772e9"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56570,
+      "sha256": "f9243038e8662d2a33955255151061d39723958c38cb7eaaca3d82a670a6270a"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56780,
+      "sha256": "0263eb7db2683d2b659882a1fb3019d6be9e231424d68e6f5e0a21abb3b7d662"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 57129,
+      "sha256": "777b246cf121789b2833727db9504e10bef45fdfbd86635dd833b5fc59aa75a4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 57437,
+      "sha256": "73ef43b706a64d0b0a09da7d77ac8964fe8d09bc1911ffdba15f23510c59e2cd"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56616,
+      "sha256": "14407c5e86512539b4870d7972cbcb65f78bedd7f983032f45831c0847131b13"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56663,
+      "sha256": "ff6c23b215da5e6f9d7f52476c5571ba371923662ac3debe92f1d4437ea87d92"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56680,
+      "sha256": "68ad7be6bdcad6d72a2f41615c6ee3999b0a0791d799eb6682983855e71b4901"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56718,
+      "sha256": "ba586124eb470a00f564107c81ee2a9a55efa94d2a8d43a8a3382ffeed3b141d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7250_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56813,
+      "sha256": "d6c08ffa5a242c62e4cce3e5df3b1e682ddc93884cc04f4b4492cfd75252e518"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56718,
+      "sha256": "046426e418ded1b3f13d1ae27e06bcbc7943a4f0c3260e14307a49206e9eca17"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56771,
+      "sha256": "9fdc5ad7792da6ba19736c407b829ccdc3a6863b23044aba6dbb4aa5dd1ab877"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56727,
+      "sha256": "6c342c1d1974275d1c848ce92715932fb0847fbea27f43e36421158a09a35ee4"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56745,
+      "sha256": "c28810a3cc5383b55baad52410270800ddf2385cd7650f76a64121a222f530c5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7500_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56777,
+      "sha256": "a8ffb3f8ecc28dc99664bcd365837da774f1b973d7f2ab3a61c2d2832b7406d5"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56843,
+      "sha256": "1982f1dd17f08ec81a09a174906062f9abbba83ff0f0b5a7e31eac1e5d5be176"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56848,
+      "sha256": "0138c234940874671c59550b5b03e9c8634ec145a068cb3bd77e5ca76a40c44f"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56879,
+      "sha256": "b8fee3a0a7e55dc1e62228126cdf1f845a1078cceaec1c1a70a976211a649f66"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56858,
+      "sha256": "327d5e8f281a661d4cde1be48019a0c1f784b4be0aa97a9207105ce5a73591e1"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t7750_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56867,
+      "sha256": "a53f89434d8f21f2fe0209f6428d92e5386551cd388249948193257aeb73bb00"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g1.5_m-2.0_a0.4.xml",
+      "bytes": 56940,
+      "sha256": "1cf53f688fce6ea27e7bbefb75fd55d84a87005d880f074eaae122c04782ad0d"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.0_m-2.0_a0.4.xml",
+      "bytes": 56920,
+      "sha256": "be5eadfb02faed877dce3ffaec1a26b6ab61d8ee98dddddf8c4f96303d579d5b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g2.5_m-2.0_a0.4.xml",
+      "bytes": 56972,
+      "sha256": "a1bc10699eb8322f031be2277c8e1abfe81cb4357793bc5548c18ff9df21820b"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.0_m-2.0_a0.4.xml",
+      "bytes": 56946,
+      "sha256": "1f3380b4b6c7afcb141705974b2d5791544013c20fdce219dbf20e2c80a14713"
+    },
+    {
+      "path": "data/raw/synth/kurucz/t8000_g3.5_m-2.0_a0.4.xml",
+      "bytes": 56990,
+      "sha256": "16814d37aaca3eb186a14d2bd9b24a550cc08ca176c9f3bc4e90b74da5e130e2"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "Gaia (E)DR3 passbands (+DR4 if reachable); 400 Castelli & Kurucz 2003 spectra from SVO"
+}

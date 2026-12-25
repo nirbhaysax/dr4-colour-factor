@@ -1,0 +1,20 @@
+{
+  "name": "c1_nss_detail",
+  "fetched_utc": "2026-12-18T07:19:05+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": {
+    "two_body": "SELECT source_id, solution_type AS nss_solution_type FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (<[12,13) NSS candidate ids>)",
+    "others": "SELECT source_id FROM gaiadr4.<nss_acceleration_astro | nss_vim_fl> WHERE source_id IN (<ids>)"
+  },
+  "n_rows": 252,
+  "files": [
+    {
+      "path": "data/raw/c1_nss_detail.csv",
+      "bytes": 10733,
+      "sha256": "6b31ac8ecc4e56a98f7915e377535d6edd5fde12aeacfb1bba2fa23086adca98"
+    }
+  ],
+  "code_commit": "ce0374726abc425b44a57f7a8fa7f742d5a00716",
+  "python": "3.14.5",
+  "notes": "QUESTION.md amendment 2026-12-17d: NSS detail of the [12,13) candidates removed by the NSS cut"
+}

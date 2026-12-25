@@ -1,0 +1,17 @@
+{
+  "name": "rfc_2026d_cat",
+  "fetched_utc": "2026-12-15T10:21:29+00:00",
+  "service": "https://astrogeo.org/sol/rfc/rfc_2026d/rfc_2026d_cat.txt",
+  "query": "GET",
+  "n_rows": 23943,
+  "files": [
+    {
+      "path": "data/raw/rfc_2026d_cat.txt",
+      "bytes": 5328153,
+      "sha256": "5a3d8b909c741e8a337a742b643bc7cf803d3b56c9caee9a8806f0b8cf139841"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "downloaded from https://astrogeo.org/sol/rfc/rfc_2026d/rfc_2026d_cat.txt"
+}

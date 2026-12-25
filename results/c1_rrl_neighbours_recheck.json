@@ -1,0 +1,9 @@
+{
+ "c1_nbr_n_candidates": 2962,
+ "c1_nbr_n_changed": 1,
+ "c1_nbr_n_wrongly_isolated_candidates": 1,
+ "c1_nbr_n_used_stars": 1447,
+ "c1_nbr_n_used_checked": 1447,
+ "c1_nbr_n_used_with_neighbour": 1,
+ "c1_nbr_n_pilot_with_neighbour": 0
+}

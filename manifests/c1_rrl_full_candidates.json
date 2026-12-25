@@ -1,0 +1,32 @@
+{
+  "name": "c1_rrl_full_candidates",
+  "fetched_utc": "2026-12-17T09:09:37+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": {
+    "bins": [
+      "SELECT TOP 1000 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 12.0 AND r.int_average_g < 13.0\nORDER BY g.random_index",
+      "SELECT TOP 500 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 13.0 AND r.int_average_g < 14.5\nORDER BY g.random_index",
+      "SELECT TOP 500 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 14.5 AND r.int_average_g < 16.0\nORDER BY g.random_index",
+      "SELECT TOP 500 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 16.0 AND r.int_average_g < 17.0\nORDER BY g.random_index",
+      "SELECT TOP 500 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 17.0 AND r.int_average_g < 18.0\nORDER BY g.random_index",
+      "SELECT TOP 500 r.source_id, r.pf, r.p1_o, r.int_average_g, r.int_average_bp, r.int_average_rp,\n  r.peak_to_peak_g, r.peak_to_peak_bp, r.peak_to_peak_rp, r.metallicity,\n  g.random_index, g.ra, g.dec, g.phot_g_mean_mag, g.bp_rp, g.ruwe, g.ipd_frac_multi_peak, g.ipd_frac_odd_win,\n  g.nu_eff_used_in_astrometry, g.astrometric_params, g.astrometric_matched_transits\nFROM gaiadr4.vari_rrlyrae AS r JOIN gaiadr4.gaia_source AS g ON g.source_id = r.source_id\nWHERE r.peak_to_peak_g > 0.5 AND r.int_average_g >= 18.0 AND r.int_average_g < 19.0\nORDER BY g.random_index"
+    ],
+    "nss": [
+      "SELECT source_id FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (<candidate ids>)",
+      "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (<candidate ids>)",
+      "SELECT source_id FROM gaiadr4.nss_vim_fl WHERE source_id IN (<candidate ids>)"
+    ],
+    "neighbours": "SELECT source_id, ra, dec, phot_g_mean_mag FROM gaiadr4.gaia_source WHERE <level-12 HEALPix source_id ranges>"
+  },
+  "n_rows": 2962,
+  "files": [
+    {
+      "path": "data/raw/c1_rrl_full_candidates.csv",
+      "bytes": 787073,
+      "sha256": "0d055895a2cb0bc0316745421644202398f229408a0b9525498a036ff000bf8c"
+    }
+  ],
+  "code_commit": "9f2fd8d5c54c84bdf2828eae8ec231f2e7731ec7",
+  "python": "3.14.5",
+  "notes": "C1 full sample candidates with cut flags (QUESTION.md v3 consolidated + amendment 2026-12-17b)"
+}

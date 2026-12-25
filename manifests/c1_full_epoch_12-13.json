@@ -1,0 +1,1989 @@
+{
+  "name": "c1_full_epoch_12-13",
+  "fetched_utc": "2026-12-18T07:13:50+00:00",
+  "service": "https://gea.esac.esa.int/data-server/data",
+  "query": {
+    "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY and EPOCH_PHOTOMETRY",
+    "RELEASE": "Gaia DR4",
+    "DATA_STRUCTURE": "DATAMODEL_GAIA",
+    "FORMAT": "csv",
+    "VALID_DATA": "false",
+    "ID": "source_ids of bin 12-13 in data\\raw\\c1_rrl_full_sample.csv, up to 10 per request (earlier parts: 1 per request; split by source_id)"
+  },
+  "n_rows": 197,
+  "files": [
+    {
+      "path": "data/raw/c1_full_epoch_parts/6767877356142698752_astrometry.csv",
+      "bytes": 197730,
+      "sha256": "409cb53cf2f01419b83298e2c10bc92c953a48e58cb342e645c780229bd3987f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6767877356142698752_photometry.csv",
+      "bytes": 27015,
+      "sha256": "a8d85e0ee7c3d84344654212e83cab3888a7c77ec51ead777403f294cf6a8cb4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3915944064285661312_astrometry.csv",
+      "bytes": 138643,
+      "sha256": "95db038ba6af39f066c33bca2450aa0c019b4a7d9f87e5dab941351cd998170e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3915944064285661312_photometry.csv",
+      "bytes": 19379,
+      "sha256": "8c1cd570e19235d1d3b1f4f19ffbebfe38374abd922a50aa859c3adcfcf60538"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4384406420824774528_astrometry.csv",
+      "bytes": 136127,
+      "sha256": "db8dcf927379e49b249bdb039b3cd79ed3ec9bfae9829217cd9a9921407b1e49"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4384406420824774528_photometry.csv",
+      "bytes": 19165,
+      "sha256": "b3deadb13c67923aec73a03f3024d44d0f256158b3b9dee8fd74e75b97caf80f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4574762051442201472_astrometry.csv",
+      "bytes": 261581,
+      "sha256": "06769627d5a129db15ba70b4e5f2029dba0ebecfe15a95b0576dc9890f7800d2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4574762051442201472_photometry.csv",
+      "bytes": 35047,
+      "sha256": "6d1a257357063e4d7a926fb21c43ee4aff1b811d316a5dc18952744d1c9e7a7e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4513230322780207488_astrometry.csv",
+      "bytes": 177212,
+      "sha256": "e39e7d4b48cb2d1f20b82bac3cb05fa8b27d548b83b1dff343e453ff4fdef560"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4513230322780207488_photometry.csv",
+      "bytes": 25260,
+      "sha256": "a5ca32a9fc371b8976ad1f40ae1ff628f418b859f133dbc72de1b532760af5db"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3161357716702696448_astrometry.csv",
+      "bytes": 136602,
+      "sha256": "5d6a5227dd41af49478b6ce35a869b1c754b5334d1d563bd6007dcb0d3e71569"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3161357716702696448_photometry.csv",
+      "bytes": 19772,
+      "sha256": "78c61d58fe6bec2021e5e876a98d417c9b8a245eecd09ec80ee637882ec9c8b1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2775076157761178240_astrometry.csv",
+      "bytes": 144914,
+      "sha256": "912963cfab7b3075492d051fe0df6d7ac4a03a104fea9fa378386965ea7f4c54"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2775076157761178240_photometry.csv",
+      "bytes": 19007,
+      "sha256": "4ca2207bf2bcbd84f4ab3434383d709a5103e820d3c5eb59e2deb32af05d4e6f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2875539776437822592_astrometry.csv",
+      "bytes": 170934,
+      "sha256": "b2ee9cfb2711d0d2f3a05ed7eb17aa772ea6e80ca4efe92dcfe42423e8441449"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2875539776437822592_photometry.csv",
+      "bytes": 21665,
+      "sha256": "8c76e3a7dceeb3621a5e6d0eaec83998a0abe56bdfa97f109ac0db83ce3a2fc8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/346213160500048000_astrometry.csv",
+      "bytes": 154238,
+      "sha256": "be3aca900372c03cb82af966571175be4170b041c1d9b828bfd7c7dc86e7a6bf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/346213160500048000_photometry.csv",
+      "bytes": 18715,
+      "sha256": "965be6cd15a34d893db4cd4d54cc0bf978f70d1598124c06d4fd5ec8a39aecb1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2421758717630493696_astrometry.csv",
+      "bytes": 164407,
+      "sha256": "422211dc680b629eeaa1d4e1344886acfcf695c2c14ec1d970c30d2fc2201360"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2421758717630493696_photometry.csv",
+      "bytes": 21803,
+      "sha256": "67d7767e243ab216886e93f98006d34054fe8c9d12266b1015c2ce939af0d9e4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6110741415622905600_astrometry.csv",
+      "bytes": 142120,
+      "sha256": "06bc6d88f9f539407a61d2a28f8ee0e04d8dc93754315013b98837dd8adfc4e6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6110741415622905600_photometry.csv",
+      "bytes": 18659,
+      "sha256": "85070ccaf41216755a8b63604e29f2cbb78f06fc952dfa20465c315b10875f77"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5577861181072756864_astrometry.csv",
+      "bytes": 200041,
+      "sha256": "5809ea8713aab94462f74cb8bff7a0d7a5fb7c9b9df6e6a29a68153c343408cb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5577861181072756864_photometry.csv",
+      "bytes": 27198,
+      "sha256": "2c6a92a293288f7f851080fd65813061f6d95be67ebf2346d5a5f44b3e1a47ea"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3746165759421557376_astrometry.csv",
+      "bytes": 184366,
+      "sha256": "c95fb74808f8df702b430d363497fe0e5d34b7927b59a60c7b69ce6ad1780617"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3746165759421557376_photometry.csv",
+      "bytes": 26164,
+      "sha256": "2e92b172e67015379b6a48879924c1eb58e3accf67d453eae914b32eb785a220"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6828555137972245248_astrometry.csv",
+      "bytes": 150892,
+      "sha256": "8eb28500c127998ed239b21c5d3d54a51fef02ea21fbe10f0fd29d03d76d238d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6828555137972245248_photometry.csv",
+      "bytes": 21260,
+      "sha256": "82d9d8dcd0b91859e4f51d757bbcd7636bf33c2bd3a3076799efea71ca24b9d5"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/679611371240857216_astrometry.csv",
+      "bytes": 122261,
+      "sha256": "7579e389d3dc364deb53d72a1b4d760ec1ded916a21dfc19599d1e328d2dd56e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/679611371240857216_photometry.csv",
+      "bytes": 16775,
+      "sha256": "a73138d43a0cfbb2f6e3d3e7755f03eee9f5cdc8e98bcf3171a4dbf5b6ece6f9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4082254646933747584_astrometry.csv",
+      "bytes": 140228,
+      "sha256": "77e9d3ca740667bf0e78740f53f4625e0291914524278fecb68117c9e1b271fe"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4082254646933747584_photometry.csv",
+      "bytes": 20352,
+      "sha256": "a98633ff3aa6b821bb7ad28ac02c6b35eef4ec1b01dadab947b3856ded8de68d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2269713095781309184_astrometry.csv",
+      "bytes": 150641,
+      "sha256": "a860e78fbea9388e169cc9da61793c98e932e32c17ab6a87972a542ae2ba20bf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2269713095781309184_photometry.csv",
+      "bytes": 19025,
+      "sha256": "1600ee2e2c32a7af3aec82dc9460fd556a8a0929efcfe2f490f01a0702f60ca0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4455653709154659072_astrometry.csv",
+      "bytes": 163578,
+      "sha256": "f680f650326c7d0a28063b7fc2cb2c473da7e3cef994890fd0ce73cf03e80669"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4455653709154659072_photometry.csv",
+      "bytes": 20635,
+      "sha256": "3e0b7e63602e9fc1cec24a8193a97a196f32ec23e02fba8a12156a9b7c4f8b72"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2356303725277353216_astrometry.csv",
+      "bytes": 238287,
+      "sha256": "9751bc91ff4335146d82f02495004de124a8e1bf861a776574f2c83e85879b90"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2356303725277353216_photometry.csv",
+      "bytes": 33104,
+      "sha256": "179a0299d1f6063cd2710ceaae0549523186db61eec2e1f3d821fa5bb65280a0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4345409904483769728_astrometry.csv",
+      "bytes": 107990,
+      "sha256": "fd52a29bdf760b46ac7b563397f27fb7787fb8ac06f9b66581754c6d29f7efdc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4345409904483769728_photometry.csv",
+      "bytes": 14419,
+      "sha256": "b8f9802f74ab39e78e873905f86992c7bc04b63640befe9331a9e54014cc838b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6535970906228369024_astrometry.csv",
+      "bytes": 151962,
+      "sha256": "190169605b4ac9515b66ed7384991ad7fcd761cba044a0f843a3ff481054a710"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6535970906228369024_photometry.csv",
+      "bytes": 21024,
+      "sha256": "3365e3e069736eaa353707ef0238cbe36a1dc808c1cea2deef18d1c7cdf8f05a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1367682273272399488_astrometry.csv",
+      "bytes": 174615,
+      "sha256": "985fba4fabce8b442a4483f0ee1a6e54b73181d3c16e11ce2e784ec6c635ade3"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1367682273272399488_photometry.csv",
+      "bytes": 23732,
+      "sha256": "708acad8a9df4f3376bd2a41bd19ab0d02b10455266eca1004a27d611ffb5666"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/286427078301012608_astrometry.csv",
+      "bytes": 203511,
+      "sha256": "c68c8ffd726db22b642f89e185e36ccf133d6523bba958871df451434a5cc689"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/286427078301012608_photometry.csv",
+      "bytes": 28177,
+      "sha256": "be62e8af6ad88196f55127d9d9c67b0410052a899556ae971a45767c5eac39a6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6427507623204526848_astrometry.csv",
+      "bytes": 389195,
+      "sha256": "4a821e46a3c17dfacc36c6eabd6dbd2e8ffbf5aaeb753d3ff7c0ab39f16d1db5"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6427507623204526848_photometry.csv",
+      "bytes": 53113,
+      "sha256": "2c22071c6daa62fd7598fc09ad97be42411e1a447541999d08ee0499b398c4db"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2668973015098185088_astrometry.csv",
+      "bytes": 114735,
+      "sha256": "2c655d3c293dafeadadb3eea3bdfe41357d9e39ee5e795e7d380e3fadcd1ede3"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2668973015098185088_photometry.csv",
+      "bytes": 12997,
+      "sha256": "6d34f45bfcf334f097be0efde38d709aaf9e9232d3e866be73dc10402b2453e9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3976785295394882688_astrometry.csv",
+      "bytes": 166943,
+      "sha256": "b81b50102d6fdae623be8a25ac4d52f67450ea26033905eb795461d86782569e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3976785295394882688_photometry.csv",
+      "bytes": 21188,
+      "sha256": "e6986a6ad3a66c5ab4d35d13cf9f1718c654ad840c1360eacf364ff299fa901d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4992305406019690368_astrometry.csv",
+      "bytes": 225461,
+      "sha256": "b4a73552792de0950463d19ddc46320e88894b6eef05d08222e38f6560e40ead"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4992305406019690368_photometry.csv",
+      "bytes": 31912,
+      "sha256": "947a97f498cbff40cf2f86ac95313a479a6bcd5c6fb5e0c96425eb8e0c2c8c2f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/814436815636834944_astrometry.csv",
+      "bytes": 167873,
+      "sha256": "66d64e814c8b6f80547a88a0cbe1667f723d804031c5cd8bd4ffe1e5151310ae"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/814436815636834944_photometry.csv",
+      "bytes": 20983,
+      "sha256": "4def8eb85415de3e2378c3e97b9900e0cb1828e398bf75c1d76243fa4cf7203b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6009536215017666560_astrometry.csv",
+      "bytes": 156650,
+      "sha256": "362802504831b68bc3d4addee46183d472f1306edbc6be600098268c4c2fc757"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6009536215017666560_photometry.csv",
+      "bytes": 21177,
+      "sha256": "4b65f32f94bf518e3b995e7a6f920f9446750bde043348cbdfa33c265c70d25c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6645232125461647360_astrometry.csv",
+      "bytes": 140933,
+      "sha256": "7fd459040efb46bb35dc490b36ba0c21af8b080bda0303ddd9fd8b8767496849"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6645232125461647360_photometry.csv",
+      "bytes": 18714,
+      "sha256": "af409f7453fbbccab90a14a000030d133bbc8bb44f3f57473efeb63befd30c96"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2102554514813356160_astrometry.csv",
+      "bytes": 163840,
+      "sha256": "e0269b32634ad930fbe8b483863912994a5745b22d846d8236abfa356aa1bf56"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2102554514813356160_photometry.csv",
+      "bytes": 22620,
+      "sha256": "1f072849a8f46dff2f6c264bfc3659de6814b9f58de46844e7e384d8bee41962"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5193190269224562816_astrometry.csv",
+      "bytes": 181827,
+      "sha256": "42e127bc16e6467c1e49c3ccc337f9abfe8aa71604a69a9654c6ecd6057b64c5"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5193190269224562816_photometry.csv",
+      "bytes": 25131,
+      "sha256": "c5dbe0126511eb28a4c8b914ac35ff6b177c1520eb339c9440c54522333cb778"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1377610008574263296_astrometry.csv",
+      "bytes": 184130,
+      "sha256": "f5dc39e5f4c774092d110497fd439e30b6d82aa34e9e4c622b18c862d987d551"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1377610008574263296_photometry.csv",
+      "bytes": 23357,
+      "sha256": "29d7c540a5c9a87c563616dca24c880cd5ef151f747293f54624d4f02347d12e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3072937504154247296_astrometry.csv",
+      "bytes": 148442,
+      "sha256": "f9c154cbf1fce9c310e59d861514115b41e075a252a1a19d87847d9b6f0785c6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3072937504154247296_photometry.csv",
+      "bytes": 19435,
+      "sha256": "9ec1906bf7ce823daef8207fbf88246884b72e8b97a539d6576898aa8241067e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4630819719774282624_astrometry.csv",
+      "bytes": 188059,
+      "sha256": "0014275260fb97a767dd2e5053a7684b3b766a65246d02539f5b0c4196a0e9f8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4630819719774282624_photometry.csv",
+      "bytes": 22499,
+      "sha256": "bfc1c9ce392a9e6e8c618a4041d0ae2ee54dc858360b43a803be61a08729a256"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1754082751268521088_astrometry.csv",
+      "bytes": 157963,
+      "sha256": "292a58c885e57f77649f8f4a75e86d3b2dc1eeb9a8164dfb1cb121a49e445c1b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1754082751268521088_photometry.csv",
+      "bytes": 22292,
+      "sha256": "1c7e20cc49236880b17c9a15fdca361616ce710b7ac838befa08b7a7a9da8a98"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4737725170919494912_astrometry.csv",
+      "bytes": 199028,
+      "sha256": "74b0721e713a03926d609d408b67da230f6b25161ca34ea1b2c20d38248a83cb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4737725170919494912_photometry.csv",
+      "bytes": 25572,
+      "sha256": "0bd2d7dbf4e4cddfeeab87e8a0db72ea5eff5208fbd5efa90fe67d855dbcab16"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2368927321354296704_astrometry.csv",
+      "bytes": 175030,
+      "sha256": "b6aabe95ae9620716255f8d82c34c4b18f19dd53558100ba68723053dc44fb2c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2368927321354296704_photometry.csv",
+      "bytes": 24981,
+      "sha256": "dfa8b82ed4a69535508235804ff1d1390109a94fead17b5b6d0c9ab07650602f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4525403840604103296_astrometry.csv",
+      "bytes": 264086,
+      "sha256": "9589368f14d9cac82b311099c0ba0e9944932ba3f52da971872ee3b0d483a49c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4525403840604103296_photometry.csv",
+      "bytes": 37677,
+      "sha256": "df2915acf154bfc62ee30eaa1c913c3d7afea64c16de63b3d83764602b8b2c5e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6045465574954001152_astrometry.csv",
+      "bytes": 146507,
+      "sha256": "5a8da895b63e11b9aca37178f40efd6047b92a301bc68d6758c4914c4e6cb70e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6045465574954001152_photometry.csv",
+      "bytes": 20680,
+      "sha256": "fe2c5d40cdc756a4575caeb5e2c0b84f7b3672269b246c3583d074efc719c1d4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6698926702788332416_astrometry.csv",
+      "bytes": 170189,
+      "sha256": "0a093015234dc95b92c6a5f699027e64a8dddd33aa5b0a27ada74b58f02f17ae"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6698926702788332416_photometry.csv",
+      "bytes": 23753,
+      "sha256": "3dd6a829f7e5e8a1ee886f1a60b321fc5f2fe6dada1a593a290daadb0f98ba5f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6315358120067479808_astrometry.csv",
+      "bytes": 120214,
+      "sha256": "b88b27658098f2c32156e7dd5c7f12f4202c9b5f96e5a6fa0325259ec4d26900"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6315358120067479808_photometry.csv",
+      "bytes": 15093,
+      "sha256": "6d9aff2d681e5df26ca4840a11fe53d1c4a77f67d03f9d66174e67b3a414a293"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3176677353948040320_astrometry.csv",
+      "bytes": 137601,
+      "sha256": "a9ae71497627caeaabea4630263b3dd624bffe4ccc62b8852f037af6471e6ac4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3176677353948040320_photometry.csv",
+      "bytes": 17493,
+      "sha256": "9e4df5c37ee49a1bca3411983d4bc74015b07c31c2323460eedc62ae2916b437"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3944929149299278976_astrometry.csv",
+      "bytes": 156282,
+      "sha256": "02df12a302a3c4e3d654317e544e1b357ed56efee3c9f2fc7aba4dff13bd99f8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3944929149299278976_photometry.csv",
+      "bytes": 21167,
+      "sha256": "d1658b0bc5dec918bf81952cafd9b10a55ded715194b3839104b30f92be7f9e5"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6651415911997650176_astrometry.csv",
+      "bytes": 162655,
+      "sha256": "19aa2dca8d06623261c488a4ab4bc08e0fdc24ca0efac1825b679f2d32177767"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6651415911997650176_photometry.csv",
+      "bytes": 23322,
+      "sha256": "562fb2e3dca291b9cf9f5e4a2b4a392bd90f1bb7a08ea5a8d2c9f60eb0824c02"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4484858348599494912_astrometry.csv",
+      "bytes": 132496,
+      "sha256": "eb85b94e63b6edeab43e24a1b6fec0f6fac29681199f6e5ebea005ec15cfc567"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4484858348599494912_photometry.csv",
+      "bytes": 18242,
+      "sha256": "6c9b91f35af1bb0eb28bee30b53837ef9b037644fc9227248f078fa79f181dad"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2683960526815908224_astrometry.csv",
+      "bytes": 152142,
+      "sha256": "d043bd7f5063837757424b672d00611375332ad9ecb4024ad9a08dba21f66106"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2683960526815908224_photometry.csv",
+      "bytes": 21424,
+      "sha256": "7aa8ef87d5ead2b226059565ac2238793b59f6d89daa03f77d404de009f0dbde"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6003639637232451584_astrometry.csv",
+      "bytes": 214166,
+      "sha256": "15822d5a06ee692ac35ca42a008cf9555642690eae8b35b9d18b95ffd4daaa6a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6003639637232451584_photometry.csv",
+      "bytes": 29859,
+      "sha256": "1901bf34cfd90c588852f12bde54565baac62404e17b1cbb515b83d670794901"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2150632997196029824_astrometry.csv",
+      "bytes": 184142,
+      "sha256": "7c65550075fe4053dc33adef704003328f03ab4e603d1408de1bec68c63fc22a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2150632997196029824_photometry.csv",
+      "bytes": 24142,
+      "sha256": "58a1ec8afb0b5e8de7056db44c25cc77235b9e60dd4a579aeb61163639ce0c2a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1252055779366233344_astrometry.csv",
+      "bytes": 147498,
+      "sha256": "c35cd86718d99cbabfa1b8a2f58aea55060b305c2ab3636b56139f81980fe0ad"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1252055779366233344_photometry.csv",
+      "bytes": 20510,
+      "sha256": "27441835dead07c0de90fd55c8e2993e65387b5ce993a206bc9c569b231cb94c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3275195623020439424_astrometry.csv",
+      "bytes": 115957,
+      "sha256": "778276c8765b19a99f3a110fe2e2015b34e695ebc7850e530bec925312b47bb8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3275195623020439424_photometry.csv",
+      "bytes": 15299,
+      "sha256": "f5eeab3e1af16b34a0e44e9eb54d49fa897662a32267c5ff27030447e5e65a7b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6840317163610545152_astrometry.csv",
+      "bytes": 116548,
+      "sha256": "1c64ba86df5679b2eafe303d36973048b78666822d5ed8b5c1f517af25b39673"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6840317163610545152_photometry.csv",
+      "bytes": 15434,
+      "sha256": "059ceec33166267cf897fce0aa1b59d6385ac71306a8c89d9e13465216bb75c7"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2608819623000543744_astrometry.csv",
+      "bytes": 110366,
+      "sha256": "8d08d99776a9375e28cb4d8877d2cf401b7dbd0e5746cef10acfdba353c315f1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2608819623000543744_photometry.csv",
+      "bytes": 14771,
+      "sha256": "272cf4e3ea04a5881f14f08a007630c8aa84fd2a4f1cafc7e5376c7fc5d574c9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/746155361140722048_astrometry.csv",
+      "bytes": 124572,
+      "sha256": "3969e06af9061dc7f9cb5bf3bb6dc3c8e7c8c9b031ae851bdc6b2b4f6b01b2a8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/746155361140722048_photometry.csv",
+      "bytes": 16036,
+      "sha256": "0188ea2bc9ce801a96f74e5e6307d78e8e1552d6878ad63850336ae8fc973aa8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2910611895263048064_astrometry.csv",
+      "bytes": 240955,
+      "sha256": "ede505904f64ec2b4fe82dae37bb3586f708018464b234536f91ae82fc1a3c96"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2910611895263048064_photometry.csv",
+      "bytes": 31070,
+      "sha256": "aac13dd41734582a98448b4354262c6aabb45338d30b99a4366a01161e3e1f87"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4246705130749326208_astrometry.csv",
+      "bytes": 157325,
+      "sha256": "3af867e13e2aa59af77e8ebf95b8b3de3dc616857e247cb387f78bfc8669089f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4246705130749326208_photometry.csv",
+      "bytes": 21118,
+      "sha256": "ec88eaabe40a2b86a0f4b1087b54b0ec39edcbfb0039e5f669cf7862b8aee8cc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4581071770720324608_astrometry.csv",
+      "bytes": 294952,
+      "sha256": "adce0897d7989eb1b735f0bdb0649fa243d9495cccd2cdfc019bf4632fdbb5f9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4581071770720324608_photometry.csv",
+      "bytes": 38999,
+      "sha256": "e2e0936ed03129b3989daf7fac0ba0f76d5ac51abbba79fcfd19cebf95fff138"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6749657142798141184_astrometry.csv",
+      "bytes": 113058,
+      "sha256": "d6f8a29207eae816c3316a3b593acd370cd6544b1f0689d6462d37753b146053"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6749657142798141184_photometry.csv",
+      "bytes": 15741,
+      "sha256": "f8e18be821fbda994aa6e4f951006dd05bf342bffd0aa01f7808843e50a9c3fb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6591208755501548672_astrometry.csv",
+      "bytes": 147668,
+      "sha256": "6dde1f543c517f118399759dc173c5e83484310f0f3ac2033607803e7ac70144"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6591208755501548672_photometry.csv",
+      "bytes": 20660,
+      "sha256": "f7b0011bfe859460ea572c27b83bdd048a0e986b558c79b431788e5ef4d4d82e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5638928606644888448_astrometry.csv",
+      "bytes": 260953,
+      "sha256": "857ce6cf23edeee6a40a7bbd87b21ad0a35318a7faacd17a5007547e76d47ae4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5638928606644888448_photometry.csv",
+      "bytes": 36180,
+      "sha256": "5b3b0ede9b5a22d78480fb069ae1d36d0124420758947699942404507edf0308"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1809140662896080256_astrometry.csv",
+      "bytes": 142524,
+      "sha256": "2bf3b09d1ec678c65546277fa9225e7dfd46983059c2a7de7511634209a5c645"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1809140662896080256_photometry.csv",
+      "bytes": 19644,
+      "sha256": "8515ea14e1c46185801835992164a10ea5613de8e8456f925047b71d3bc25e8b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/625195333894472704_astrometry.csv",
+      "bytes": 162721,
+      "sha256": "4baf0aab911c90c1ac6fb85389d0b0f1a04bf3832250677981577f2e84def5b6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/625195333894472704_photometry.csv",
+      "bytes": 20574,
+      "sha256": "d0ceb6c9629765fb3b6085278fb3c0098c8365b42c965568a55a5efae9867de9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5094426804761045248_astrometry.csv",
+      "bytes": 171920,
+      "sha256": "2139cef4f32372acd8ba2f4d0dbadcd47d0df7f781404594a948f1f5a4c6720a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5094426804761045248_photometry.csv",
+      "bytes": 22048,
+      "sha256": "6be2bbfe3a0ac4a3d6b58d3122fd9644b4db8dfa837b13cbc249acf5a421d45f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2235895004331301376_astrometry.csv",
+      "bytes": 173380,
+      "sha256": "c7fc5ce8f929bcd4bcecd1b2e74e414d1fed5630dbe6eb32b51931dddbca1206"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2235895004331301376_photometry.csv",
+      "bytes": 23790,
+      "sha256": "c04569d5afb56219043693fa5f023d06f19e704c2894c94b9565a1e83547a1b3"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2394898640700233600_astrometry.csv",
+      "bytes": 205565,
+      "sha256": "d886ee074e9637c2e20dc847a40fb963fe5a83de267668c6339586e5ac06587f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2394898640700233600_photometry.csv",
+      "bytes": 26763,
+      "sha256": "e62ea3c8fb9cacb61f12f8e648fe94b8e70e7686fb99a92f8e3880b7951e5816"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2128080811125876352_astrometry.csv",
+      "bytes": 168569,
+      "sha256": "7a5ce64bba3b98499c68dcba65ba2c852e1166ad9caa972e6a98e2a210c7795b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2128080811125876352_photometry.csv",
+      "bytes": 24092,
+      "sha256": "608a66e431ca2e62b06a4d7f4c2d2a5d4d892b918c9662920f8940abc25d8359"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3575323539619668608_astrometry.csv",
+      "bytes": 179030,
+      "sha256": "04171ab76b40ea4ac33a666b26047d8223f70324a6edcdc92b1baa047257e006"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3575323539619668608_photometry.csv",
+      "bytes": 21364,
+      "sha256": "b295d64cb3315df4e6cf359e5e412188e32844f9c9b467d3353ef9a6796dca7a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2497458508359533184_astrometry.csv",
+      "bytes": 113006,
+      "sha256": "819666bef2b143213879b564ada1ce6c882158bf429e665b856b241d06ac28e1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2497458508359533184_photometry.csv",
+      "bytes": 14277,
+      "sha256": "8cec1840a167884d1d49ea39b99e4ab1bf3ab83c2373bef387f0e80c8d8758a8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6656799915500474112_astrometry.csv",
+      "bytes": 174368,
+      "sha256": "b9ffec64fb8b6b7805bf520d2d71b792e733d6516c5fb6b15ec68124e2988757"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6656799915500474112_photometry.csv",
+      "bytes": 24377,
+      "sha256": "ad26f4ddab7460fa5f8a0b793e021f1b5a55b92fa63be6c206544479d00b01b8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2995772850405288576_astrometry.csv",
+      "bytes": 198986,
+      "sha256": "fbd14b00ece4755759607e433e83c694b680b6669aa4c36e0b2cf24b84964a98"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2995772850405288576_photometry.csv",
+      "bytes": 27508,
+      "sha256": "74b6855c35c90fd93d6d98856c3d1647fee7b4b448b0fc114fd61d53fc2cfa92"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6823472581048947328_astrometry.csv",
+      "bytes": 119034,
+      "sha256": "271a60cbc2bfe144e86f23cfa3e9248b0f71e1d5ccea98dc106f65cc29c33764"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6823472581048947328_photometry.csv",
+      "bytes": 15639,
+      "sha256": "1cabb38a84e100a838c721ab31d71bfb77d83932c0142145cc410ce01b9d5981"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6341917480568293120_astrometry.csv",
+      "bytes": 178748,
+      "sha256": "ba6604e44dbe66c2d0953e57b5566abc98700d524bdcb4631e3fcb26464de475"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6341917480568293120_photometry.csv",
+      "bytes": 23823,
+      "sha256": "b3d755587b9111c1003eb34371b50bac21d77878e34962d7261be70bd9ad339b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6511489936239739904_astrometry.csv",
+      "bytes": 206959,
+      "sha256": "fa04280ade0e1c815c143a3553528b9dcf62a279e83e7b8913931d020cb540cd"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6511489936239739904_photometry.csv",
+      "bytes": 28196,
+      "sha256": "95037fb6ac7e68cd7a445bdb00d490bdab1e8f8a535b6a3da068f8720711dc0b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5897165439468103936_astrometry.csv",
+      "bytes": 168227,
+      "sha256": "bca1a84ffa81e97e18252e4b4e6f79d64d871a54e526be54b6878723733a1643"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5897165439468103936_photometry.csv",
+      "bytes": 22760,
+      "sha256": "f7a1391cfa915b074c01a0f9d98d73ee0b543273fc4d6a130ead251607a499b0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/703542447977629184_astrometry.csv",
+      "bytes": 157083,
+      "sha256": "6ad89dae622a0eb5b4456be0aa1e4a02e456b9709aa444fc25a1bc97bf9b5e7d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/703542447977629184_photometry.csv",
+      "bytes": 20004,
+      "sha256": "abf69414c3233d261b441b0a619299ccf602e5b9da3bd07ae3eed1f163f82caf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/315028326379733760_astrometry.csv",
+      "bytes": 159255,
+      "sha256": "cf101cb8d01aafdc0b78bc165306364fd8b0ff51262144d99747fa6a65410bcf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/315028326379733760_photometry.csv",
+      "bytes": 20752,
+      "sha256": "2c8ff41e063155bff4b31acdd45dcad8fc1a88bcaf3f859cd933746249205c45"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5155339753235477888_astrometry.csv",
+      "bytes": 146647,
+      "sha256": "680c82e455ee37b4c50466fcfa63870cca99b9e0ebc41fc8b5682382e84f6190"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5155339753235477888_photometry.csv",
+      "bytes": 18906,
+      "sha256": "1f4b7506c729f78f9cf7ceff83015b18ecfcbdb69b0d0f30e6ab0df0db8c7982"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2113144491115438080_astrometry.csv",
+      "bytes": 190887,
+      "sha256": "f9cf2e1857a959943347cc73e259bf15b15ee695c88d002a059f8f7dae956925"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2113144491115438080_photometry.csv",
+      "bytes": 26829,
+      "sha256": "57b1a0bd7b617842c013592372ac10ad2b614b6edd2ddfa78be828ff484e1c92"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2808687029926911360_astrometry.csv",
+      "bytes": 119770,
+      "sha256": "4b4c70435ed5046cd11e2cba38f7c205abebb8fd3c9013b05549bba431e82938"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2808687029926911360_photometry.csv",
+      "bytes": 16690,
+      "sha256": "759327cc630bb66eba5f6882d9b710895b0dffc40ce272b0ca5ee2341f499812"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6106742075215419008_astrometry.csv",
+      "bytes": 179722,
+      "sha256": "eb65efea57fccc0a04e08a3735690d0c83c9f88a94c364b2f422810af829d439"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6106742075215419008_photometry.csv",
+      "bytes": 24808,
+      "sha256": "d6b52dae448fae17bd36855efdd0994d120bfe982662bb3329ec0aa02b583527"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3036124514830274304_astrometry.csv",
+      "bytes": 189363,
+      "sha256": "0a091f565cbf0514f863e7a90f28ffd1b9a2eee889b228d5407bd250f0ace6ec"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3036124514830274304_photometry.csv",
+      "bytes": 26757,
+      "sha256": "5d40f1fb6b1b4fb4c8ee1d34518b194dd88dd003b413832e0c13318b332b08a9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1732493947832249984_astrometry.csv",
+      "bytes": 145843,
+      "sha256": "a784e621c865406cfaa065db7b3a008a3e083c729404b700a8064230856bc366"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1732493947832249984_photometry.csv",
+      "bytes": 20394,
+      "sha256": "2ed05ab3da7344a07e1324397e619c5a3cac4f34f56c7a4302931baf83a79e48"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3640396516105037056_astrometry.csv",
+      "bytes": 132001,
+      "sha256": "20606ca2eaa098fc2881817928d78536780b011001723ee50759b5370c45735e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3640396516105037056_photometry.csv",
+      "bytes": 17138,
+      "sha256": "ca634222982621b839c0b914dba431bba5f711ecd828987e2dcee1d71f876456"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5562929572648312960_astrometry.csv",
+      "bytes": 192987,
+      "sha256": "0e36b374b43bd9abe3be5ebe34720b3cc05ff698d3d76d0cfbd301b3a9167c0d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5562929572648312960_photometry.csv",
+      "bytes": 27348,
+      "sha256": "badfad710f2310ca9c0c3fd77d86a292e45b8959cc71119ad801fa9ad19501fa"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/674288223133915648_astrometry.csv",
+      "bytes": 132569,
+      "sha256": "3ad8c9549276eedc324deceeaea9bd56a7ec40aebdf13a613368bf02a843f540"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/674288223133915648_photometry.csv",
+      "bytes": 18095,
+      "sha256": "2bba101949e5cc28c853af17efd1841e91ae1c0e68fbebbe88773816729f0898"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/579165001151941760_astrometry.csv",
+      "bytes": 120578,
+      "sha256": "b2d35efbca0325e34780606b2518d4324b4b476a5a982d6831de13c075ba1fd0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/579165001151941760_photometry.csv",
+      "bytes": 15709,
+      "sha256": "df728c525958877564f02d72e4ffaf95c6efd72a0e1940a3f0fd402a842e7b3e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5889376254264935808_astrometry.csv",
+      "bytes": 161529,
+      "sha256": "153992fb4eaec46a193b87515a1ce32472953da128e1015b1753b562d1a4bdf2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5889376254264935808_photometry.csv",
+      "bytes": 22205,
+      "sha256": "08fe202b1007a1dabf6f0b57dd3f8f4957c0addbb4387f9603d251ad4a02191a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4102163911980915584_astrometry.csv",
+      "bytes": 105589,
+      "sha256": "de537685b1873061aac041e273d28730a9bf497dea8f942c97fafecbc7a775da"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4102163911980915584_photometry.csv",
+      "bytes": 14698,
+      "sha256": "1ee793fa640651b47564d567bd774d8eae5b28189440c489c67f6d71046e6ea4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6660781556341189888_astrometry.csv",
+      "bytes": 133787,
+      "sha256": "710cdb7d16eb0bb48fde1e5d4f11527b6e786d6fd5b6a96ee46c419b0987e84f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6660781556341189888_photometry.csv",
+      "bytes": 18002,
+      "sha256": "ab260812761b5e22d3c33653fb2d70024882e920cc3954f3a1c3aa65a92837ee"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4440710654639929600_astrometry.csv",
+      "bytes": 205736,
+      "sha256": "ff494fbd868c13ad5781e396209db162bd77e2781da30e7bf590d065ddcb7059"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4440710654639929600_photometry.csv",
+      "bytes": 29408,
+      "sha256": "7a4a13ca2595a357bd82935bc09f71801ae509dbc988a66ad7db0f5fd69746a2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6829441206905411584_astrometry.csv",
+      "bytes": 160538,
+      "sha256": "cff8d2f0f240b04dfe0bce0e5c9aa93af8fabffed0534f66628ae27bb743c42f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6829441206905411584_photometry.csv",
+      "bytes": 19892,
+      "sha256": "4b1c252b7dee88a956894e406bb3fbc278bbe9db2a9f10f707c73d1579c0d680"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2673489426613267712_astrometry.csv",
+      "bytes": 123578,
+      "sha256": "2a995e98a6e740955f7ac86c44cb9f9e5e25bbe9cb4e08a30b5f2a0a3564440b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2673489426613267712_photometry.csv",
+      "bytes": 16634,
+      "sha256": "cb4669242ca5695bf7b89f75253c77b318b0b9c8a73797c6877d93f9b053ec05"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4728532703955609728_astrometry.csv",
+      "bytes": 208074,
+      "sha256": "3d40fb2af92c4db312fe95627d39e427cc03dfd940a49fbed84a9f625aa149e4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4728532703955609728_photometry.csv",
+      "bytes": 26160,
+      "sha256": "ff680c21648560be8645bcf19bb6fdbe8c8ca3ab037dccd4a86f201e9cb1be73"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5194989894881506560_astrometry.csv",
+      "bytes": 190179,
+      "sha256": "e9d1c9a6cc8ab5fb775bd339deae329dbf0d689e46439f9c9eb7fe0553c92c90"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5194989894881506560_photometry.csv",
+      "bytes": 26329,
+      "sha256": "fb090ebf9451a6dced3a008043259d9307ced8fd5da3ea0e9829f01b02f539d0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3614177669203978368_astrometry.csv",
+      "bytes": 127727,
+      "sha256": "2e97dce4a69dd28c101ac3bd12193f3fb042d92471547d6d8fa7c26a247d75df"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3614177669203978368_photometry.csv",
+      "bytes": 16874,
+      "sha256": "f7e9da24e2b8ed9e133616d6e79d05ce717fd6d78aa4a513daf5953cf39ce7bc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4433943439745105792_astrometry.csv",
+      "bytes": 186900,
+      "sha256": "e2be6262abb55f191581dc65fba5aafc5ee670544dceaa1e1ab02e12a5a6774e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4433943439745105792_photometry.csv",
+      "bytes": 25860,
+      "sha256": "12b512be251a27dddd8c64c56ea2a0ae2f04a28e1fd9f810c9380dd62c2a3708"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4537291313647857408_astrometry.csv",
+      "bytes": 247762,
+      "sha256": "b7882e1e528632a38d5f5b6ee349590df427e43f59aeaa25219d4b9e637b66ba"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4537291313647857408_photometry.csv",
+      "bytes": 35131,
+      "sha256": "218f7479396e18ef5aa49e1240b90dcbaf547bdb5e8b65b85b6c6ff4b17cca1a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6378877082899249664_astrometry.csv",
+      "bytes": 204274,
+      "sha256": "ad2fb273e4bd4f71e4e80bb403dd337961d87c1b073e0f04bf05f647e8e61350"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6378877082899249664_photometry.csv",
+      "bytes": 25882,
+      "sha256": "a1e710727580cc6dc84058b4355121c019088eac235dd4b2e8f8b1ae71e0f680"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6670386026631444352_astrometry.csv",
+      "bytes": 192082,
+      "sha256": "2f7d0cf294384d74f5d1a5b0e53b896e243577cc651e9b3caf89a39da8e4405a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6670386026631444352_photometry.csv",
+      "bytes": 23799,
+      "sha256": "e4f8c5d236683753d0c75762db08d7a605985f1bc568509c3db33892759c8432"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1804758073963769984_astrometry.csv",
+      "bytes": 145445,
+      "sha256": "6225f78b7345412be11d5774674607802f0324d9fc101eb60647db09d2078c7d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1804758073963769984_photometry.csv",
+      "bytes": 20586,
+      "sha256": "7672af6be38b27d8b0957eb2bd30fd58f5f9d73ae2f42839f5891103f34a628b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5947684146161076352_astrometry.csv",
+      "bytes": 129693,
+      "sha256": "6d2d92501d4798e828a54aabf9fe52772c8778749138199727156d205e3a9d80"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5947684146161076352_photometry.csv",
+      "bytes": 17970,
+      "sha256": "15656e7d62d21a1931466c22bf4dc344c4211e8ff08016073e2d323d01cc4076"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1764358825598202112_astrometry.csv",
+      "bytes": 177770,
+      "sha256": "96199479cf9cf3dd4d9ce3183eac936ef07be2b5a6a0b57b532a2fb25daf5e97"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1764358825598202112_photometry.csv",
+      "bytes": 25468,
+      "sha256": "5a7c850d95fc2c7e5703b1bc855ea4a4b6da44867fda301b9b491585a11977e3"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/535903105548185600_astrometry.csv",
+      "bytes": 204028,
+      "sha256": "f4c9f215e2eb4eb1a6966aef150b122f438872710cf576ea756b4167ec4dbb80"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/535903105548185600_photometry.csv",
+      "bytes": 27205,
+      "sha256": "f93b053b7562eca5bc4950b60fcc073350fdbf992a6c989d47919ba94de3d309"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3799785574253882752_astrometry.csv",
+      "bytes": 181340,
+      "sha256": "fc4e58e909b506a0528dc7996aafef2231e04d359f8806100bd6da67440fc975"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3799785574253882752_photometry.csv",
+      "bytes": 24145,
+      "sha256": "d52937b25ace7af28890101bec132670e0a954e8d343aaa19969805bf5ef3fcb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3370818117767792896_astrometry.csv",
+      "bytes": 162513,
+      "sha256": "16415283534ffe696f0277cedb96e08483a013dec4b312e92821e33ba8903e7f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3370818117767792896_photometry.csv",
+      "bytes": 22343,
+      "sha256": "c1a699e7df8e19d0e88e9bc126a7c625e128d8755e18d56bd9f2c25b5ce4a00b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6217932971711736064_astrometry.csv",
+      "bytes": 179338,
+      "sha256": "4d337e58ab404550f1061efc0f039663785cebf06c2cd60ead2a1f857f3aa6be"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6217932971711736064_photometry.csv",
+      "bytes": 22537,
+      "sha256": "753222fe69a90dfdfc6c41507afb062c8e1a5d7647bda72e9fa68c9d16cb4d4a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6721222496497847808_astrometry.csv",
+      "bytes": 145270,
+      "sha256": "0cee0184d266607f077f79f95cffc979348495c83f42738d2a334ad17124c383"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6721222496497847808_photometry.csv",
+      "bytes": 19780,
+      "sha256": "32490459cdc35eb299ba7ad5d87b33bf180c65134d1cf98dc7ccb06d6bdde276"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5394422681182528896_astrometry.csv",
+      "bytes": 240225,
+      "sha256": "3f6fb857cc3eed2117e401b09d774aa3ae5b6df98b65df817316ebe737c18bcc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5394422681182528896_photometry.csv",
+      "bytes": 34035,
+      "sha256": "a35b10f50173967c756b40ffd3ca81f8665b9f0368dc8eef33833824eac70af8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6296953704168228480_astrometry.csv",
+      "bytes": 161507,
+      "sha256": "ed4213a1a7fa852517fa8b2c8830137a4274e6876fd842eb5a6dc89f302a2824"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6296953704168228480_photometry.csv",
+      "bytes": 18427,
+      "sha256": "f3760bcbb92e79cc35432583014608ad4017077f0db52f6631f827fe35c4f723"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6553439603373054720_astrometry.csv",
+      "bytes": 158796,
+      "sha256": "85d7931a4f4acab821cc71ccf6fc81dbf3146f58c2ad350d96f20a139880a80b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6553439603373054720_photometry.csv",
+      "bytes": 22074,
+      "sha256": "034c6eec7a6992e6c04c083533a147f83139580bd1e8336548fc5485133a79d6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1876412082809075456_astrometry.csv",
+      "bytes": 187780,
+      "sha256": "2d370de89182b19f79a53e5142309c69f76763faa34ec790c1dc69244731df8e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1876412082809075456_photometry.csv",
+      "bytes": 25423,
+      "sha256": "b79342c6953ec44245917ff251eea2abfbc7cc0966932a148be6669e6c50e06d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5763401599296742016_astrometry.csv",
+      "bytes": 112912,
+      "sha256": "03a58dc4e52164eb804214f19223aafeb5c3089ca4145e242bab28be19941d18"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5763401599296742016_photometry.csv",
+      "bytes": 12878,
+      "sha256": "a8b030ab8c36883469b229d8d23b8f3c730e9d72a7be631d18572c2dd1425c45"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4730405859452760576_astrometry.csv",
+      "bytes": 218084,
+      "sha256": "135171761c56be75da5aa33b4efb4a8963e3a93cfaa1ec9d05e2c0fcc248852b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4730405859452760576_photometry.csv",
+      "bytes": 26286,
+      "sha256": "5bf5a7d816fb553d737a70fdc17b1fbba785459f115ebd956c8b4c771d2841f4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3205151234774283904_astrometry.csv",
+      "bytes": 233376,
+      "sha256": "0b2568458474b313fe232bb972e9b2412deff5cfcf8810dba78baf4b85b0dd0b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3205151234774283904_photometry.csv",
+      "bytes": 33142,
+      "sha256": "1dbc05c99faf55f985acac834bef988ccd327c019f84873f03c9e77df0fe9d31"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3850016041413970688_astrometry.csv",
+      "bytes": 109477,
+      "sha256": "7313a96dbe39cd45e42a1ebdefbbb38a2b3c8cd852afd66e3802b483a88c4aa5"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3850016041413970688_photometry.csv",
+      "bytes": 12380,
+      "sha256": "c855706fa27aba44da73d0fb2543989c8e6af678ed78ad8732047170681454e8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1328420091730603392_astrometry.csv",
+      "bytes": 203494,
+      "sha256": "4854ee539497857628f6cca2627824392c7d97751789c18b504c0c2a9cd51d33"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1328420091730603392_photometry.csv",
+      "bytes": 26703,
+      "sha256": "5aa2462e31c531218ab9b4dc0d8910abb26dda21539ad8b497cd95f4f0ce4ab3"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/920040926051061248_astrometry.csv",
+      "bytes": 212635,
+      "sha256": "33156463345d7903336097593b14b3653b97f8b20dc2dc12e144fbc1518184cc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/920040926051061248_photometry.csv",
+      "bytes": 29073,
+      "sha256": "2e54cabe31c4b9b41f0e772e510f648398eeb917f2a31b031aade9941db15c3f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/869311143173059456_astrometry.csv",
+      "bytes": 109130,
+      "sha256": "4396e8617135088635067a65a886d4786ea236b40019b33ee63b54ab5c864cbb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/869311143173059456_photometry.csv",
+      "bytes": 15307,
+      "sha256": "dd285b8531ebf03f034ac4900f790269dff9358f04135c126cefb73ee7979941"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/76956987787109376_astrometry.csv",
+      "bytes": 116372,
+      "sha256": "4789ab52f47945fc5039a748d7cdff55f9209a7074245f9fce675456ca93e197"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/76956987787109376_photometry.csv",
+      "bytes": 15368,
+      "sha256": "313d6601bac08b97f1e2eb60b20378976b0aa9d89c2d196433db5371e663f27d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4127432480197037184_astrometry.csv",
+      "bytes": 138776,
+      "sha256": "3f65b7637fa10795e02a35f8540a9f41d3f0359f2e7fb3efe495cb87df0419bf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4127432480197037184_photometry.csv",
+      "bytes": 20242,
+      "sha256": "31ea95dd2021b3257c28b7ab1e6e44891b4f9ecec0f615090586811fd2f775fa"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2086238135914133504_astrometry.csv",
+      "bytes": 183538,
+      "sha256": "6ddf68496e5923c493f9bd92fe75f9880048fb2b9cc0ad382faf54b485c9d3b4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2086238135914133504_photometry.csv",
+      "bytes": 25574,
+      "sha256": "41ccdcca978263cc3cbb73d5c0cd2237ceff0389f3c1a25f9df3b3cb327f0906"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/305829816397138688_astrometry.csv",
+      "bytes": 135023,
+      "sha256": "6c5c7a93f68eaab9481223c1fb2d7c0e0e86aa0a2b6a9e8f662cb897d1f29710"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/305829816397138688_photometry.csv",
+      "bytes": 17169,
+      "sha256": "8e5580dde69274b579a12c000987e318a8040206174e712d58811e77216df972"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4242396518341553664_astrometry.csv",
+      "bytes": 97592,
+      "sha256": "6dd296e53e0696c0fa370f7cbb6f3d97bb62596bab3a95ed3f15ae3d6628d2f0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4242396518341553664_photometry.csv",
+      "bytes": 13846,
+      "sha256": "a3c1d0c802d823fde421d278332eb378a3e6fdd2ea034dc49cc4cd0009288e2a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6703074507323973760_astrometry.csv",
+      "bytes": 167379,
+      "sha256": "9bbf2521899d3e38dafa857513c35835ea718bdcf3a1f84c7edd94eade1ebb19"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6703074507323973760_photometry.csv",
+      "bytes": 23455,
+      "sha256": "3207f6e727992bef28ad31969651786e07e1c2d8e8dba282673ae907a758cacb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1769487394506137856_astrometry.csv",
+      "bytes": 138548,
+      "sha256": "1e8607010e7170565943762b2c79e35a669ba8d323d0d75876e9f13877785172"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1769487394506137856_photometry.csv",
+      "bytes": 19015,
+      "sha256": "201169d7a9f5f6ba06bd72ed5726e3733b23342a6157db6cd6d9ce9bbec57c6d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4764459551334687744_astrometry.csv",
+      "bytes": 154991,
+      "sha256": "6df4c510f4413ab41d5ffe0e0aaf18236eeb3e667b95fcf76d124654b260fd1e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4764459551334687744_photometry.csv",
+      "bytes": 19770,
+      "sha256": "bac563d8ba3b43cf412fd0f14454da0038ea0dc656abf94c7fd3bcfea653c5f9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6307181949741160448_astrometry.csv",
+      "bytes": 146797,
+      "sha256": "e2f98814936b34f1d6373a033e53cfd08f2127ad9bb530cbfdad671104b6ec16"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6307181949741160448_photometry.csv",
+      "bytes": 20389,
+      "sha256": "8f4aededeebfca764ee3306adb8fe7ed46ed45a1ab266357b6b61674cd87ab7c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/406965988297962496_astrometry.csv",
+      "bytes": 225616,
+      "sha256": "a477de01ba672a8b9495339ec11b34c67eedc86dc391aecb8c77d0fcca575bc2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/406965988297962496_photometry.csv",
+      "bytes": 29579,
+      "sha256": "6e3be78467ee1c843e2ce3ae84b307126ca167744fd5df945cb16936ce2e0cbd"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4643606391466365824_astrometry.csv",
+      "bytes": 181092,
+      "sha256": "51912ffac27d388fc88730327f0db342411149111e74f28393560c57e5557b89"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4643606391466365824_photometry.csv",
+      "bytes": 22916,
+      "sha256": "a359e56237d6ef98c1f2c7c9f4aab04c035754dc5e4c95718c7c93735df38fcf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3320140669067555072_astrometry.csv",
+      "bytes": 145796,
+      "sha256": "1f48fd179cf77b0f266da24ee2482a8c6d6bdf3d275707619ae0bc7f752b5e21"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3320140669067555072_photometry.csv",
+      "bytes": 20740,
+      "sha256": "77ceff096382e24f0ccb6fe06b5d1443883377e70a4676e65eb04c59b52f55da"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/438349172593149312_astrometry.csv",
+      "bytes": 173215,
+      "sha256": "442201e47b722aca87265621dfdccc6b35d4f0033f18d2c7ed592894ba95ef24"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/438349172593149312_photometry.csv",
+      "bytes": 23683,
+      "sha256": "5ecccf5ee1ea11513239ea432fc732244292d14edf8a4e7801443adc67a9ed16"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6903149859388051072_astrometry.csv",
+      "bytes": 164146,
+      "sha256": "5430d90eca6c18379eccacdcdb0f5fe64941433e1c5073b2308fca5fce038a66"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6903149859388051072_photometry.csv",
+      "bytes": 22337,
+      "sha256": "2426abb075a2aeabd2784447ff8de7793d33b2d21b8106105d1b275de11dd549"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1520324178317374336_astrometry.csv",
+      "bytes": 188865,
+      "sha256": "35c85575d2085e223d42c535eb5ddb63f60876ce952824c1b671412d8c2dcd35"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1520324178317374336_photometry.csv",
+      "bytes": 26385,
+      "sha256": "9864c1931eeb8264b49f7fe1e748c06304681bcd001ff94cb9eb4bd99beefc6b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6259695623086202880_astrometry.csv",
+      "bytes": 130264,
+      "sha256": "5678b63c758cbe343f957063d7ee2765ba6e952ba2feb94f9f2cba9e915c7075"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6259695623086202880_photometry.csv",
+      "bytes": 17382,
+      "sha256": "79ca4b38c04f396219f6a7a2b8f3c811b5543062b3f84d034198d4f82fa10d66"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3214795601016784256_astrometry.csv",
+      "bytes": 150398,
+      "sha256": "93ebaf1e2dfea6b3fd605d49ace56b6c87b3675787b6bb14a97e16c64bddbbae"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3214795601016784256_photometry.csv",
+      "bytes": 20391,
+      "sha256": "641fbb4949598698b89ea0ddfc55f34806a6d5117813ffc6cfad3470ae18be7c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/863983115982280448_astrometry.csv",
+      "bytes": 214877,
+      "sha256": "6a1a13e4dad2f49e0b0a5b349686203b61234a24e55808f18807fc88f0487c7a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/863983115982280448_photometry.csv",
+      "bytes": 25548,
+      "sha256": "4a5d3d3c2815b03600e2fda33229a661533765780feb7701fd144b286dcc8060"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1519628565414140160_astrometry.csv",
+      "bytes": 176989,
+      "sha256": "13bca5a09f1318f64a33e6a767d8b19bab618ee370031102ee72241829748db8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1519628565414140160_photometry.csv",
+      "bytes": 24224,
+      "sha256": "f35e797f277f9ca2d501d7a001394aa32e3c735506634680a1539d7f110d6a2b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3569696479625766400_astrometry.csv",
+      "bytes": 118022,
+      "sha256": "ceea853bd19d2e9c0e46e2ac688c22763b54f1eddd17f604e7840b12a32bc32d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3569696479625766400_photometry.csv",
+      "bytes": 15317,
+      "sha256": "ab745c6ea2e069beb62c5bbc7d1f0e7ef6d63a91be6ca7e4111f85537a4f3349"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3082486998863934976_astrometry.csv",
+      "bytes": 131647,
+      "sha256": "60a030d86ebe438cbb5565a77f41581144b862077f23491b07ab6de57b45bd13"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3082486998863934976_photometry.csv",
+      "bytes": 17374,
+      "sha256": "bb239d8e6f846adb1d7f7ad8c544cc6945759a771c2d6c46f818ebc4d696970e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5924650202194423168_astrometry.csv",
+      "bytes": 144620,
+      "sha256": "69759e85b3734f800fd1b3ba2c64cb30e37cbcfc419d53a33deb3156947a3dc6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5924650202194423168_photometry.csv",
+      "bytes": 20423,
+      "sha256": "cd1a29b130ba1cedfcd1a66a92478fca4d04d7bd20fae1313edcdb727bb89055"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1416405692244486784_astrometry.csv",
+      "bytes": 179888,
+      "sha256": "0b1e23404f1baa4cd185e766b6dc6a4908cb3344e2f66fa4e84ace4aaa71b684"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1416405692244486784_photometry.csv",
+      "bytes": 22532,
+      "sha256": "abb14c1dd54a12fd88e6dbcb243027a93ba702964bb0b91a2b61a0cbdd91a6b9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4483722003328553216_astrometry.csv",
+      "bytes": 163932,
+      "sha256": "f07fbc9e8abdce2b82ed9e8782dff3dfc19d75b75edb9977e8c29969dbb67153"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4483722003328553216_photometry.csv",
+      "bytes": 23048,
+      "sha256": "43e2a06077871227eedd0f63d52f1aaf81ad981b2331901ba1cf75d50bda8ef9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5188379665334866176_astrometry.csv",
+      "bytes": 205994,
+      "sha256": "25c5f2a5f903ae376c681859dc2be3519cd1575074beb7dcc33ee1a052db65db"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5188379665334866176_photometry.csv",
+      "bytes": 28600,
+      "sha256": "3f710e8880a9aaf1832668c44c87a2d2218af4b2147cf804672ee71585d4743c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/23769177945357440_astrometry.csv",
+      "bytes": 139915,
+      "sha256": "3f43873aafb75fdbf84c479d11d6afe5bea01347cff7d4a8e60e9ca9f688bec0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/23769177945357440_photometry.csv",
+      "bytes": 17373,
+      "sha256": "216a10d55f886c9e43f8496c6783b52a436268362eecf63ddfe216108594d74d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6570158089992425984_astrometry.csv",
+      "bytes": 194940,
+      "sha256": "eded1c7d39f3d205b4c8d8b393dedd2c55d39f28213a7eef7de84bfa7895a2cb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6570158089992425984_photometry.csv",
+      "bytes": 26491,
+      "sha256": "6f80d142e68f28a4c1650c3ad7c35f6db7bd801c7e3c32474a0d7862b69f352b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2552333797966961664_astrometry.csv",
+      "bytes": 109276,
+      "sha256": "190dfd0e9d6e92b952f708027491306dae57809b6e1b9dffcd10d37ebccbd8ef"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2552333797966961664_photometry.csv",
+      "bytes": 14495,
+      "sha256": "0ee0bf1e0a6f7a61afffa6b0ae4a885f6f5267ffc4c645d7bcc13b355469d058"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4219248607417561728_astrometry.csv",
+      "bytes": 104335,
+      "sha256": "50b1f5c26050066ed8840110dd094d0c9ae1490c92eec2d6c5402316bc0e59e6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4219248607417561728_photometry.csv",
+      "bytes": 14076,
+      "sha256": "71c3b164d471cb08a09427ad31d7a84f8b3c19c0fb83aca4eda245a1e85dfde7"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6176700048718469376_astrometry.csv",
+      "bytes": 177027,
+      "sha256": "d65a0505724621149b8dc94772429122cf877b3b1ef1daadad65848058dcf7fd"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6176700048718469376_photometry.csv",
+      "bytes": 23819,
+      "sha256": "be8dde3816148e74c52ce43f8a54209ef22c94296f158178312f701fb0f7fcca"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5960226756336613376_astrometry.csv",
+      "bytes": 88673,
+      "sha256": "4d90581be2cb8240e4847d380f04be5baa5804a3c54a367572b095ceea205dc2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5960226756336613376_photometry.csv",
+      "bytes": 11866,
+      "sha256": "2240e28f5bd9b955322aefc20e3c5bb7dd1341d62ba1c5c4d6119f29197b413b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5072186300167425664_astrometry.csv",
+      "bytes": 248191,
+      "sha256": "2b7f216ff1ea7b9b7ee58349dcd23726201d50d20c43039f68d5edd4e055e8ef"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5072186300167425664_photometry.csv",
+      "bytes": 29923,
+      "sha256": "152359ee22eef2562067f1bcb89743031ba961f3653e2b6f8eaf560413134118"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6271132262001426816_astrometry.csv",
+      "bytes": 181942,
+      "sha256": "36299f4a29c1d7efcf368f2c8f4303b71cacebff5a448028a207fcb8625ee4ee"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6271132262001426816_photometry.csv",
+      "bytes": 24606,
+      "sha256": "48d3e5a03f7e3891b8451e4717b3852c40507dead790764cb7a9d786bf6738c2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6393591881373152768_astrometry.csv",
+      "bytes": 211920,
+      "sha256": "e3319b23a1cdb89476deb60d68b69892f22b3d45f0dcba4608b0e67d670e0fd8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6393591881373152768_photometry.csv",
+      "bytes": 25861,
+      "sha256": "eff8474cf284567284a90262a41610dfaabf096726623e36b1d38bcd446a4476"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5867669631319660160_astrometry.csv",
+      "bytes": 261345,
+      "sha256": "d24436da5ca91b404759284b505558dc47d1f478fe2cde5dfc169db12288241c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5867669631319660160_photometry.csv",
+      "bytes": 37033,
+      "sha256": "8c0b412b885fb1cb6ad4570378c8f77986491e4f2248154236ba1c0154d2e93d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6242022966539339136_astrometry.csv",
+      "bytes": 119739,
+      "sha256": "bee976e464303a4b1f8f7e633136a0eca76ad9648879d9337e8f98a726f16056"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6242022966539339136_photometry.csv",
+      "bytes": 16721,
+      "sha256": "19a72db3c49176105a67ab5eca6d22bdfb656fede2d72e0d3bd480ee9a3e8901"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4038364749778926336_astrometry.csv",
+      "bytes": 92542,
+      "sha256": "50142e2762a9b607c30b42ee9ba07f05d8d6c380673af7e511d28c40d4abce2a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4038364749778926336_photometry.csv",
+      "bytes": 12872,
+      "sha256": "05259e1f03129e1d111371375918698be1a85ce55cdf4aacb07988b4ebf33460"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6276259520943508608_astrometry.csv",
+      "bytes": 194287,
+      "sha256": "7be8b11c41d70e57508cc9fdf9afee8ef2de492581dbce86868523483f368eb1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6276259520943508608_photometry.csv",
+      "bytes": 26026,
+      "sha256": "4b9c2976466351711556c934f552ebadac86d733dd14646a18be7a7a760a2781"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4596695143754122112_astrometry.csv",
+      "bytes": 211840,
+      "sha256": "7399e620dfb3d489c7803b9304cce38dd4d20c9c4fc67fda600fdee1b842a657"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4596695143754122112_photometry.csv",
+      "bytes": 29726,
+      "sha256": "33ce83237683fb93c0f7ac3162fcca27ef522a81f3d8045debd0439c8f991d10"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1793021096572761216_astrometry.csv",
+      "bytes": 154223,
+      "sha256": "8730e989d04ea84d15abe963184e88ff803bba14720ca1a896acbaa7e061138b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1793021096572761216_photometry.csv",
+      "bytes": 21700,
+      "sha256": "3f05b63f2593bd2f77b094a836284401307b87febf1f267921b6a6df4964ba00"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3230309671428428928_astrometry.csv",
+      "bytes": 216666,
+      "sha256": "9eb1684c96a9d755a82073143078cad262d08f447132ef69ec9464a877d694bf"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3230309671428428928_photometry.csv",
+      "bytes": 29809,
+      "sha256": "c855a52c258d8cd57c4ac0929e97112bdcc78d6c8dcaeb9a7fb249fe612c9294"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1350844459580412288_astrometry.csv",
+      "bytes": 197508,
+      "sha256": "a6ca0e902d203d10aa4479437262d3f14326ed43938eb72ca05848d6532e3ab8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1350844459580412288_photometry.csv",
+      "bytes": 27610,
+      "sha256": "e4f7f4f9840fda2694085f0545f9a5df0c699d8d56a25c0d72d9aff6e1f726db"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3529882991785403904_astrometry.csv",
+      "bytes": 178422,
+      "sha256": "de1c25961193a95d5fe2705c3ab1f1fdf101fa41fd969b8da6e176b74bf20855"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3529882991785403904_photometry.csv",
+      "bytes": 24626,
+      "sha256": "88523e558eb2cfaf419fd9e93c44c613be882ef0085000404d04d207b9aa15dc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5075767890575559808_astrometry.csv",
+      "bytes": 183014,
+      "sha256": "42928b5ad638617598d413c95b9d1ad6a1444d14ea1aae20a538243509b39454"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5075767890575559808_photometry.csv",
+      "bytes": 23783,
+      "sha256": "206d3b36016f6fd4bb2846193e6a1dc83775fe18b06a5a42d4f024f318da173f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/56170789184333312_astrometry.csv",
+      "bytes": 139367,
+      "sha256": "5a58529b39cd481acb3f2ddb003af4f5679a49123027de545d89c94222453aba"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/56170789184333312_photometry.csv",
+      "bytes": 19540,
+      "sha256": "612e512d2a79695c3162e0ba11330d63eaf7de93d3a9295be67536b15c253b69"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/612591803903942016_astrometry.csv",
+      "bytes": 147835,
+      "sha256": "4d03fc305fe646860f2d41c26b4098ae6eb9691c7006f0a17a7c82338a1fc87b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/612591803903942016_photometry.csv",
+      "bytes": 20256,
+      "sha256": "071366d3e6d78aad2ac7dd3238fcc6252f112be29e55e4b2284d03deab5b60a4"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4869005691045385472_astrometry.csv",
+      "bytes": 223911,
+      "sha256": "d4980f26a55df85d73b28a0c56487fb4074541e3082b19d260748dd1d67841e5"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4869005691045385472_photometry.csv",
+      "bytes": 30742,
+      "sha256": "a2a97c0cfbdb6fd4371d427c16ae511d2377b98d8c0826f11754360cb76491e3"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2544592853854602496_astrometry.csv",
+      "bytes": 99883,
+      "sha256": "8c4f905037b6ebcd26aae8730c011fd8137b8c4cd0e8f94d6e23b9859a224cc2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2544592853854602496_photometry.csv",
+      "bytes": 12400,
+      "sha256": "df9b9d51953b8703e284845be4f60c3cb70728a5f905aac3d7278ba6386a4375"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1163903534120157952_astrometry.csv",
+      "bytes": 130366,
+      "sha256": "479fca4cf4f7862cdc7f6ac012844cfd543ef81c4f1d60eb59a3cd7125ea9f1d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1163903534120157952_photometry.csv",
+      "bytes": 17140,
+      "sha256": "631de1e11d41942c7e23ed7ad7683ef312f5a6ed114a60d1fbd6f5596404022c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6241406037433701120_astrometry.csv",
+      "bytes": 160973,
+      "sha256": "8c43abb64f39d8325edad735907bcecb60b25aa104c2c4d11938a106f084bb57"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6241406037433701120_photometry.csv",
+      "bytes": 21536,
+      "sha256": "ff82ed3db9056717723d5ecd183eebb937e16d4f24500b0f64ce49eb9061bcc8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1623839246702808064_astrometry.csv",
+      "bytes": 167973,
+      "sha256": "1f3caf39ad0b5ca3a44c60d02bf3d66f4d25478bd8ef16b97b4e4505a993d17c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1623839246702808064_photometry.csv",
+      "bytes": 20476,
+      "sha256": "45040977b095d3483136ad9d09db5908eb90ea2697fe4691993feae11c119999"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1818159235220031744_astrometry.csv",
+      "bytes": 157512,
+      "sha256": "85fb001d29a1e39ea73ad38cc7d598a7b0f4b2401e4285231343b7ab2455931e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1818159235220031744_photometry.csv",
+      "bytes": 21878,
+      "sha256": "250c026899b3edaebb7978cc9f3ff6cbeb6545e6b7efa1d28cc551b931480ae7"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/99944339950229504_astrometry.csv",
+      "bytes": 194007,
+      "sha256": "5514504591ffeb06a5493da1076e388406401c57b473519966190f3a17946793"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/99944339950229504_photometry.csv",
+      "bytes": 24773,
+      "sha256": "0a91c5b2d4931f07466e0b7f0c7409ea048431090de44aa512e7d405fcb72014"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5382867123212474624_astrometry.csv",
+      "bytes": 279107,
+      "sha256": "8487f8271da9959314b1cd5cd6382fcf965af32ee9b471d5ea92ab49c164f24e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/5382867123212474624_photometry.csv",
+      "bytes": 37173,
+      "sha256": "92a88b9ad570b53659b0e7428b0b91dcba2d76d455c7f6a17c3f37558554b27f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3120245675569582720_astrometry.csv",
+      "bytes": 141225,
+      "sha256": "37a9dd9b04b9f979019859814b069222f952daea69fd09c3ff47c6992dafb0b1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3120245675569582720_photometry.csv",
+      "bytes": 18626,
+      "sha256": "74305c399c7559a2cf6bf928d2394ceb2e24b6d41715b20c5a3d3ee645621b16"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2099623285533405952_astrometry.csv",
+      "bytes": 197743,
+      "sha256": "6c32da6c06138e47b33c8dccb1f18cb78d399e04de0cf0cdd1aea4563c1d7fb5"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2099623285533405952_photometry.csv",
+      "bytes": 27332,
+      "sha256": "b99a699469660de0cb1dedc67b1eaec941f24488de16ee51a767e2039aa6febb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6162709690968204288_astrometry.csv",
+      "bytes": 196170,
+      "sha256": "89af0beab7b4d02e442f2d5453ac8c23ab093de6a8b86d45bee355afb33dc471"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6162709690968204288_photometry.csv",
+      "bytes": 27870,
+      "sha256": "0cd95b4ca02ffbd1e0171c2272d8ac223ed71022f573765d45d4dd23063298a7"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/896914447011316096_astrometry.csv",
+      "bytes": 111813,
+      "sha256": "e5b62aa6fbb46600be77fcc3fd692409e6fb68e32ab80b173ee3661ce05d355d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/896914447011316096_photometry.csv",
+      "bytes": 15644,
+      "sha256": "65895376115f1e9ed0c6f1aba78e3d29151a6e4561348af0bbefa9577b11da4d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4929368054776557184_astrometry.csv",
+      "bytes": 254988,
+      "sha256": "9264a5d2595a45364d83c3a09bdf0147e2206800132fbdf3619164947044ae5d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4929368054776557184_photometry.csv",
+      "bytes": 33441,
+      "sha256": "97a92ceb1ac6f98fa1e06278303cb5cbcfabb7ca819f6e5cf97fad765e22bdbb"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6163494948428593280_astrometry.csv",
+      "bytes": 185235,
+      "sha256": "43c578c4413790ed0e7ccd8dc0e956949af382a60fade3562f6bb3bb78129343"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6163494948428593280_photometry.csv",
+      "bytes": 25280,
+      "sha256": "db6a7f63ebee65a181f24a87ef5e09c0b276a024a8f739749f0fc2f19300f977"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/580348453620559360_astrometry.csv",
+      "bytes": 120693,
+      "sha256": "31458625863d219b4580a9b8960b710ef8de0b6898bb22992160e2583c849d49"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/580348453620559360_photometry.csv",
+      "bytes": 15887,
+      "sha256": "7db3af1ec1cc797ceac92001a3530fad450e3f4ba17232315f51a68208028150"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1257428955251308032_astrometry.csv",
+      "bytes": 135438,
+      "sha256": "d00b05463da2c16720be4217173af48001807fc07bca15922bf48081b56df47a"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1257428955251308032_photometry.csv",
+      "bytes": 19212,
+      "sha256": "90c141721813956c001a7dca1cac081462d90d5efa6633509e510fa3b8cbb8c2"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6032624374347852160_astrometry.csv",
+      "bytes": 155620,
+      "sha256": "4069f9d426d057400da883a8683c22643f22f89f248da75a051f29945b9e077e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6032624374347852160_photometry.csv",
+      "bytes": 21422,
+      "sha256": "85a6f10909df6c87ba46feb88ea845ef12d57b6618771768e5d84e9589765bda"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3855282873909738368_astrometry.csv",
+      "bytes": 143569,
+      "sha256": "8676f7ef78a8ea0cf97231ae919bcc7643c4cbc6bee2abaffd63fa9d24a7a78b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3855282873909738368_photometry.csv",
+      "bytes": 17941,
+      "sha256": "148116efc6abdc5b2f4bb5df39b9715cfd58ea65130d8eea3c87990e138f76bc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6620741878340534528_astrometry.csv",
+      "bytes": 182253,
+      "sha256": "6d7c21c2de25720c9aff497537f571ebb21c055eabe691c1e5600e402da4c4dc"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6620741878340534528_photometry.csv",
+      "bytes": 25762,
+      "sha256": "546bf60021f06bb075f1c38740cf4e710b8046039240b37387e1e8179de28444"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/689686230645254912_astrometry.csv",
+      "bytes": 144951,
+      "sha256": "fba76f21067d8ce0a6de83aa58ab2b34f9daa33c1fa7543ebd656fc3ceb5663d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/689686230645254912_photometry.csv",
+      "bytes": 17319,
+      "sha256": "d193bad49415f7e8a541c5e8833044b51e75653bcc23c03c820ef334093057af"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2721284578596687232_astrometry.csv",
+      "bytes": 154676,
+      "sha256": "4d9ee445229be1e728f24051221ae53891f7892438908849792cfbaf8a25bc7e"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/2721284578596687232_photometry.csv",
+      "bytes": 20138,
+      "sha256": "a2c6c4ff1249871bb81cd271eaf65b2bd1fafe26621def587c0476da870d3340"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4219302479189427072_astrometry.csv",
+      "bytes": 121183,
+      "sha256": "d53a16b667839f5d4d9d4520f0b33862668985b715c58002af87e9ffbf18c29f"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4219302479189427072_photometry.csv",
+      "bytes": 16572,
+      "sha256": "3015056537579479916acc7371438247c4658a408c8c991d09985ecd4a39d5f6"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6154506651326782464_astrometry.csv",
+      "bytes": 197256,
+      "sha256": "7338d16bd3a87e2fff01fabd3718d22759d92a43c8521054f963089e0991b92d"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6154506651326782464_photometry.csv",
+      "bytes": 26645,
+      "sha256": "e57dc48d5d43f0163c44e24e65175803b80be4b6834ff44ef36df6497fe55187"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6900927677670473856_astrometry.csv",
+      "bytes": 102970,
+      "sha256": "a686a84fe309e59f955de07661754304fae185260d70399c234b3fa349183e74"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6900927677670473856_photometry.csv",
+      "bytes": 13894,
+      "sha256": "cec701b95d36cdc421f146135febeb693d8ba271b9ff21b993d6787fd271938b"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6294751833349952384_astrometry.csv",
+      "bytes": 110795,
+      "sha256": "ce59eae6438d6f4e3049d9e23f5d42d30f8a6b08f15a949c49e22ba49cffb7be"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6294751833349952384_photometry.csv",
+      "bytes": 14452,
+      "sha256": "738dcfcfd73bae1f6ab574495bcfb1af40e483b4f42dfe7f72d96e51892adb85"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/150710990829979776_astrometry.csv",
+      "bytes": 145003,
+      "sha256": "5603394328e9a95911e22f40cfb5ba5f7d4e8cb0005a7fbb0c5efcbe475fb551"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/150710990829979776_photometry.csv",
+      "bytes": 20111,
+      "sha256": "0ddeba7c1e0d5371a7643decf5558142267c6031bfe2e597af1f9224de535810"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4130998471279919744_astrometry.csv",
+      "bytes": 146105,
+      "sha256": "f8909d1ee266eb51c0d07ad2aace86c96bd10219e0170dd4844b24e04b3a2166"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4130998471279919744_photometry.csv",
+      "bytes": 20205,
+      "sha256": "cfa0b62c6381e3495dc996a1d584cb8a741323e98c6fac0b936b18b2524dae61"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3843005555275341184_astrometry.csv",
+      "bytes": 103443,
+      "sha256": "7f9593d5de859287ee7d83db4edfa2dc459975e04a8d1626af92d0889da86e86"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3843005555275341184_photometry.csv",
+      "bytes": 13039,
+      "sha256": "6d2314e8e725b323394540833238475bfa8902e70f0b2685f082ac5cf7488b7c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6226585956422527616_astrometry.csv",
+      "bytes": 221652,
+      "sha256": "846fb918776ebf1ce3cc9be80e5d450da305fe67cd5f052a8c533ec3c59787e9"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6226585956422527616_photometry.csv",
+      "bytes": 24350,
+      "sha256": "477f354a3883dd58508108e46adac9b1d03892abe01a984198de45ff4adc56e1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3090871397797047296_astrometry.csv",
+      "bytes": 113550,
+      "sha256": "2b7a8a3fb1bda4db8a012bd7f5b50239e807bdac232632a0f115299894e3007c"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/3090871397797047296_photometry.csv",
+      "bytes": 15354,
+      "sha256": "d06f7ac8265309e3fc9982cbc85cb15fd5231b90386a283d99747d7be31a29d8"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4385437041176661504_astrometry.csv",
+      "bytes": 121903,
+      "sha256": "a462f7717b39d09f2c287d6a5d3b34279a2aaae8e7d9dc56668f578424a1a7b0"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/4385437041176661504_photometry.csv",
+      "bytes": 17210,
+      "sha256": "472237b5d4674285cb3b158b96fd812a457c7ae406ac7636ebe77787d0ba2dba"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1709602321900710528_astrometry.csv",
+      "bytes": 177425,
+      "sha256": "f4b40a7906d52f5072aaabb44b01768deb05b9885e96c382c9d1d1cfceadcf03"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/1709602321900710528_photometry.csv",
+      "bytes": 22274,
+      "sha256": "381ffdbd6225766f5f7957d095e1426b137e935f2fecd8bcf754e0dc45bcabd1"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6774717933372604544_astrometry.csv",
+      "bytes": 135098,
+      "sha256": "09629f929793b0f16c4c7666c325d0af9edabcd1b2468303404fae26a0fc26e7"
+    },
+    {
+      "path": "data/raw/c1_full_epoch_parts/6774717933372604544_photometry.csv",
+      "bytes": 16693,
+      "sha256": "b12d6fe398e6c8f75977ee9090b422e91ab1f9804af626a7660c45825fd9281c"
+    }
+  ],
+  "code_commit": "cf92a097cf77f59153819f2c8f1b29b1452f8852",
+  "python": "3.14.5",
+  "notes": "197 RR Lyrae, bin 12-13 (C1 full sample)"
+}

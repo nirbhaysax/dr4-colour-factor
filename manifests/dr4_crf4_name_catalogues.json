@@ -1,0 +1,17 @@
+{
+  "name": "dr4_crf4_name_catalogues",
+  "fetched_utc": "2026-12-15T08:48:26+00:00",
+  "service": "https://gea.esac.esa.int/tap-server/tap",
+  "query": "SELECT catalogue_id, COUNT(*) AS n, MIN(source_name_in_catalogue) AS example FROM gaiadr4.gaia_crf4_external_names GROUP BY catalogue_id ORDER BY catalogue_id",
+  "n_rows": 45,
+  "files": [
+    {
+      "path": "data/raw/dr4_crf4_name_catalogues.csv",
+      "bytes": 1170,
+      "sha256": "aa9dc711e71638ced2938a88536570d1417d40366bc678d32cde3fd60ef11e75"
+    }
+  ],
+  "code_commit": "b891aea6d3e206b688d60d7f4115765c0b01bd13+uncommitted",
+  "python": "3.10.12",
+  "notes": "Step 0 live check"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "jetdir_plavin2022_table2",
+  "fetched_utc": "2026-12-15T10:37:49+00:00",
+  "service": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/260/4/table2&-out.max=unlimited&-out.all=1",
+  "query": "GET",
+  "n_rows": 9266,
+  "files": [
+    {
+      "path": "data/raw/jetdir_plavin2022_table2.tsv",
+      "bytes": 906660,
+      "sha256": "d9978bb761e27428aa836ee8729338c583bf4442da8966a0bd84aa23140fdcaf"
+    }
+  ],
+  "code_commit": null,
+  "python": "3.13.18",
+  "notes": "downloaded from https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/260/4/table2&-out.max=unlimited&-out.all=1; earlier attempts: [\"jetdir_plavin2022_table2: https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/ApJS/260/4/table2&-out.max=unlimited&-out.all=1: failed after 2 tries: https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/ApJS/260/4/table2&-out.max=unlimited&-out.all=1 (URLError(OSError('Tunnel connection failed\"]"
+}

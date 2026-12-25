@@ -1,0 +1,16 @@
+{
+ "c1_v5_n_primary_sample": 1214,
+ "c1_v5_excess_resid_p16": -0.01253756002484402,
+ "c1_v5_excess_resid_p84": 0.016050349074958985,
+ "c1_v5_excess_resid_p95": 0.03332289186567744,
+ "c1_v5_n_excess_gt_0p05": 33,
+ "c1_v5_n_excess_gt_0p10": 6,
+ "c1_v5_n_with_blended_transits": 27,
+ "c1_v5_ipd_multi_gt_5pc": 27,
+ "c1_v5_n_SMC_16-17": 437,
+ "c1_v5_n_LMC_14.5-16": 429,
+ "c1_v5_n_LMC_16-17": 217,
+ "c1_v5_n_SMC_14.5-16": 131,
+ "c1_v5_n_LMC_12-14.5": 41,
+ "c1_v5_n_SMC_12-14.5": 21
+}
